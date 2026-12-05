@@ -17,6 +17,7 @@ import os
 from pathlib import Path
 import re
 import sys
+import tarfile
 import time
 import urllib.error
 import urllib.parse
@@ -465,6 +466,31 @@ def tabular_files(path):
         yield from table_bytes(path.name, path.read_bytes())
 
 
+def table_rows(headers, rows):
+    # Retain all source columns even when a file contains blank/duplicate headers.
+    keys = []
+    for i, header in enumerate(headers, 1):
+        key = str(header or "").strip() or f"__column_{i}"
+        if key in keys:
+            key = f"{key}__column_{i}"
+        while key in keys:
+            key += "_"
+        keys.append(key)
+    output = []
+    for row in rows:
+        values = ["" if v is None else str(v) for v in row]
+        if not any(v.strip() for v in values):
+            continue
+        item = {key: values[i] if i < len(values) else "" for i, key in enumerate(keys)}
+        if len(values) > len(keys):
+            extra_key = "__extra_columns__"
+            while extra_key in item:
+                extra_key += "_"
+            item[extra_key] = values[len(keys):]
+        output.append(item)
+    return output
+
+
 def table_bytes(name, data):
     if name.lower().endswith(".xlsx"):
         from openpyxl import load_workbook
@@ -473,7 +499,7 @@ def table_bytes(name, data):
             for sheet in wb:
                 rows = iter(sheet.values)
                 headers = next(rows, ())
-                yield name + ":" + sheet.title, [dict(zip(map(str, headers), ("" if v is None else str(v) for v in row))) for row in rows if any(v is not None for v in row)]
+                yield name + ":" + sheet.title, table_rows(headers, rows)
         finally:
             wb.close()
     else:
@@ -482,7 +508,8 @@ def table_bytes(name, data):
             dialect = csv.Sniffer().sniff(s[:8192], delimiters=",\t;")
         except csv.Error:
             dialect = csv.excel_tab if name.endswith(".tsv") else csv.excel
-        yield name, [r for r in csv.DictReader(io.StringIO(s), dialect=dialect) if any(v for v in r.values())]
+        rows = csv.reader(io.StringIO(s), dialect=dialect)
+        yield name, table_rows(next(rows, ()), rows)
 
 
 def parse_aw_algorithms(path):
@@ -1059,7 +1086,21 @@ def main():
     lines += ["", "See report.json, mapping.jsonl, gap-candidates.jsonl, gap-summary.json, unresolved.jsonl and out-of-scope.jsonl.",
               "The proposed matches and gaps require evidence review; this report does not modify README.md."]
     atomic(out / "report.md", ("\n".join(lines) + "\n").encode())
-    print(js({"out": str(out), "all_records_processed": complete, "records": len(rows), "status_counts": dict(status)}), flush=True)
+    # A single portable evidence bundle; keep raw downloads and checkpoints
+    # locally for resumability. No API credentials or virtual environment.
+    bundle = out / "audit-results.tar.gz"
+    tmp_bundle = out / "audit-results.tar.gz.tmp"
+    with tarfile.open(tmp_bundle, "w:gz") as archive:
+        for name in ("report.md", "report.json", "sources.json", "taxonomy.json",
+                     "mapping.jsonl", "gap-candidates.jsonl", "gap-summary.json",
+                     "unresolved.jsonl", "out-of-scope.jsonl"):
+            archive.add(out / name, arcname=name)
+        for manifest in sorted((out / "raw").glob("*.json")):
+            archive.add(manifest, arcname="raw-manifests/" + manifest.name)
+        if (out / "algorithm-wiki" / "browser-snapshot.json").exists():
+            archive.add(out / "algorithm-wiki" / "browser-snapshot.json", arcname="algorithm-wiki/browser-snapshot.json")
+    tmp_bundle.replace(bundle)
+    print(js({"out": str(out), "bundle": str(bundle), "all_records_processed": complete, "records": len(rows), "status_counts": dict(status)}), flush=True)
     return 0 if complete else 2
 
 
@@ -1112,6 +1153,8 @@ def self_test():
         assert len(parsed) == 2 and parsed[0]["id"] != parsed[1]["id"]
         assert parsed[0]["context"]["family"] == "Sorting"
         assert parsed[1]["context"]["source_algorithm_id"] == "2"
+        extra = table_rows(["name", "name", ""], [["a", "b", "c", "d"]])[0]
+        assert list(extra.values()) == ["a", "b", "c", ["d"]]
     print("ATLS offline self-test: PASS (taxonomy, source identities, pagination, CSV, decision evidence)")
 
 
