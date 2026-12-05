@@ -160,10 +160,17 @@ class Fetch:
     def blob(self, source):
         repo, digest, path = PINNED[source]
         url = f"https://api.github.com/repos/{repo}/git/blobs/{digest}"
-        body = self.json(url)
-        if body.get("encoding") != "base64":
-            raise ValueError("Unexpected GitHub blob encoding")
-        data = base64.b64decode(body["content"])
+        response = self.bytes(url)
+        # GitHub's JSON blob API normally returns base64; content-negotiating
+        # proxies may instead deliver the raw blob. Validate bytes either way.
+        try:
+            body = json.loads(response)
+        except (ValueError, UnicodeDecodeError):
+            body = None
+        if isinstance(body, dict) and body.get("encoding") == "base64" and isinstance(body.get("content"), str):
+            data = base64.b64decode(body["content"])
+        else:
+            data = response
         got = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
         if got != digest:
             raise ValueError("Pinned blob hash mismatch: " + path)
@@ -728,7 +735,7 @@ def validate_batch(items, rows, taxonomy):
                 raise ValueError("Target evidence not in taxonomy: " + key)
         elif target is not None:
             raise ValueError("Unresolved decisions cannot assign a target")
-        if status == "possible_gap" and not str(item.get("missing_family") or "").strip():
+        if status == "possible_gap" and (not isinstance(item.get("missing_family"), str) or not item["missing_family"].strip()):
             raise ValueError("Gap candidate without proposed missing concept")
     return items
 
@@ -804,6 +811,17 @@ def semantic_audit(rows, taxonomy, args, out):
     fingerprint = model_identity(taxonomy, args)
     cache_file = out / "semantic-checkpoint.jsonl"
     cached = {}
+    # Recover only a torn last append; other corrupted lines remain hard errors.
+    if cache_file.exists():
+        raw = cache_file.read_bytes()
+        if raw and not raw.endswith(b"\n"):
+            head, _, tail = raw.rpartition(b"\n")
+            try:
+                json.loads(tail)
+                atomic(cache_file, raw + b"\n")
+            except (ValueError, UnicodeDecodeError):
+                atomic(out / "semantic-checkpoint-torn-tail.bin", tail)
+                atomic(cache_file, head + b"\n" if head else b"")
     for entry in load_lines(cache_file):
         if entry.get("fingerprint") == fingerprint:
             cached[(entry["id"], entry["record_sha256"])] = entry["decision"]
@@ -885,6 +903,21 @@ def main():
         return 0
     if not 1 <= args.batch_size <= 50:
         parser.error("--batch-size must be 1..50")
+    if not args.extract_only and not args.model:
+        # Select only an unambiguous already-installed local model.
+        # No model download, external service, or billable API is invoked implicitly.
+        try:
+            if args.base_url.rstrip("/") == "http://127.0.0.1:11434/api":
+                with urllib.request.urlopen(args.base_url.rstrip("/") + "/tags", timeout=5) as f:
+                    models = [m["name"] for m in json.load(f).get("models", []) if m.get("name")]
+                if len(models) == 1:
+                    args.model = models[0]
+                    print(f"Using the only locally installed Ollama model: {args.model}", flush=True)
+        except Exception:
+            pass
+        if not args.model:
+            print("No model selected; extraction will run, but semantic audit requires ATLS_MODEL or --model.",
+                  file=sys.stderr, flush=True)
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     taxonomy = read_taxonomy(ROOT / "README.md")
