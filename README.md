@@ -88,11 +88,11 @@ flowchart LR
 | KB01-03 | ریاضیات پیوسته | اولیه | جبر خطی، حسابان، محاسبات عددی |
 | KB01-04 | آمار و احتمال | اولیه | توزیع‌ها، تخمین، عدم قطعیت، آزمون فرض |
 | KB01-05 | منطق ریاضی | اولیه | منطق گزاره‌ای، مرتبه اول، استنتاج و اثبات |
-| KB01-06 | تحقیق در عملیات (OR) | اولیه | بهینه‌سازی، شبیه‌سازی، نظریه صف، تصمیم‌گیری |
+| KB01-06 | تحقیق در عملیات (OR) | اولیه | بهینه‌سازی، شبیه‌سازی، نظریه صف، تصمیم‌گیری؛ نظریه و مدل‌های صف (Queueing)، System Dynamics و مدل‌های تصادفی (Stochastic Models) در مبانی تحقیق در عملیات |
 | KB01-07 | نظریه تصمیم و بازی | اولیه | مطلوبیت، ریسک، تعامل و رقابت |
 | KB01-08 | نظریه کنترل | اولیه | سیستم‌های پویا، بازخورد و کنترل |
 | KB01-09 | مبانی علم داده | اولیه | انواع داده، کیفیت، نمایش و ساختار داده |
-| KB01-10 | یادگیری ماشین | اولیه | اصول یادگیری، تعمیم، انواع یادگیری |
+| KB01-10 | یادگیری ماشین | اولیه | اصول یادگیری، تعمیم، انواع یادگیری؛ یادگیری خودنظارتی (Self-Supervised Learning) به‌عنوان شیوه یادگیری |
 | KB01-11 | یادگیری عمیق | اولیه | شبکه‌های عصبی، آموزش و استنتاج |
 | KB01-12 | هوش مصنوعی مولد | اولیه | مدل‌های بنیادی، LLM، مدل‌های چندوجهی |
 | KB01-13 | پردازش زبان طبیعی | اولیه | نمایش و پردازش زبان |
@@ -178,7 +178,7 @@ flowchart LR
 | KB02-23 | درک محتوا | اولیه | فهم متن، تصویر، صوت، ویدئو و داده ترکیبی |
 | KB02-24 | تولید محتوا | اولیه | تولید متن، کد، تصویر، صوت و ویدئو |
 | KB02-25 | همکاری و هماهنگی | اولیه | تقسیم وظایف و هماهنگی چند عامل |
-| KB02-26 | کارایی محاسباتی | اولیه | کاهش زمان، حافظه، هزینه و مصرف منابع |
+| KB02-26 | کارایی محاسباتی | اولیه | کاهش زمان، حافظه، هزینه و مصرف منابع؛ مسائل کاهش حجم داده و هزینه ذخیره‌سازی یا انتقال (Compression) |
 | KB02-27 | صحت و قابلیت اطمینان | اولیه | احراز صحت نتیجه، مقابله با خطا و عدم قطعیت |
 | KB02-28 | توصیه و شخصی‌سازی | پیشنهادی | Recommendation، Personalization |
 | KB02-29 | تطبیق و هم‌ترازی | پیشنهادی | Entity Alignment، Graph Matching، Record Linkage |
@@ -245,19 +245,19 @@ flowchart LR
 
 | شناسه | زیرشاخه | وضعیت | محدوده / نمونه |
 |---|---|---|---|
-| KB03-01 | الگوریتم‌های کلاسیک | اولیه | Sorting، Searching، Hashing، Dynamic Programming |
-| KB03-02 | الگوریتم‌های گراف | اولیه | Dijkstra، A*، BFS، DFS، Network Flow |
-| KB03-03 | محاسبات عددی | اولیه | Numerical Methods، Linear Algebra، Equation Solving |
-| KB03-04 | بهینه‌سازی ریاضی | اولیه | LP، MILP، NLP، MINLP، Simplex، Branch and Cut |
+| KB03-01 | الگوریتم‌های کلاسیک | اولیه | Sorting، Searching، Hashing، Dynamic Programming؛ اتوماتا (Automata)، ماشین‌های حالت (State Machines)، الگوریتم‌های هندسه محاسباتی (Computational Geometry)، فشرده‌سازی داده (Compression) و کدگذاری (Coding، از جمله کدگذاری منبع و تصحیح خطا) |
+| KB03-02 | الگوریتم‌های گراف | اولیه | Dijkstra، A*، BFS، DFS، Network Flow؛ الگوریتم‌های گراف انتقال حالت (State-Transition Graphs) برای مسائل Automata و State Machines و الگوریتم‌های گرافی مسائل هندسی، در مواردی که ساختار مسئله گرافی است |
+| KB03-03 | محاسبات عددی | اولیه | Numerical Methods، Linear Algebra، Equation Solving؛ روش Newton برای حل عددی معادلات و دستگاه معادلات |
+| KB03-04 | بهینه‌سازی ریاضی | اولیه | LP، MILP، NLP، MINLP، Simplex، Branch and Cut؛ انواع مسئله Convex Optimization، Nonconvex Optimization، Continuous Optimization و Discrete Optimization؛ روش‌های حل Interior Point، Newton، SQP (Sequential Quadratic Programming) و Quasi-Newton |
 | KB03-05 | بهینه‌سازی تحت عدم قطعیت | اولیه | Robust Optimization، Stochastic Programming |
 | KB03-06 | روش‌های فراابتکاری | اولیه | Genetic Algorithms، Particle Swarm، Simulated Annealing |
 | KB03-07 | حل قیود | اولیه | CSP، SAT، SMT، Constraint Programming |
 | KB03-08 | استنتاج نمادین | اولیه | Rule-Based، Deductive، Inductive، Abductive Reasoning |
 | KB03-09 | استنتاج احتمالاتی | اولیه | Bayesian Networks، Markov Models، Monte Carlo |
-| KB03-10 | شبیه‌سازی | اولیه | Discrete Event، Agent-Based، Monte Carlo Simulation |
-| KB03-11 | برنامه‌ریزی و کنترل | اولیه | Classical Planning، MDP، MPC |
+| KB03-10 | شبیه‌سازی | اولیه | Discrete Event، Agent-Based، Monte Carlo Simulation؛ شبیه‌سازی سیستم‌های صف (Queueing Simulation)، System Dynamics و شبیه‌سازی مدل‌های تصادفی (Stochastic Models)؛ World Models برای مدل‌سازی و پیش‌بینی دینامیک محیط در صورت استفاده برای شبیه‌سازی |
+| KB03-11 | برنامه‌ریزی و کنترل | اولیه | Classical Planning، MDP، MPC؛ World Models در برنامه‌ریزی، تصمیم‌گیری و کنترل مبتنی بر مدل، با پیش‌بینی پیامد اقدامات |
 | KB03-12 | یادگیری ماشین کلاسیک | اولیه | Regression، SVM، Random Forest، Boosting، Clustering |
-| KB03-13 | یادگیری عمیق | اولیه | CNN، RNN، Transformer، GNN |
+| KB03-13 | یادگیری عمیق | اولیه | CNN، RNN، Transformer، GNN؛ روش‌های Self-Supervised Learning و Contrastive Learning؛ این دو مفهوم الزاماً مترادف نیستند |
 | KB03-14 | یادگیری تقویتی | اولیه | Q-Learning، Policy Gradient، Offline RL |
 | KB03-15 | تحلیل علّی | اولیه | Causal Discovery، Causal Inference |
 | KB03-16 | استخراج و نمایش دانش | اولیه | NER، Relation Extraction، Ontology Learning |
@@ -265,25 +265,25 @@ flowchart LR
 | KB03-18 | دسترسی به دانش خارجی | اولیه | RAG، GraphRAG، Long Context، MeMo |
 | KB03-19 | مهندسی زمینه و حافظه | اولیه | Context Engineering، Memory Retrieval، Context Compression |
 | KB03-20 | پردازش داده | اولیه | Cleaning، Normalization، Deduplication، Semantic Chunking |
-| KB03-21 | تولید داده | اولیه | Synthetic Data، Data Augmentation، Self-Instruct |
+| KB03-21 | تولید داده | اولیه | Synthetic Data، Data Augmentation، Self-Instruct؛ Dataset Distillation برای ساخت یا بهینه‌سازی یک مجموعه‌داده کوچک نماینده با هدف حفظ کارایی یادگیری؛ متمایز از Knowledge Distillation میان مدل‌ها |
 | KB03-22 | برچسب‌گذاری داده | اولیه | Active Learning، Weak Supervision، Pseudo-Labeling |
-| KB03-23 | تخصصی‌سازی مدل | اولیه | Fine-Tuning، LoRA، PEFT، Transfer Learning |
+| KB03-23 | تخصصی‌سازی مدل | اولیه | Fine-Tuning، LoRA، PEFT، Transfer Learning؛ روش‌های تغییر هدفمند دانش مدل، از جمله Machine/Model Unlearning برای کاهش یا حذف اثر داده یا دانش هدف؛ Unlearning معادل Fine-Tuning نیست |
 | KB03-24 | انتقال دانش | اولیه | Teacher-Student، Knowledge Distillation |
-| KB03-25 | یادگیری تطبیقی | اولیه | Continual Learning، Meta-Learning، Few-Shot Learning |
+| KB03-25 | یادگیری تطبیقی | اولیه | Continual Learning، Meta-Learning، Few-Shot Learning؛ Test-Time Adaptation برای تطبیق مدل یا رفتار آن با داده و شرایط زمان آزمون/استنتاج |
 | KB03-26 | استدلال مدل‌های زبانی | اولیه | CoT، Tree of Thoughts، Self-Consistency، Test-Time Compute |
 | KB03-27 | مهندسی تعامل با مدل | اولیه | Prompt Engineering، Structured Output، Tool Calling |
 | KB03-28 | پردازش چندوجهی | اولیه | Multimodal Learning، Data Fusion |
 | KB03-29 | مدل‌های مولد | اولیه | Autoregressive، Diffusion، GAN، VAE |
 | KB03-30 | بهینه‌سازی اجرای مدل | اولیه | Quantization، Pruning، Caching، Speculative Decoding |
 | KB03-31 | کشف و توسعه الگوریتم | اولیه | Program Synthesis، Algorithm Discovery، AutoML |
-| KB03-32 | یادگیری بازنمایی و مهندسی ویژگی | پیشنهادی | Representation Learning، Metric Learning، Feature Selection، Dimensionality Reduction |
+| KB03-32 | یادگیری بازنمایی و مهندسی ویژگی | پیشنهادی | Representation Learning، Metric Learning، Feature Selection، Dimensionality Reduction؛ Self-Supervised Learning و Contrastive Learning در یادگیری بازنمایی و ویژگی‌ها |
 | KB03-33 | الگوریتم‌های توصیه‌گر | پیشنهادی | Collaborative Filtering، Recommendation |
 | KB03-34 | الگوریتم‌های تطبیق و هم‌ترازی | پیشنهادی | Graph Matching، Entity Alignment، Image Registration |
 | KB03-35 | روش‌های تخصصی پردازش زبان | پیشنهادی | Parsing و روش‌های تحلیل زبان |
 | KB03-36 | روش‌های پردازش تصویر، صوت و سیگنال | پیشنهادی | Image Registration، Signal Processing و سایر روش‌های تخصصی |
 | KB03-37 | روش‌های سری زمانی و تخمین حالت | پیشنهادی | Time Series Methods، State Estimation |
 | KB03-38 | الگوریتم‌های موازی و توزیع‌شده | پیشنهادی | Parallel Algorithms، Distributed Processing |
-| KB03-39 | روش‌های امنیت و حریم خصوصی AI | پیشنهادی | Adversarial Defense، Machine Unlearning، حفاظت حریم خصوصی |
+| KB03-39 | روش‌های امنیت و حریم خصوصی AI | پیشنهادی | Adversarial Defense، Machine Unlearning، حفاظت حریم خصوصی؛ Model Unlearning (Machine Unlearning) در کاربردهای امنیتی یا حفاظت حریم خصوصی؛ تحقق حذف اثر داده باید ارزیابی شود |
 | KB03-40 | روش‌های تحلیل تصمیم و ریسک | پیشنهادی | Decision Analysis، Risk Analysis |
 
 **منابع کنترل پوشش:** Algorithm Wiki، NIST DADS، NEOS، AIO، ITO، scikit-learn، Papers with Code، AI Engineering، INFORMS.
@@ -399,15 +399,15 @@ flowchart LR
 | KB05-04 | معماری ترکیبی | اولیه | Hybrid AI، Ensemble، Cascade |
 | KB05-05 | معماری دسترسی به دانش | اولیه | RAG، GraphRAG، Agentic RAG |
 | KB05-06 | معماری حافظه | اولیه | Working، Episodic، Semantic Memory Systems |
-| KB05-07 | معماری استدلال | اولیه | Reasoning، Planner-Executor، Verifier |
-| KB05-08 | معماری عامل‌محور | اولیه | Agentic AI، ReAct، Autonomous Agents |
+| KB05-07 | معماری استدلال | اولیه | Reasoning، Planner-Executor، Verifier؛ Agent Cognition Patterns برای مدل‌سازی، پایش و مدیریت وضعیت شناختی/داخلی عامل؛ ثبت و پذیرش هر الگو به‌عنوان راهکار معتبر مشروط به شواهد کارایی آن است |
+| KB05-08 | معماری عامل‌محور | اولیه | Agentic AI، ReAct، Autonomous Agents؛ Harness Engineering برای طراحی محیط اجرا، مدیریت چرخه عمل عامل، ابزارها، وضعیت و سازوکارهای کنترل و بازیابی اجرای آن |
 | KB05-09 | معماری چندعاملی | اولیه | Supervisor، Orchestrator-Workers، Hierarchical Agents |
 | KB05-10 | معماری گردش کار | اولیه | Sequential، Parallel، Conditional Workflows |
 | KB05-11 | معماری ابزارمحور | اولیه | Tool-Augmented AI، Function Calling، MCP |
 | KB05-12 | معماری چندوجهی | اولیه | Multimodal AI Systems |
 | KB05-13 | معماری کنترل انسانی | اولیه | Human-in-the-Loop |
 | KB05-14 | معماری اعتبارسنجی | اولیه | Verification Loops، Evaluator-Optimizer |
-| KB05-15 | معماری سیستم‌های ML | اولیه | Feature Store، Training Pipeline، Model Serving |
+| KB05-15 | معماری سیستم‌های ML | اولیه | Feature Store، Training Pipeline، Model Serving؛ Model Versioning (نسخه‌بندی مدل) و Checkpointing (ذخیره و بازیابی وضعیت آموزش مدل) در چرخه عمر مدل |
 | KB05-16 | معماری اجرای کارآمد | اولیه | Model Routing، Fallback، Batch Inference |
 | KB05-17 | معماری قابل اعتماد | اولیه | Guardrails، Observability، Provenance |
 | KB05-18 | الگوهای نامناسب | اولیه | Anti-Patterns و خطاهای رایج طراحی |
@@ -555,24 +555,26 @@ Teacher-Student، Knowledge Distillation، Synthetic Data و Semantic Chunking �
 
 در بررسی اولیه، موارد زیر شناسایی شدند: توصیه‌گرها، تطبیق و هم‌ترازی، بازنمایی و کاهش ابعاد و مهندسی ویژگی، امنیت و حریم خصوصی AI، پردازش سری زمانی و تخمین حالت، محاسبات موازی و توزیع‌شده، تحلیل تصمیم و ریسک، معماری جریان داده، اجرای پایدار و تعامل، انصاف و سوگیری، و روش‌های تخصصی زبان، تصویر و سیگنال. ۲۲ زیرشاخه پیشنهادی در بخش ۲ برای پوشش این موارد ثبت شده‌اند. بعضی از آن‌ها پیش از این زیر عنوان‌های عمومی‌تر قابل ثبت بودند؛ استقلال یا ادغام نهایی آن‌ها باید در ادامه ممیزی تعیین شود.
 
-### ۵.۴. موضوعات نیازمند تکمیل در خانواده‌های موجود
+### ۵.۴. ادغام موضوعات تکمیلی در خانواده‌های موجود
 
-| موضوع | جایگاه پیشنهادی برای ادامه تکمیل |
-|---|---|
-| Automata، State Machines، Computational Geometry | KB03 — الگوریتم‌های کلاسیک و گراف |
-| Compression، Coding | KB03 — الگوریتم‌های کلاسیک؛ KB02 — کارایی محاسباتی |
-| Convex، Nonconvex، Continuous، Discrete Optimization | KB03 — بهینه‌سازی ریاضی |
-| Interior Point، Newton، SQP، Quasi-Newton | KB03 — بهینه‌سازی و محاسبات عددی |
-| Queueing، System Dynamics، Stochastic Models | KB01 — تحقیق در عملیات؛ KB03 — شبیه‌سازی |
-| Self-Supervised Learning، Contrastive Learning | KB03 — روش‌های یادگیری |
-| Dataset Distillation | KB03 — تولید و بهینه‌سازی داده |
-| Model Unlearning، Test-Time Adaptation | KB03 — تخصصی‌سازی و یادگیری تطبیقی؛ موضوع امنیت/حریم خصوصی حسب هدف |
-| World Models | شبیه‌سازی، برنامه‌ریزی و تصمیم‌گیری |
-| Harness Engineering | KB05 — معماری اجرای عامل‌ها |
-| Agent Cognition Patterns | KB05 — معماری استدلال و مدیریت وضعیت، مشروط به شواهد کارایی |
-| Model Versioning، Checkpointing | KB05 — معماری چرخه عمر مدل |
+تمام ۱۲ گروه زیر مستقیماً در ستون «محدوده / نمونه» جدول‌های بخش ۲ ادغام شده‌اند. این جدول برای حفظ سابقه ممیزی و قابلیت ردیابی مقصد هر گروه باقی می‌ماند. هیچ زیرشاخه سطح دوم جدیدی برای این موارد ایجاد نشده است.
 
-این موارد به عنوان یادداشت تکمیل زیرشاخه‌ها ثبت شده‌اند و ۱۵۰ خانواده را افزایش نمی‌دهند. جانمایی قطعی یا جزئی‌تر آن‌ها نیازمند ادامه ممیزی است.
+| موضوع | شناسه زیرشاخه‌های مقصد | نحوه ادغام |
+|---|---|---|
+| Automata، State Machines، Computational Geometry | `KB03-01`، `KB03-02` | الگوریتم‌های کلاسیک و گراف؛ کاربرد گرافی به موارد دارای ساختار گراف محدود است. |
+| Compression، Coding | `KB03-01`، `KB02-26` | روش‌های فشرده‌سازی و کدگذاری در KB03؛ مسئله کاهش حجم و هزینه محاسباتی/انتقال در KB02. |
+| Convex، Nonconvex، Continuous، Discrete Optimization | `KB03-04` | انواع مسائل بهینه‌سازی، نه الگوریتم‌های منفرد. |
+| Interior Point، Newton، SQP، Quasi-Newton | `KB03-04`، `KB03-03` | روش‌های بهینه‌سازی؛ کاربرد Newton برای حل عددی معادلات در KB03-03. |
+| Queueing، System Dynamics، Stochastic Models | `KB01-06`، `KB03-10` | مبانی تحقیق در عملیات و روش‌های شبیه‌سازی. |
+| Self-Supervised Learning، Contrastive Learning | `KB01-10`، `KB03-13`، `KB03-32` | شیوه یادگیری و روش‌های یادگیری عمیق و بازنمایی؛ دو مفهوم متمایز. |
+| Dataset Distillation | `KB03-21` | تولید و بهینه‌سازی مجموعه‌داده نماینده؛ متمایز از تقطیر دانش مدل. |
+| Model Unlearning، Test-Time Adaptation | `KB03-23`، `KB03-25`، `KB03-39` | تغییر هدفمند دانش مدل، تطبیق در زمان آزمون و کاربرد Unlearning در حریم خصوصی. |
+| World Models | `KB03-10`، `KB03-11` | مدل‌سازی محیط برای شبیه‌سازی و برنامه‌ریزی/تصمیم‌گیری/کنترل مبتنی بر مدل. |
+| Harness Engineering | `KB05-08` | معماری اجرای عامل‌ها. |
+| Agent Cognition Patterns | `KB05-07` | معماری استدلال و مدیریت وضعیت داخلی؛ پذیرش هر الگو مشروط به شواهد کارایی. |
+| Model Versioning، Checkpointing | `KB05-15` | معماری چرخه عمر مدل. |
+
+**وضعیت: ادغام هر ۱۲ گروه انجام شده است.** تعداد خانواده‌ها همچنان ۱۵۰ است. ثبت این مفاهیم به معنی احراز کامل شواهد کارایی هر روش یا پایان ممیزی جامعیت نیست؛ موارد مشروط، به‌ویژه Agent Cognition Patterns، با همان شرط اعتبارسنجی حفظ شده‌اند. هیچ رابطه انتخاب راهکار یا پایپ‌لاین بین طبقات (مرحله دوم و سوم) ایجاد نشده است.
 
 ## ۶. کارهای باقی‌مانده در مرحله اول
 
