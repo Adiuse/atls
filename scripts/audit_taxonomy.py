@@ -634,6 +634,79 @@ ANCHOR_CARD_JS = r"""
 """
 
 
+UNNAMED_CARD_JS = r"""
+(known) => {
+  const pattern = /^\s*([\d,]+)\s+Algorithms?\s*$/i;
+  const nodes = [...document.querySelectorAll('body *')].filter(e =>
+    e.getClientRects().length && pattern.test(e.innerText || '') &&
+    ![...e.children].some(c => c.getClientRects().length && pattern.test(c.innerText || '')));
+  const counts = new Map();
+  for (const n of nodes) for (let p = n; p; p = p.parentElement)
+    counts.set(p, (counts.get(p) || 0) + 1);
+  const norm = s => (s || '').trim().replace(/\s+/g, ' ');
+  const knownText = new Set(known.filter(x => x.name).map(x => norm(x.text)));
+  const signature = e => [e.tagName, e.getAttribute('class') || ''].join(':');
+  const cards = nodes.map(n => {
+    let card = n;
+    while (card.parentElement && card.parentElement !== document.body && counts.get(card.parentElement) === 1)
+      card = card.parentElement;
+    return {n, card, text: (card.innerText || '').trim()};
+  });
+  return cards.filter(({n, card, text}) => {
+    if (!/^0\s+Algorithms?$/i.test(text)) return false;
+    // A real count-only card must be a peer of known named source cards,
+    // not an unrelated total elsewhere on the page.
+    return cards.filter(p => p.card !== card && p.card.parentElement === card.parentElement &&
+      knownText.has(norm(p.text)) &&
+      (signature(p.card) === signature(card) || signature(p.n) === signature(n))).length >= 2;
+  }).map(({card, text}) => {
+    const a = card.matches('a[href]') ? card : card.querySelector('a[href]');
+    return {name:null, algorithm_count:0, href:a?.href || null, text,
+      identity_status:'missing_source_name', extraction_method:'unnamed_peer_card',
+      source_page:location.href, card_html:card.outerHTML};
+  });
+}
+"""
+
+
+def valid_aw_variation(card):
+    count = card.get("algorithm_count")
+    if type(count) is not int or count < 0:
+        return False
+    if card.get("name"):
+        return bool(card.get("href"))
+    # Missing names and links are retained only with captured source evidence.
+    page = urllib.parse.urlparse(card.get("source_page") or "")
+    return (count == 0 and card.get("name") is None
+            and card.get("identity_status") == "missing_source_name"
+            and card.get("extraction_method") == "unnamed_peer_card"
+            and page.scheme == "https" and page.netloc == urllib.parse.urlparse(AW).netloc
+            and page.path.rstrip("/") == "/variations"
+            and bool(re.fullmatch(r"0\s+Algorithms?", card.get("text", "").strip(), re.I))
+            and isinstance(card.get("card_html"), str) and bool(card["card_html"].strip()))
+
+
+def reconcile_aw_variations(previous, candidate, expected, expected_algorithms):
+    # Reconcile card occurrences, not distinct names/URLs; preserve old order
+    # and IDs. Never add a placeholder merely to satisfy the advertised count.
+    if (len(candidate) != expected or not all(valid_aw_variation(x) for x in candidate)
+            or sum(x["algorithm_count"] for x in candidate) != expected_algorithms):
+        return None
+    def key(x):
+        return (x.get("href"), x.get("name"), x.get("algorithm_count"))
+    remaining = collections.Counter(key(x) for x in previous)
+    additions = []
+    for item in candidate:
+        k = key(item)
+        if remaining[k]:
+            remaining[k] -= 1
+        else:
+            additions.append(item)
+    if any(remaining.values()) or len(previous) + len(additions) != expected:
+        return None
+    return previous + additions
+
+
 def repair_aw_problem_snapshot(snapshot, directory, metadata_path):
     """Retry only the incomplete listing; do not download the successful CSV again."""
     from playwright.sync_api import sync_playwright
@@ -648,6 +721,7 @@ def repair_aw_problem_snapshot(snapshot, directory, metadata_path):
             url = AW + "/variations"
             current = page_cards(page, url)
             anchors = page.evaluate(ANCHOR_CARD_JS, "variation")
+            unnamed = page.evaluate(UNNAMED_CARD_JS, current)
             # Preserve the original evidence; do not replace it with a smaller,
             # differently counted or otherwise inconsistent extraction.
             backup = directory / "browser-snapshot-original.json"
@@ -655,16 +729,13 @@ def repair_aw_problem_snapshot(snapshot, directory, metadata_path):
                 save_json(backup, snapshot)
             save_json(directory / "variation-recheck.json",
                       {"retrieved_at": now(), "url": url, "expected": expected,
-                       "count_based_cards": current, "route_anchors": anchors})
-            old_keys = collections.Counter((x.get("href"), x.get("name")) for x in previous)
-            for candidate in (current, anchors):
-                keys = collections.Counter((x.get("href"), x.get("name")) for x in candidate)
-                if (len(candidate) == expected
-                        and not (old_keys - keys)
-                        and all(x.get("href") for x in candidate)
-                        and all(isinstance(x.get("algorithm_count"), int) for x in candidate)
-                        and sum(x["algorithm_count"] for x in candidate) == snapshot["expected_algorithms"]):
-                    snapshot = {**snapshot, "variations": candidate, "listing_rechecked_at": now()}
+                       "count_based_cards": current, "route_anchors": anchors,
+                       "unnamed_peer_cards": unnamed})
+            for candidate in (current, anchors, current + unnamed, anchors + unnamed):
+                reconciled = reconcile_aw_variations(previous, candidate, expected,
+                                                     snapshot["expected_algorithms"])
+                if reconciled is not None:
+                    snapshot = {**snapshot, "variations": reconciled, "listing_rechecked_at": now()}
                     save_json(metadata_path, snapshot)
                     return snapshot
             # The original listing remains authoritative until the discrepancy
@@ -769,12 +840,17 @@ def extract_algorithm_wiki(fetch, out):
     expected_a = snapshot["expected_algorithms"]
     # Rows may repeat across problem variants. Preserve all source rows.
     complete_a = expected_a is not None and observed == expected_a and snapshot["displayed_algorithms"] == expected_a
-    problem_meta = {"complete": expected is not None and basis != "unreconciled" and bool(families) and bool(variations),
+    variation_counts_valid = (bool(variations) and all(valid_aw_variation(x) for x in variations)
+                              and sum(x["algorithm_count"] for x in variations) == expected_a)
+    problem_meta = {"complete": expected is not None and basis != "unreconciled" and bool(families) and variation_counts_valid,
                     "expected": expected, "observed": len(variations) if basis != "families_plus_variations" else len(problems),
                     "total_records_including_families": len(problems), "listing_recheck_error": listing_error,
                     "variation_algorithm_count_sum": sum(x["algorithm_count"] for x in variations if isinstance(x.get("algorithm_count"), int)),
                     "reused_variation_urls": {k: v for k, v in collections.Counter(x.get("href") for x in variations).items() if v > 1},
                     "families": len(families), "variations": len(variations), "count_basis": basis,
+                    "variations_missing_source_name": sum(not x.get("name") for x in variations),
+                    "variations_missing_source_url": sum(not x.get("href") for x in variations),
+                    "variation_counts_valid": variation_counts_valid,
                     "records_with_export_context": sum(bool(r["context"]["export_context"]) for r in problems),
                     "records_with_source_problem_statement": sum(any(c["statement"] for c in r["context"]["export_context"]) for r in problems),
                     "context_limit": "Problem cards plus matching official export fields; a missing statement remains missing.",
@@ -1251,7 +1327,19 @@ def self_test():
         assert parsed[1]["context"]["source_algorithm_id"] == "2"
         extra = table_rows(["name", "name", ""], [["a", "b", "c", "d"]])[0]
         assert list(extra.values()) == ["a", "b", "c", ["d"]]
-    print("ATLS offline self-test: PASS (taxonomy, source identities, pagination, missing CSV name, deterministic screening)")
+    first = {"name": "Alpha", "href": AW + "/a", "algorithm_count": 1}
+    second = {"name": "Beta", "href": AW + "/b", "algorithm_count": 2}
+    anonymous = {"name": None, "href": None, "algorithm_count": 0, "text": "0 Algorithms",
+                 "identity_status": "missing_source_name", "extraction_method": "unnamed_peer_card",
+                 "source_page": AW + "/variations", "card_html": "<div><p>0 Algorithms</p></div>"}
+    prior = [first, second]
+    assert reconcile_aw_variations(prior, [second, anonymous, first], 3, 3) == prior + [anonymous]
+    assert reconcile_aw_variations(prior, [first, second], 3, 3) is None
+    assert reconcile_aw_variations(prior, [first, second, {**anonymous, "card_html": ""}], 3, 3) is None
+    assert reconcile_aw_variations(prior, [first, second, {**anonymous, "algorithm_count": 1}], 3, 3) is None
+    assert reconcile_aw_variations(prior, [first, first, anonymous], 3, 3) is None
+    assert reconcile_aw_variations(prior, [first, {**second, "algorithm_count": 1}, anonymous], 3, 2) is None
+    print("ATLS offline self-test: PASS (taxonomy, source identities, pagination, missing names, variation reconciliation, deterministic screening)")
 
 
 if __name__ == "__main__":
