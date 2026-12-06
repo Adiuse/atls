@@ -1,0 +1,16 @@
+{
+  "records": 26216,
+  "manual_decisions": 0,
+  "rule_applied_records": 0,
+  "prior_reviews_preserved": 103,
+  "prior_reviews_not_transferred": 103,
+  "recorded": 0,
+  "settled": 0,
+  "unreviewed": 26216,
+  "not_settled": 26216,
+  "rule_conflicts": 0,
+  "status_counts": {},
+  "next_packet": "0001.jsonl",
+  "semantic_review_complete": false,
+  "scientific_coverage_confirmed": false
+}

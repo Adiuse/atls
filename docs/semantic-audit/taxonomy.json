@@ -1,0 +1,602 @@
+{
+  "KB01-01": {
+    "title": "مبانی الگوریتم",
+    "scope": "ساختار داده، پیچیدگی زمانی و فضایی، محاسبه‌پذیری"
+  },
+  "KB01-02": {
+    "title": "ریاضیات گسسته",
+    "scope": "مجموعه‌ها، ترکیبیات، گراف‌ها"
+  },
+  "KB01-03": {
+    "title": "ریاضیات پیوسته",
+    "scope": "جبر خطی، حسابان، محاسبات عددی"
+  },
+  "KB01-04": {
+    "title": "آمار و احتمال",
+    "scope": "توزیع‌ها، تخمین، عدم قطعیت، آزمون فرض"
+  },
+  "KB01-05": {
+    "title": "منطق ریاضی",
+    "scope": "منطق گزاره‌ای، مرتبه اول، استنتاج و اثبات"
+  },
+  "KB01-06": {
+    "title": "تحقیق در عملیات (OR)",
+    "scope": "بهینه‌سازی، شبیه‌سازی، نظریه صف، تصمیم‌گیری؛ نظریه و مدل‌های صف (Queueing)، System Dynamics و مدل‌های تصادفی (Stochastic Models) در مبانی تحقیق در عملیات"
+  },
+  "KB01-07": {
+    "title": "نظریه تصمیم و بازی",
+    "scope": "مطلوبیت، ریسک، تعامل و رقابت"
+  },
+  "KB01-08": {
+    "title": "نظریه کنترل",
+    "scope": "سیستم‌های پویا، بازخورد و کنترل"
+  },
+  "KB01-09": {
+    "title": "مبانی علم داده",
+    "scope": "انواع داده، کیفیت، نمایش و ساختار داده"
+  },
+  "KB01-10": {
+    "title": "یادگیری ماشین",
+    "scope": "اصول یادگیری، تعمیم، انواع یادگیری؛ یادگیری خودنظارتی (Self-Supervised Learning) به‌عنوان شیوه یادگیری"
+  },
+  "KB01-11": {
+    "title": "یادگیری عمیق",
+    "scope": "شبکه‌های عصبی، آموزش و استنتاج"
+  },
+  "KB01-12": {
+    "title": "هوش مصنوعی مولد",
+    "scope": "مدل‌های بنیادی، LLM، مدل‌های چندوجهی"
+  },
+  "KB01-13": {
+    "title": "پردازش زبان طبیعی",
+    "scope": "نمایش و پردازش زبان"
+  },
+  "KB01-14": {
+    "title": "بازیابی اطلاعات",
+    "scope": "ایندکس، ارتباط معنایی و رتبه‌بندی"
+  },
+  "KB01-15": {
+    "title": "مهندسی دانش",
+    "scope": "Ontology، Knowledge Graph، نمایش دانش"
+  },
+  "KB01-16": {
+    "title": "پردازش سیگنال و تصویر",
+    "scope": "اصول تحلیل داده‌های صوتی، تصویری و حسگرها"
+  },
+  "KB01-17": {
+    "title": "مبانی عمومی هوش مصنوعی و عامل‌های هوشمند",
+    "scope": "مبانی عامل، محیط، هدف و رفتار هوشمند"
+  },
+  "KB01-18": {
+    "title": "مبانی سیستم‌های داده و محاسبات",
+    "scope": "مفاهیم داده، سیستم‌های محاسباتی و محاسبات موازی و توزیع‌شده"
+  },
+  "KB02-01": {
+    "title": "جست‌وجو و مسیریابی",
+    "scope": "جست‌وجوی حالت، یافتن مسیر، پیمایش گراف"
+  },
+  "KB02-02": {
+    "title": "بهینه‌سازی",
+    "scope": "یافتن بهترین جواب، بهینه‌سازی چندهدفه، تخصیص منابع"
+  },
+  "KB02-03": {
+    "title": "حل قیود",
+    "scope": "یافتن جواب معتبر، تشخیص تناقض، امکان‌پذیری"
+  },
+  "KB02-04": {
+    "title": "زمان‌بندی و تخصیص",
+    "scope": "ترتیب عملیات، ظرفیت، زمان و منابع"
+  },
+  "KB02-05": {
+    "title": "استدلال منطقی",
+    "scope": "استنتاج، اثبات، بررسی سازگاری"
+  },
+  "KB02-06": {
+    "title": "استدلال احتمالاتی",
+    "scope": "تصمیم‌گیری با اطلاعات ناقص و نامطمئن"
+  },
+  "KB02-07": {
+    "title": "محاسبات ریاضی",
+    "scope": "حل معادلات، تخمین و محاسبات عددی"
+  },
+  "KB02-08": {
+    "title": "بازیابی اطلاعات",
+    "scope": "جست‌وجوی معنایی، رتبه‌بندی، یافتن شواهد"
+  },
+  "KB02-09": {
+    "title": "استخراج دانش",
+    "scope": "شناسایی موجودیت، رابطه، واقعیت و قاعده"
+  },
+  "KB02-10": {
+    "title": "دسترسی به دانش خارجی",
+    "scope": "انتقال اطلاعات معتبر به مدل در زمان نیاز"
+  },
+  "KB02-11": {
+    "title": "حافظه و زمینه",
+    "scope": "حفظ، بازیابی، فشرده‌سازی و به‌روزرسانی اطلاعات"
+  },
+  "KB02-12": {
+    "title": "پیش‌بینی",
+    "scope": "رگرسیون، پیش‌بینی سری زمانی، تخمین"
+  },
+  "KB02-13": {
+    "title": "تشخیص و طبقه‌بندی",
+    "scope": "شناسایی اشیا، دسته‌بندی، تشخیص ناهنجاری"
+  },
+  "KB02-14": {
+    "title": "کشف الگو",
+    "scope": "خوشه‌بندی، کشف وابستگی و ساختار پنهان"
+  },
+  "KB02-15": {
+    "title": "تحلیل علّی",
+    "scope": "کشف یا تخمین روابط علت و معلولی"
+  },
+  "KB02-16": {
+    "title": "برنامه‌ریزی و تصمیم‌گیری",
+    "scope": "انتخاب اقدامات، توالی وظایف، تصمیم‌گیری چندمرحله‌ای"
+  },
+  "KB02-17": {
+    "title": "کنترل و ناوبری",
+    "scope": "هدایت سیستم‌های پویا، ربات و عامل هوشمند"
+  },
+  "KB02-18": {
+    "title": "شبیه‌سازی",
+    "scope": "مدل‌سازی رفتار و تحلیل سناریوها"
+  },
+  "KB02-19": {
+    "title": "پردازش داده",
+    "scope": "پاک‌سازی، تقسیم‌بندی، تبدیل و یکپارچه‌سازی"
+  },
+  "KB02-20": {
+    "title": "تولید و برچسب‌گذاری داده",
+    "scope": "ساخت نمونه و داده آموزشی"
+  },
+  "KB02-21": {
+    "title": "یادگیری و تخصصی‌سازی",
+    "scope": "فراگیری قابلیت‌ها و دانش تخصصی"
+  },
+  "KB02-22": {
+    "title": "انتقال دانش",
+    "scope": "انتقال قابلیت یا دانش میان مدل‌ها"
+  },
+  "KB02-23": {
+    "title": "درک محتوا",
+    "scope": "فهم متن، تصویر، صوت، ویدئو و داده ترکیبی"
+  },
+  "KB02-24": {
+    "title": "تولید محتوا",
+    "scope": "تولید متن، کد، تصویر، صوت و ویدئو"
+  },
+  "KB02-25": {
+    "title": "همکاری و هماهنگی",
+    "scope": "تقسیم وظایف و هماهنگی چند عامل"
+  },
+  "KB02-26": {
+    "title": "کارایی محاسباتی",
+    "scope": "کاهش زمان، حافظه، هزینه و مصرف منابع؛ مسائل کاهش حجم داده و هزینه ذخیره‌سازی یا انتقال (Compression)"
+  },
+  "KB02-27": {
+    "title": "صحت و قابلیت اطمینان",
+    "scope": "احراز صحت نتیجه، مقابله با خطا و عدم قطعیت"
+  },
+  "KB02-28": {
+    "title": "توصیه و شخصی‌سازی",
+    "scope": "Recommendation، Personalization"
+  },
+  "KB02-29": {
+    "title": "تطبیق و هم‌ترازی",
+    "scope": "Entity Alignment، Graph Matching، Record Linkage"
+  },
+  "KB02-30": {
+    "title": "بازنمایی داده و کاهش ابعاد",
+    "scope": "Feature Representation، Dimensionality Reduction"
+  },
+  "KB02-31": {
+    "title": "امنیت و حفاظت اطلاعات",
+    "scope": "مقابله با حملات خصمانه، حفاظت حریم خصوصی"
+  },
+  "KB03-01": {
+    "title": "الگوریتم‌های کلاسیک",
+    "scope": "Sorting، Searching، Hashing، Dynamic Programming؛ اتوماتا (Automata)، ماشین‌های حالت (State Machines)، الگوریتم‌های هندسه محاسباتی (Computational Geometry)، فشرده‌سازی داده (Compression) و کدگذاری (Coding، از جمله کدگذاری منبع و تصحیح خطا)"
+  },
+  "KB03-02": {
+    "title": "الگوریتم‌های گراف",
+    "scope": "Dijkstra، A*، BFS، DFS، Network Flow؛ الگوریتم‌های گراف انتقال حالت (State-Transition Graphs) برای مسائل Automata و State Machines و الگوریتم‌های گرافی مسائل هندسی، در مواردی که ساختار مسئله گرافی است"
+  },
+  "KB03-03": {
+    "title": "محاسبات عددی",
+    "scope": "Numerical Methods، Linear Algebra، Equation Solving؛ روش Newton برای حل عددی معادلات و دستگاه معادلات"
+  },
+  "KB03-04": {
+    "title": "بهینه‌سازی ریاضی",
+    "scope": "LP، MILP، NLP، MINLP، Simplex، Branch and Cut؛ انواع مسئله Convex Optimization، Nonconvex Optimization، Continuous Optimization و Discrete Optimization؛ روش‌های حل Interior Point، Newton، SQP (Sequential Quadratic Programming) و Quasi-Newton"
+  },
+  "KB03-05": {
+    "title": "بهینه‌سازی تحت عدم قطعیت",
+    "scope": "Robust Optimization، Stochastic Programming"
+  },
+  "KB03-06": {
+    "title": "روش‌های فراابتکاری",
+    "scope": "Genetic Algorithms، Particle Swarm، Simulated Annealing"
+  },
+  "KB03-07": {
+    "title": "حل قیود",
+    "scope": "CSP، SAT، SMT، Constraint Programming"
+  },
+  "KB03-08": {
+    "title": "استنتاج نمادین",
+    "scope": "Rule-Based، Deductive، Inductive، Abductive Reasoning"
+  },
+  "KB03-09": {
+    "title": "استنتاج احتمالاتی",
+    "scope": "Bayesian Networks، Markov Models، Monte Carlo"
+  },
+  "KB03-10": {
+    "title": "شبیه‌سازی",
+    "scope": "Discrete Event، Agent-Based، Monte Carlo Simulation؛ شبیه‌سازی سیستم‌های صف (Queueing Simulation)، System Dynamics و شبیه‌سازی مدل‌های تصادفی (Stochastic Models)؛ World Models برای مدل‌سازی و پیش‌بینی دینامیک محیط در صورت استفاده برای شبیه‌سازی"
+  },
+  "KB03-11": {
+    "title": "برنامه‌ریزی و کنترل",
+    "scope": "Classical Planning، MDP، MPC؛ World Models در برنامه‌ریزی، تصمیم‌گیری و کنترل مبتنی بر مدل، با پیش‌بینی پیامد اقدامات"
+  },
+  "KB03-12": {
+    "title": "یادگیری ماشین کلاسیک",
+    "scope": "Regression، SVM، Random Forest، Boosting، Clustering"
+  },
+  "KB03-13": {
+    "title": "یادگیری عمیق",
+    "scope": "CNN، RNN، Transformer، GNN؛ روش‌های Self-Supervised Learning و Contrastive Learning؛ این دو مفهوم الزاماً مترادف نیستند"
+  },
+  "KB03-14": {
+    "title": "یادگیری تقویتی",
+    "scope": "Q-Learning، Policy Gradient، Offline RL"
+  },
+  "KB03-15": {
+    "title": "تحلیل علّی",
+    "scope": "Causal Discovery، Causal Inference"
+  },
+  "KB03-16": {
+    "title": "استخراج و نمایش دانش",
+    "scope": "NER، Relation Extraction، Ontology Learning"
+  },
+  "KB03-17": {
+    "title": "بازیابی اطلاعات",
+    "scope": "BM25، Dense Retrieval، Hybrid Search، Reranking"
+  },
+  "KB03-18": {
+    "title": "دسترسی به دانش خارجی",
+    "scope": "RAG، GraphRAG، Long Context، MeMo"
+  },
+  "KB03-19": {
+    "title": "مهندسی زمینه و حافظه",
+    "scope": "Context Engineering، Memory Retrieval، Context Compression"
+  },
+  "KB03-20": {
+    "title": "پردازش داده",
+    "scope": "Cleaning، Normalization، Deduplication، Semantic Chunking"
+  },
+  "KB03-21": {
+    "title": "تولید داده",
+    "scope": "Synthetic Data، Data Augmentation، Self-Instruct؛ Dataset Distillation برای ساخت یا بهینه‌سازی یک مجموعه‌داده کوچک نماینده با هدف حفظ کارایی یادگیری؛ متمایز از Knowledge Distillation میان مدل‌ها"
+  },
+  "KB03-22": {
+    "title": "برچسب‌گذاری داده",
+    "scope": "Active Learning، Weak Supervision، Pseudo-Labeling"
+  },
+  "KB03-23": {
+    "title": "تخصصی‌سازی مدل",
+    "scope": "Fine-Tuning، LoRA، PEFT، Transfer Learning؛ روش‌های تغییر هدفمند دانش مدل، از جمله Machine/Model Unlearning برای کاهش یا حذف اثر داده یا دانش هدف؛ Unlearning معادل Fine-Tuning نیست"
+  },
+  "KB03-24": {
+    "title": "انتقال دانش",
+    "scope": "Teacher-Student، Knowledge Distillation"
+  },
+  "KB03-25": {
+    "title": "یادگیری تطبیقی",
+    "scope": "Continual Learning، Meta-Learning، Few-Shot Learning؛ Test-Time Adaptation برای تطبیق مدل یا رفتار آن با داده و شرایط زمان آزمون/استنتاج"
+  },
+  "KB03-26": {
+    "title": "استدلال مدل‌های زبانی",
+    "scope": "CoT، Tree of Thoughts، Self-Consistency، Test-Time Compute"
+  },
+  "KB03-27": {
+    "title": "مهندسی تعامل با مدل",
+    "scope": "Prompt Engineering، Structured Output، Tool Calling"
+  },
+  "KB03-28": {
+    "title": "پردازش چندوجهی",
+    "scope": "Multimodal Learning، Data Fusion"
+  },
+  "KB03-29": {
+    "title": "مدل‌های مولد",
+    "scope": "Autoregressive، Diffusion، GAN، VAE"
+  },
+  "KB03-30": {
+    "title": "بهینه‌سازی اجرای مدل",
+    "scope": "Quantization، Pruning، Caching، Speculative Decoding"
+  },
+  "KB03-31": {
+    "title": "کشف و توسعه الگوریتم",
+    "scope": "Program Synthesis، Algorithm Discovery، AutoML"
+  },
+  "KB03-32": {
+    "title": "یادگیری بازنمایی و مهندسی ویژگی",
+    "scope": "Representation Learning، Metric Learning، Feature Selection، Dimensionality Reduction؛ Self-Supervised Learning و Contrastive Learning در یادگیری بازنمایی و ویژگی‌ها"
+  },
+  "KB03-33": {
+    "title": "الگوریتم‌های توصیه‌گر",
+    "scope": "Collaborative Filtering، Recommendation"
+  },
+  "KB03-34": {
+    "title": "الگوریتم‌های تطبیق و هم‌ترازی",
+    "scope": "Graph Matching، Entity Alignment، Image Registration"
+  },
+  "KB03-35": {
+    "title": "روش‌های تخصصی پردازش زبان",
+    "scope": "Parsing و روش‌های تحلیل زبان"
+  },
+  "KB03-36": {
+    "title": "روش‌های پردازش تصویر، صوت و سیگنال",
+    "scope": "Image Registration، Signal Processing و سایر روش‌های تخصصی"
+  },
+  "KB03-37": {
+    "title": "روش‌های سری زمانی و تخمین حالت",
+    "scope": "Time Series Methods، State Estimation"
+  },
+  "KB03-38": {
+    "title": "الگوریتم‌های موازی و توزیع‌شده",
+    "scope": "Parallel Algorithms، Distributed Processing"
+  },
+  "KB03-39": {
+    "title": "روش‌های امنیت و حریم خصوصی AI",
+    "scope": "Adversarial Defense، Machine Unlearning، حفاظت حریم خصوصی؛ Model Unlearning (Machine Unlearning) در کاربردهای امنیتی یا حفاظت حریم خصوصی؛ تحقق حذف اثر داده باید ارزیابی شود"
+  },
+  "KB03-40": {
+    "title": "روش‌های تحلیل تصمیم و ریسک",
+    "scope": "Decision Analysis، Risk Analysis"
+  },
+  "KB04-01": {
+    "title": "Solverهای بهینه‌سازی",
+    "scope": "SCIP، Gurobi، HiGHS، CPLEX"
+  },
+  "KB04-02": {
+    "title": "ابزارهای مدل‌سازی ریاضی",
+    "scope": "Pyomo، CVXPY، JuMP"
+  },
+  "KB04-03": {
+    "title": "Solverهای قیود و منطق",
+    "scope": "Z3، OR-Tools CP-SAT، MiniZinc"
+  },
+  "KB04-04": {
+    "title": "موتورهای قواعد و استنتاج",
+    "scope": "Prolog، Drools، RDF Reasoners"
+  },
+  "KB04-05": {
+    "title": "ابزارهای اثبات رسمی",
+    "scope": "Lean، Rocq، Isabelle"
+  },
+  "KB04-06": {
+    "title": "محاسبات علمی",
+    "scope": "NumPy، SciPy، SymPy"
+  },
+  "KB04-07": {
+    "title": "تحلیل گراف",
+    "scope": "NetworkX، igraph"
+  },
+  "KB04-08": {
+    "title": "شبیه‌سازی",
+    "scope": "SimPy، Mesa"
+  },
+  "KB04-09": {
+    "title": "یادگیری ماشین",
+    "scope": "scikit-learn، XGBoost، LightGBM"
+  },
+  "KB04-10": {
+    "title": "یادگیری عمیق",
+    "scope": "PyTorch، TensorFlow، JAX"
+  },
+  "KB04-11": {
+    "title": "آموزش و تخصصی‌سازی مدل",
+    "scope": "Transformers، PEFT، TRL"
+  },
+  "KB04-12": {
+    "title": "خانواده مدل‌های آماده",
+    "scope": "LLM، SLM، Embedding، Reranker، VLM"
+  },
+  "KB04-13": {
+    "title": "پردازش و آماده‌سازی داده",
+    "scope": "Pandas، Polars، Apache Arrow"
+  },
+  "KB04-14": {
+    "title": "برچسب‌گذاری و تولید داده",
+    "scope": "Label Studio، Snorkel، Distilabel"
+  },
+  "KB04-15": {
+    "title": "موتورهای بازیابی اطلاعات",
+    "scope": "Elasticsearch، OpenSearch، FAISS"
+  },
+  "KB04-16": {
+    "title": "پایگاه‌های دانش و برداری",
+    "scope": "Qdrant، Milvus، Neo4j، RDF Stores"
+  },
+  "KB04-17": {
+    "title": "فریم‌ورک‌های AI و Agent",
+    "scope": "LangGraph، LlamaIndex، AutoGen، DSPy"
+  },
+  "KB04-18": {
+    "title": "اجرای بهینه مدل‌ها",
+    "scope": "vLLM، llama.cpp، ONNX Runtime"
+  },
+  "KB04-19": {
+    "title": "ابزارهای ارزیابی",
+    "scope": "Ragas، DeepEval، promptfoo"
+  },
+  "KB04-20": {
+    "title": "پایش و ردیابی عملکرد",
+    "scope": "MLflow، Langfuse، OpenTelemetry"
+  },
+  "KB04-21": {
+    "title": "ابزارهای داده ساختاریافته و پرس‌وجو",
+    "scope": "خانواده ابزارهای ذخیره، پردازش و پرس‌وجوی داده ساختاریافته"
+  },
+  "KB04-22": {
+    "title": "ابزارهای تخصصی پردازش متن، تصویر، صوت و سری زمانی",
+    "scope": "خانواده ابزارهای تخصصی این انواع داده"
+  },
+  "KB04-23": {
+    "title": "ابزارهای محاسبات موازی و توزیع‌شده",
+    "scope": "خانواده ابزارهای اجرای محاسبات موازی و توزیع‌شده"
+  },
+  "KB05-01": {
+    "title": "سیستم‌های قطعی و کلاسیک",
+    "scope": "Rule-Based، Algorithmic Systems"
+  },
+  "KB05-02": {
+    "title": "معماری نمادین",
+    "scope": "Symbolic Engine، Expert Systems"
+  },
+  "KB05-03": {
+    "title": "معماری عصبی–نمادین",
+    "scope": "Neuro-Symbolic AI، LLM + Solver"
+  },
+  "KB05-04": {
+    "title": "معماری ترکیبی",
+    "scope": "Hybrid AI، Ensemble، Cascade"
+  },
+  "KB05-05": {
+    "title": "معماری دسترسی به دانش",
+    "scope": "RAG، GraphRAG، Agentic RAG"
+  },
+  "KB05-06": {
+    "title": "معماری حافظه",
+    "scope": "Working، Episodic، Semantic Memory Systems"
+  },
+  "KB05-07": {
+    "title": "معماری استدلال",
+    "scope": "Reasoning، Planner-Executor، Verifier؛ Agent Cognition Patterns برای مدل‌سازی، پایش و مدیریت وضعیت شناختی/داخلی عامل؛ ثبت و پذیرش هر الگو به‌عنوان راهکار معتبر مشروط به شواهد کارایی آن است"
+  },
+  "KB05-08": {
+    "title": "معماری عامل‌محور",
+    "scope": "Agentic AI، ReAct، Autonomous Agents؛ Harness Engineering برای طراحی محیط اجرا، مدیریت چرخه عمل عامل، ابزارها، وضعیت و سازوکارهای کنترل و بازیابی اجرای آن"
+  },
+  "KB05-09": {
+    "title": "معماری چندعاملی",
+    "scope": "Supervisor، Orchestrator-Workers، Hierarchical Agents"
+  },
+  "KB05-10": {
+    "title": "معماری گردش کار",
+    "scope": "Sequential، Parallel، Conditional Workflows"
+  },
+  "KB05-11": {
+    "title": "معماری ابزارمحور",
+    "scope": "Tool-Augmented AI، Function Calling، MCP"
+  },
+  "KB05-12": {
+    "title": "معماری چندوجهی",
+    "scope": "Multimodal AI Systems"
+  },
+  "KB05-13": {
+    "title": "معماری کنترل انسانی",
+    "scope": "Human-in-the-Loop"
+  },
+  "KB05-14": {
+    "title": "معماری اعتبارسنجی",
+    "scope": "Verification Loops، Evaluator-Optimizer"
+  },
+  "KB05-15": {
+    "title": "معماری سیستم‌های ML",
+    "scope": "Feature Store، Training Pipeline، Model Serving؛ Model Versioning (نسخه‌بندی مدل) و Checkpointing (ذخیره و بازیابی وضعیت آموزش مدل) در چرخه عمر مدل"
+  },
+  "KB05-16": {
+    "title": "معماری اجرای کارآمد",
+    "scope": "Model Routing، Fallback، Batch Inference"
+  },
+  "KB05-17": {
+    "title": "معماری قابل اعتماد",
+    "scope": "Guardrails، Observability، Provenance"
+  },
+  "KB05-18": {
+    "title": "الگوهای نامناسب",
+    "scope": "Anti-Patterns و خطاهای رایج طراحی"
+  },
+  "KB05-19": {
+    "title": "معماری ساختار و جریان داده",
+    "scope": "Feature Store، Schema، Workflow Pipeline"
+  },
+  "KB05-20": {
+    "title": "معماری اجرای پایدار، تعامل و بازخورد",
+    "scope": "Streaming، Agent Resumption، Feedback"
+  },
+  "KB06-01": {
+    "title": "ارزیابی کیفیت داده",
+    "scope": "کامل بودن، صحت، پوشش، سوگیری"
+  },
+  "KB06-02": {
+    "title": "ارزیابی الگوریتم",
+    "scope": "صحت جواب، پیچیدگی، تضمین همگرایی"
+  },
+  "KB06-03": {
+    "title": "ارزیابی بهینه‌سازی",
+    "scope": "Feasibility، Optimality Gap، کیفیت جواب"
+  },
+  "KB06-04": {
+    "title": "ارزیابی مدل‌های ML",
+    "scope": "Accuracy، Precision، Recall، F1، MAE"
+  },
+  "KB06-05": {
+    "title": "ارزیابی بازیابی اطلاعات",
+    "scope": "Recall@K، MRR، NDCG"
+  },
+  "KB06-06": {
+    "title": "ارزیابی مدل‌های مولد",
+    "scope": "صحت محتوا، کیفیت پاسخ، رعایت دستور"
+  },
+  "KB06-07": {
+    "title": "ارزیابی سیستم‌های RAG",
+    "scope": "Groundedness، Faithfulness، صحت استناد"
+  },
+  "KB06-08": {
+    "title": "ارزیابی ایجنت‌ها",
+    "scope": "Task Success، Tool Accuracy، قابلیت تکمیل وظیفه"
+  },
+  "KB06-09": {
+    "title": "اعتبارسنجی علمی",
+    "scope": "صحت شواهد، فرضیات و قابلیت بازتولید"
+  },
+  "KB06-10": {
+    "title": "راستی‌آزمایی رسمی",
+    "scope": "Formal Verification، Theorem Proving"
+  },
+  "KB06-11": {
+    "title": "روش‌های آزمون",
+    "scope": "Unit، Integration، Regression، End-to-End"
+  },
+  "KB06-12": {
+    "title": "ارزیابی تجربی",
+    "scope": "Baseline، Benchmark، Ablation، A/B Testing"
+  },
+  "KB06-13": {
+    "title": "ارزیابی عدم قطعیت",
+    "scope": "Calibration، Confidence، Sensitivity Analysis"
+  },
+  "KB06-14": {
+    "title": "ارزیابی کارایی",
+    "scope": "Latency، Throughput، حافظه، هزینه"
+  },
+  "KB06-15": {
+    "title": "ارزیابی اعتمادپذیری",
+    "scope": "Robustness، Safety، Explainability"
+  },
+  "KB06-16": {
+    "title": "ارزیابی بلوغ فناوری",
+    "scope": "کیفیت شواهد، تکرارپذیری، قابلیت استفاده عملی"
+  },
+  "KB06-17": {
+    "title": "ارزیابی انصاف و سوگیری",
+    "scope": "Bias، Fairness Lens"
+  },
+  "KB06-18": {
+    "title": "ارزیابی امنیت و حریم خصوصی",
+    "scope": "آزمون مقاومت و ارزیابی حفاظت اطلاعات"
+  }
+}

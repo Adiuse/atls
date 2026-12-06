@@ -1,0 +1,185 @@
+{"group":"G16315","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.44","kind":"metric","name":"Accuracy (pose)"}]}
+{"group":"G16316","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.45","kind":"metric","name":"Average accuracy of 3 splits"}]}
+{"group":"G16317","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.46","kind":"metric","name":"Accuracy (Cross-Subject)"}]}
+{"group":"G16318","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.47","kind":"metric","name":"Accuracy (Cross-Setup)"}]}
+{"group":"G16319","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.48","kind":"metric","name":"Accuracy (CV I)"}]}
+{"group":"G16320","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.49","kind":"metric","name":"Accuracy (CV II)"}]}
+{"group":"G16321","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.5","kind":"metric","name":"Accuracy"}]}
+{"group":"G16322","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.0","kind":"metric","name":"Semantic object accuracy"}]}
+{"group":"G16323","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy","Semantic object accuracy"]},"id":"ito_metrics:47.5.0.0","kind":"metric","name":"SOA-C"}]}
+{"group":"G16324","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.1","kind":"metric","name":"Accuracy (5-fold)"}]}
+{"group":"G16325","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.10","kind":"metric","name":"3:1 Accuracy"}]}
+{"group":"G16326","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.11","kind":"metric","name":"Cross-person Accuracy"}]}
+{"group":"G16327","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.12","kind":"metric","name":"ACC"}]}
+{"group":"G16328","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.13","kind":"metric","name":"Pair-level 13-class Acc"}]}
+{"group":"G16329","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.14","kind":"metric","name":"Pair-level 4-class Acc"}]}
+{"group":"G16330","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.15","kind":"metric","name":"Pair-level 6-class Acc"}]}
+{"group":"G16331","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.16","kind":"metric","name":"Session-level 13-class Acc","raw":{"comment":"System output Against References and against the Input sentence"}}]}
+{"group":"G16332","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.17","kind":"metric","name":"Session-level 4-class Acc"}]}
+{"group":"G16333","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.18","kind":"metric","name":"Session-level 6-class Acc"}]}
+{"group":"G16334","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.19","kind":"metric","name":"Accuracy (max)"}]}
+{"group":"G16335","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.2","kind":"metric","name":"Accuracy (8 emotion)"}]}
+{"group":"G16336","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.20","kind":"metric","name":"Accuracy (mean)"}]}
+{"group":"G16337","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.21","kind":"metric","name":"Vid acc@1"}]}
+{"group":"G16338","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.22","kind":"metric","name":"Vid acc@5"}]}
+{"group":"G16339","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.23","kind":"metric","name":"Position Accuracy"}]}
+{"group":"G16340","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.24","kind":"metric","name":"Armstand Accuracy"}]}
+{"group":"G16341","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.25","kind":"metric","name":"No. of Somersaults Accuracy"}]}
+{"group":"G16342","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.26","kind":"metric","name":"No. of Twists Accuracy"}]}
+{"group":"G16343","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.27","kind":"metric","name":"2-Class Accuracy"}]}
+{"group":"G16344","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.28","kind":"metric","name":"Accuracy (5 unseen classes)"}]}
+{"group":"G16345","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.29","kind":"metric","name":"Accuracy (easy)"}]}
+{"group":"G16346","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.3","kind":"metric","name":"Accuracy (7 emotion)"}]}
+{"group":"G16347","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.30","kind":"metric","name":"Accuracy (hard)"}]}
+{"group":"G16348","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.31","kind":"metric","name":"ACCURACY"}]}
+{"group":"G16349","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.32","kind":"metric","name":"Long-Tailed Accuracy"}]}
+{"group":"G16350","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.33","kind":"metric","name":"average top-1 classification accuracy"}]}
+{"group":"G16351","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.34","kind":"metric","name":"Test Accuracy"}]}
+{"group":"G16352","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.35","kind":"metric","name":"Accuracy (training-test)"}]}
+{"group":"G16353","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.36","kind":"metric","name":"Accuracy (Set 1)"}]}
+{"group":"G16354","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.37","kind":"metric","name":"Accuracy (Set 2)"}]}
+{"group":"G16355","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.38","kind":"metric","name":"Accuracy (Cross-View)"}]}
+{"group":"G16356","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.39","kind":"metric","name":"Mean class accuracy"}]}
+{"group":"G16357","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.4","kind":"metric","name":"Avg. Accuracy"}]}
+{"group":"G16358","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.40","kind":"metric","name":"Task 1 Accuracy: all"}]}
+{"group":"G16359","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.41","kind":"metric","name":"Task 1 Accuracy: general purpose"}]}
+{"group":"G16360","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.42","kind":"metric","name":"Task 1 Accuracy: domain specific"}]}
+{"group":"G16361","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.43","kind":"metric","name":"Task 2 Accuracy: all"}]}
+{"group":"G16362","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.44","kind":"metric","name":"Task 2 Accuracy: general purpose"}]}
+{"group":"G16363","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.45","kind":"metric","name":"Task 2 Accuracy: domain specific"}]}
+{"group":"G16364","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.46","kind":"metric","name":"Task 3 Accuracy: all"}]}
+{"group":"G16365","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.47","kind":"metric","name":"Task 3 Accuracy: general purpose"}]}
+{"group":"G16366","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.48","kind":"metric","name":"Task 3 Accuracy: domain specific"}]}
+{"group":"G16367","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.49","kind":"metric","name":"Detection Accuracy"}]}
+{"group":"G16368","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.5","kind":"metric","name":"Accuracy (Body + Fingers joints)"}]}
+{"group":"G16369","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.50","kind":"metric","name":"Unweighted Accuracy"}]}
+{"group":"G16370","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.51","kind":"metric","name":"Acc @ .25m, 2°"}]}
+{"group":"G16371","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.52","kind":"metric","name":"Acc @ .5m, 5°"}]}
+{"group":"G16372","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.53","kind":"metric","name":"Accuracy (Test)"}]}
+{"group":"G16373","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.54","kind":"metric","name":"Denotation accuracy (test)"}]}
+{"group":"G16374","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.55","kind":"metric","name":"IMDB (Acc)"}]}
+{"group":"G16375","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.56","kind":"metric","name":"Yelp 2013 (Acc)"}]}
+{"group":"G16376","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.57","kind":"metric","name":"Yelp 2014 (Acc)"}]}
+{"group":"G16377","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.58","kind":"metric","name":"Accuracy-NM"}]}
+{"group":"G16378","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.59","kind":"metric","name":"Accuracy(stratified10-fold)"}]}
+{"group":"G16379","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.6","kind":"metric","name":"Accuracy (Body joints)"}]}
+{"group":"G16380","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.60","kind":"metric","name":"Intent Accuracy"}]}
+{"group":"G16381","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.61","kind":"metric","name":"Accuracy (Val)"}]}
+{"group":"G16382","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.62","kind":"metric","name":"Accuracy (val)"}]}
+{"group":"G16383","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.63","kind":"metric","name":"Accuracy@5"}]}
+{"group":"G16384","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.64","kind":"metric","name":"Accuracy (Cross-View, Avg)"}]}
+{"group":"G16385","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.65","kind":"metric","name":"matching accuracy"}]}
+{"group":"G16386","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.66","kind":"metric","name":"ImageNet Top-1 Accuracy"}]}
+{"group":"G16387","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.67","kind":"metric","name":"ImageNet Top-5 Accuracy"}]}
+{"group":"G16388","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.68","kind":"metric","name":"Validation Accuracy"}]}
+{"group":"G16389","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.69","kind":"metric","name":"Validation Acc"}]}
+{"group":"G16390","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.7","kind":"metric","name":"Accuracy (Body + Fingers + Face joints)"}]}
+{"group":"G16391","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.70","kind":"metric","name":"Top 1 Accuracy (kNN, k=20)"}]}
+{"group":"G16392","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.71","kind":"metric","name":"Top-10 Accuracy"}]}
+{"group":"G16393","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.72","kind":"metric","name":"In-KB Accuracy"}]}
+{"group":"G16394","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.73","kind":"metric","name":"Top 1 Accuracy - Act."}]}
+{"group":"G16395","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.74","kind":"metric","name":"Top 1 Accuracy - Noun"}]}
+{"group":"G16396","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.75","kind":"metric","name":"Top 1 Accuracy - Verb"}]}
+{"group":"G16397","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.76","kind":"metric","name":"Top 5 Accuracy - Act."}]}
+{"group":"G16398","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.77","kind":"metric","name":"Top 5 Accuracy - Noun"}]}
+{"group":"G16399","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.78","kind":"metric","name":"Top 5 Accuracy - Verb"}]}
+{"group":"G16400","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.79","kind":"metric","name":"Average Incremental Accuracy"}]}
+{"group":"G16401","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.8","kind":"metric","name":"1:3 Accuracy"}]}
+{"group":"G16402","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.80","kind":"metric","name":"ACC@1-50Clients"}]}
+{"group":"G16403","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.81","kind":"metric","name":"ACC@1-10Clients"}]}
+{"group":"G16404","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.82","kind":"metric","name":"ACC@1-100Clients"}]}
+{"group":"G16405","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.83","kind":"metric","name":"Per-Class Accuracy (1-shot)"}]}
+{"group":"G16406","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.84","kind":"metric","name":"Per-Class Accuracy (2-shots)"}]}
+{"group":"G16407","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.85","kind":"metric","name":"Per-Class Accuracy (5-shots)"}]}
+{"group":"G16408","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.86","kind":"metric","name":"Per-Class Accuracy (10-shots)"}]}
+{"group":"G16409","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.87","kind":"metric","name":"Per-Class Accuracy (20-shots)"}]}
+{"group":"G16410","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.88","kind":"metric","name":"Per-Class Accuracy  (2-shots)"}]}
+{"group":"G16411","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.89","kind":"metric","name":"Banking77 (Acc)"}]}
+{"group":"G16412","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.9","kind":"metric","name":"1:1 Accuracy"}]}
+{"group":"G16413","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.90","kind":"metric","name":"CLINC150 (Acc)"}]}
+{"group":"G16414","members":[{"context":{"ancestors":["Performance measure","Accuracy","Accuracy"]},"id":"ito_metrics:47.5.91","kind":"metric","name":"HWU64 (Acc)"}]}
+{"group":"G16415","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.50","kind":"metric","name":"Accuracy (AV I)"}]}
+{"group":"G16416","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.51","kind":"metric","name":"Accuracy (AV II)"}]}
+{"group":"G16417","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.52","kind":"metric","name":"3-fold Accuracy"}]}
+{"group":"G16418","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.53","kind":"metric","name":"Accuracy (High)"}]}
+{"group":"G16419","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.54","kind":"metric","name":"Accuracy (Middle)"}]}
+{"group":"G16420","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.55","kind":"metric","name":"Acc"}]}
+{"group":"G16421","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.56","kind":"metric","name":"Average Per-Class Accuracy"}]}
+{"group":"G16422","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.57","kind":"metric","name":"Top-2 accuracy %"}]}
+{"group":"G16423","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.58","kind":"metric","name":"Top-3 accuracy %"}]}
+{"group":"G16424","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.59","kind":"metric","name":"Seen accuracy"}]}
+{"group":"G16425","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.6","kind":"metric","name":"Contour accuracy"}]}
+{"group":"G16426","members":[{"context":{"ancestors":["Performance measure","Accuracy","Contour accuracy"]},"id":"ito_metrics:47.6.0","kind":"metric","name":"O (Average of Measures)","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G16427","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.60","kind":"metric","name":"Unseen accuracy"}]}
+{"group":"G16428","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.61","kind":"metric","name":"Daily Mail","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16429","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.62","kind":"metric","name":"Accuracy-CN"}]}
+{"group":"G16430","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.63","kind":"metric","name":"Accuracy-NE"}]}
+{"group":"G16431","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.64","kind":"metric","name":"RACE-m","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16432","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.65","kind":"metric","name":"RACE-h","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16433","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.66","kind":"metric","name":"RACE","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16434","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.67","kind":"metric","name":"Accuracy (trained on 10k)"}]}
+{"group":"G16435","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.68","kind":"metric","name":"Accuracy (trained on 1k)"}]}
+{"group":"G16436","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.69","kind":"metric","name":"Out-of-domain","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G16437","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.7","kind":"metric","name":"Blank-level accuracy"}]}
+{"group":"G16438","members":[{"context":{"ancestors":["Performance measure","Accuracy","Blank-level accuracy"]},"id":"ito_metrics:47.7.0","kind":"metric","name":"BA"}]}
+{"group":"G16439","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.70","kind":"metric","name":"Unigram Acc"}]}
+{"group":"G16440","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.71","kind":"metric","name":"Accuracy(10-fold)"}]}
+{"group":"G16441","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.72","kind":"metric","name":"Percentage correct"}]}
+{"group":"G16442","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.73","kind":"metric","name":"Accuracy (LOS>3 Days)"}]}
+{"group":"G16443","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.74","kind":"metric","name":"Accuracy (LOS>7 Days)"}]}
+{"group":"G16444","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.75","kind":"metric","name":"Execution Accuracy"}]}
+{"group":"G16445","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.76","kind":"metric","name":"Exact Match Accuracy"}]}
+{"group":"G16446","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.77","kind":"metric","name":"Accuracy (Dev)"}]}
+{"group":"G16447","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.78","kind":"metric","name":"Accuracy (Test-P)"}]}
+{"group":"G16448","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.79","kind":"metric","name":"Accuracy (Test-U)"}]}
+{"group":"G16449","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.8","kind":"metric","name":"Matched accuracy"}]}
+{"group":"G16450","members":[{"context":{"ancestors":["Performance measure","Accuracy","Matched accuracy"]},"id":"ito_metrics:47.8.0","kind":"metric","name":"Matched"}]}
+{"group":"G16451","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.80","kind":"metric","name":"% Test Accuracy"}]}
+{"group":"G16452","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.81","kind":"metric","name":"% Train Accuracy"}]}
+{"group":"G16453","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.82","kind":"metric","name":"Per-Class Accuracy"}]}
+{"group":"G16454","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.83","kind":"metric","name":"Global Accuracy"}]}
+{"group":"G16455","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.84","kind":"metric","name":"Pixel Accuracy"}]}
+{"group":"G16456","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.85","kind":"metric","name":"mAcc"}]}
+{"group":"G16457","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.86","kind":"metric","name":"oAcc"}]}
+{"group":"G16458","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.87","kind":"metric","name":"Accuracy (anywhere)"}]}
+{"group":"G16459","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.88","kind":"metric","name":"Top-1 Localization Accuracy"}]}
+{"group":"G16460","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.89","kind":"metric","name":"Accuracy (MoF)"}]}
+{"group":"G16461","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.9","kind":"metric","name":"Mismatched accuracy"}]}
+{"group":"G16462","members":[{"context":{"ancestors":["Performance measure","Accuracy","Mismatched accuracy"]},"id":"ito_metrics:47.9.0","kind":"metric","name":"Mismatched"}]}
+{"group":"G16463","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.90","kind":"metric","name":"MRPC","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16464","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.91","kind":"metric","name":"SICK-E","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16465","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.92","kind":"metric","name":"Accuracy (ADD)"}]}
+{"group":"G16466","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.93","kind":"metric","name":"DVD","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G16467","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.94","kind":"metric","name":"Books","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G16468","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.95","kind":"metric","name":"Electronics","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G16469","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.96","kind":"metric","name":"Kitchen","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G16470","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.97","kind":"metric","name":"Mean Acc (Restaurant + Laptop)"}]}
+{"group":"G16471","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.98","kind":"metric","name":"Restaurant (Acc)"}]}
+{"group":"G16472","members":[{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.99","kind":"metric","name":"Laptop (Acc)"}]}
+{"group":"G16473","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:470","kind":"metric","name":"G-Score (BLEU, Accuracy)"}]}
+{"group":"G16474","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:471","kind":"metric","name":"ADD"}]}
+{"group":"G16475","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:472","kind":"metric","name":"DELETE"}]}
+{"group":"G16476","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:473","kind":"metric","name":"KEEP"}]}
+{"group":"G16477","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:474","kind":"metric","name":"SARI"}]}
+{"group":"G16478","members":[{"context":{"ancestors":["Performance measure","SARI"]},"id":"ito_metrics:474.0","kind":"metric","name":"SARI (EASSE>=0.2.1)"}]}
+{"group":"G16479","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:475","kind":"metric","name":"Actions Top-1 (S1)"}]}
+{"group":"G16480","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:476","kind":"metric","name":"Test MRR"}]}
+{"group":"G16481","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:477","kind":"metric","name":"Validation MRR"}]}
+{"group":"G16482","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:478","kind":"metric","name":"FSD"}]}
+{"group":"G16483","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:479","kind":"metric","name":"AUCCESS"}]}
+{"group":"G16484","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:48","kind":"metric","name":"Unlabeled attachment score"}]}
+{"group":"G16485","members":[{"context":{"ancestors":["Performance measure","Unlabeled attachment score"]},"id":"ito_metrics:48.0","kind":"metric","name":"UAS"}]}
+{"group":"G16486","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:480","kind":"metric","name":"Average-per ques."}]}
+{"group":"G16487","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:481","kind":"metric","name":"Descriptive"}]}
+{"group":"G16488","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:482","kind":"metric","name":"Explanatory-per opt."}]}
+{"group":"G16489","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:483","kind":"metric","name":"Explanatory-per ques."}]}
+{"group":"G16490","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:484","kind":"metric","name":"Predictive-per opt."}]}
+{"group":"G16491","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:485","kind":"metric","name":"Predictive-per ques."}]}
+{"group":"G16492","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:486","kind":"metric","name":"Counterfactual-per opt."}]}
+{"group":"G16493","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:487","kind":"metric","name":"Counterfactual-per ques."}]}
+{"group":"G16494","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:488","kind":"metric","name":"SI-SDRi"}]}
+{"group":"G16495","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:489","kind":"metric","name":"SDRi"}]}
+{"group":"G16496","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:49","kind":"metric","name":"Value of Information"}]}
+{"group":"G16497","members":[{"context":{"ancestors":["Performance measure","Value of Information"]},"id":"ito_metrics:49.0","kind":"metric","name":"VOI"}]}
+{"group":"G16498","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:490","kind":"metric","name":"recall@10"}]}
+{"group":"G16499","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:491","kind":"metric","name":"Average Cross-Ent"}]}

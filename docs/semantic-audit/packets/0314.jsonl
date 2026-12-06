@@ -1,0 +1,200 @@
+{"group":"G16500","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:492","kind":"metric","name":"V-Measure"}]}
+{"group":"G16501","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:493","kind":"metric","name":"AVG"}]}
+{"group":"G16502","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:494","kind":"metric","name":"F-BC"}]}
+{"group":"G16503","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:495","kind":"metric","name":"F_NMI"}]}
+{"group":"G16504","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:496","kind":"metric","name":"Cohen's kappa"}]}
+{"group":"G16505","members":[{"context":{"ancestors":["Performance measure","Cohen's kappa"]},"id":"ito_metrics:496.0","kind":"metric","name":"Cohen’s Kappa score"}]}
+{"group":"G16506","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:497","kind":"metric","name":"MCC"}]}
+{"group":"G16507","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:498","kind":"metric","name":"A1"}]}
+{"group":"G16508","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:499","kind":"metric","name":"A2"}]}
+{"group":"G16509","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:5","kind":"metric","name":"Area under curve (AUC), unspecified"}]}
+{"group":"G16510","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.0","kind":"metric","name":"AUC"}]}
+{"group":"G16511","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.1","kind":"metric","name":"AUC0.07"}]}
+{"group":"G16512","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.10","kind":"metric","name":"Val AUC top 2"}]}
+{"group":"G16513","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.11","kind":"metric","name":"Val AUC top 3"}]}
+{"group":"G16514","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.12","kind":"metric","name":"Mean AUC"}]}
+{"group":"G16515","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.13","kind":"metric","name":"ADDS AUC"}]}
+{"group":"G16516","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.14","kind":"metric","name":"AUC (horizon error)"}]}
+{"group":"G16517","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.15","kind":"metric","name":"AUC score"}]}
+{"group":"G16518","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.2","kind":"metric","name":"AUC0.08 private"}]}
+{"group":"G16519","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.3","kind":"metric","name":"AUC-at-0.1 (all)"}]}
+{"group":"G16520","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.4","kind":"metric","name":"AUC (val)"}]}
+{"group":"G16521","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.5","kind":"metric","name":"AUC (test)"}]}
+{"group":"G16522","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.6","kind":"metric","name":"Test AUC top 1"}]}
+{"group":"G16523","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.7","kind":"metric","name":"Test AUC top 2"}]}
+{"group":"G16524","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.8","kind":"metric","name":"Test AUC top 3"}]}
+{"group":"G16525","members":[{"context":{"ancestors":["Performance measure","Area under curve (AUC), unspecified"]},"id":"ito_metrics:5.9","kind":"metric","name":"Val AUC top 1"}]}
+{"group":"G16526","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:50","kind":"metric","name":"Damerau–Levenshtein distance"}]}
+{"group":"G16527","members":[{"context":{"ancestors":["Performance measure","Damerau–Levenshtein distance"]},"id":"ito_metrics:50.0","kind":"metric","name":"DLD"}]}
+{"group":"G16528","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:500","kind":"metric","name":"A3"}]}
+{"group":"G16529","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:501","kind":"metric","name":"ANLI"}]}
+{"group":"G16530","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:502","kind":"metric","name":"RMSE (SE, Gluteus Maximus)"}]}
+{"group":"G16531","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:503","kind":"metric","name":"RMSE (SE, Quadriceps)"}]}
+{"group":"G16532","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:504","kind":"metric","name":"RMSE (SE, Hamstrings)"}]}
+{"group":"G16533","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:505","kind":"metric","name":"V"}]}
+{"group":"G16534","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:506","kind":"metric","name":"Fwβ"}]}
+{"group":"G16535","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:507","kind":"metric","name":"Sm"}]}
+{"group":"G16536","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:508","kind":"metric","name":"relaxFbβ"}]}
+{"group":"G16537","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:509","kind":"metric","name":"{max}Fβ"}]}
+{"group":"G16538","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:51","kind":"metric","name":"Learned perceptual similarity metric"}]}
+{"group":"G16539","members":[{"context":{"ancestors":["Performance measure","Learned perceptual similarity metric"]},"id":"ito_metrics:51.0","kind":"metric","name":"LPIPS"}]}
+{"group":"G16540","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:510","kind":"metric","name":"NSS"}]}
+{"group":"G16541","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:511","kind":"metric","name":"CC"}]}
+{"group":"G16542","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:512","kind":"metric","name":"mean E-Measure"}]}
+{"group":"G16543","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:513","kind":"metric","name":"s-AUC"}]}
+{"group":"G16544","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:514","kind":"metric","name":"AAA"}]}
+{"group":"G16545","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:515","kind":"metric","name":"Hamming Loss"}]}
+{"group":"G16546","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:516","kind":"metric","name":"Attack: AutoAttack"}]}
+{"group":"G16547","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:517","kind":"metric","name":"Attack: DeepFool"}]}
+{"group":"G16548","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:518","kind":"metric","name":"Attack: PGD20"}]}
+{"group":"G16549","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:519","kind":"metric","name":"autoattack"}]}
+{"group":"G16550","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:52","kind":"metric","name":"Maximum mean discrepancy"}]}
+{"group":"G16551","members":[{"context":{"ancestors":["Performance measure","Maximum mean discrepancy"]},"id":"ito_metrics:52.0","kind":"metric","name":"MMD-CD"}]}
+{"group":"G16552","members":[{"context":{"ancestors":["Performance measure","Maximum mean discrepancy"]},"id":"ito_metrics:52.1","kind":"metric","name":"MMD"}]}
+{"group":"G16553","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:520","kind":"metric","name":"Average Reward"}]}
+{"group":"G16554","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:521","kind":"metric","name":"mBA"}]}
+{"group":"G16555","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:522","kind":"metric","name":"RQ"}]}
+{"group":"G16556","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:523","kind":"metric","name":"SQ"}]}
+{"group":"G16557","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:524","kind":"metric","name":"RQst"}]}
+{"group":"G16558","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:525","kind":"metric","name":"RQth"}]}
+{"group":"G16559","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:526","kind":"metric","name":"SQst"}]}
+{"group":"G16560","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:527","kind":"metric","name":"SQth"}]}
+{"group":"G16561","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:528","kind":"metric","name":"boxAP"}]}
+{"group":"G16562","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:529","kind":"metric","name":"maskAP"}]}
+{"group":"G16563","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:53","kind":"metric","name":"Scale-invariant signal-to-distortion ratio"}]}
+{"group":"G16564","members":[{"context":{"ancestors":["Performance measure","Scale-invariant signal-to-distortion ratio"]},"id":"ito_metrics:53.0","kind":"metric","name":"SI-SDR"}]}
+{"group":"G16565","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:530","kind":"metric","name":"PQ_dagger"}]}
+{"group":"G16566","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:531","kind":"metric","name":"mIoU (KMeans)"}]}
+{"group":"G16567","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:532","kind":"metric","name":"CorLoc"}]}
+{"group":"G16568","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:533","kind":"metric","name":"RGSPL"}]}
+{"group":"G16569","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:534","kind":"metric","name":"Nav-Succ"}]}
+{"group":"G16570","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:535","kind":"metric","name":"Nav-OSucc"}]}
+{"group":"G16571","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:536","kind":"metric","name":"Nav-SPL"}]}
+{"group":"G16572","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:537","kind":"metric","name":"Nav-Length"}]}
+{"group":"G16573","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:538","kind":"metric","name":"RGS"}]}
+{"group":"G16574","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:539","kind":"metric","name":"PDJ@5mm"}]}
+{"group":"G16575","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:54","kind":"metric","name":"Word Error Rate"}]}
+{"group":"G16576","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.0","kind":"metric","name":"CallHome","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16577","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.1","kind":"metric","name":"SwitchBoard","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G16578","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.2","kind":"metric","name":"Word Error Rate (WER)"}]}
+{"group":"G16579","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.3","kind":"metric","name":"WER for Arabic"}]}
+{"group":"G16580","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.4","kind":"metric","name":"WER for French"}]}
+{"group":"G16581","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.5","kind":"metric","name":"WER for Spanish"}]}
+{"group":"G16582","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.6","kind":"metric","name":"WER for Turkish"}]}
+{"group":"G16583","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.7","kind":"metric","name":"WAR"}]}
+{"group":"G16584","members":[{"context":{"ancestors":["Performance measure","Word Error Rate"]},"id":"ito_metrics:54.8","kind":"metric","name":"WER"}]}
+{"group":"G16585","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:540","kind":"metric","name":"Average question accuracy"}]}
+{"group":"G16586","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:541","kind":"metric","name":"Smatch"}]}
+{"group":"G16587","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:542","kind":"metric","name":"BLEX","raw":{"comment":"Bilexical dependency score"}}]}
+{"group":"G16588","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:543","kind":"metric","name":"Test mAP"}]}
+{"group":"G16589","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:544","kind":"metric","name":"d-prime"}]}
+{"group":"G16590","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:545","kind":"metric","name":"Top 5 Error"}]}
+{"group":"G16591","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:546","kind":"metric","name":"PCKh@0.5"}]}
+{"group":"G16592","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:547","kind":"metric","name":"MAE_t"}]}
+{"group":"G16593","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:548","kind":"metric","name":"Average Orientation Similarity"}]}
+{"group":"G16594","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:549","kind":"metric","name":"Offensive"}]}
+{"group":"G16595","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:55","kind":"metric","name":"Mean 3D joint position error"}]}
+{"group":"G16596","members":[{"context":{"ancestors":["Performance measure","Mean 3D joint position error"]},"id":"ito_metrics:55.0","kind":"metric","name":"MJPE"}]}
+{"group":"G16597","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:550","kind":"metric","name":"Stance"}]}
+{"group":"G16598","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:551","kind":"metric","name":"ALL"}]}
+{"group":"G16599","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:552","kind":"metric","name":"KILT-AC"}]}
+{"group":"G16600","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:553","kind":"metric","name":"5 way 1~2 shot"}]}
+{"group":"G16601","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:554","kind":"metric","name":"5 way 5~10 shot"}]}
+{"group":"G16602","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:555","kind":"metric","name":"10 way 5~10 shot"}]}
+{"group":"G16603","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:556","kind":"metric","name":"F2(stratified10-fold)"}]}
+{"group":"G16604","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:557","kind":"metric","name":"G2(stratified10-fold)"}]}
+{"group":"G16605","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:558","kind":"metric","name":"PhysioNet/CinC Challenge Score(stratified10-fold)"}]}
+{"group":"G16606","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:559","kind":"metric","name":"FITB"}]}
+{"group":"G16607","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:56","kind":"metric","name":"Vertex-to-vertex metric"}]}
+{"group":"G16608","members":[{"context":{"ancestors":["Performance measure","Vertex-to-vertex metric"]},"id":"ito_metrics:56.0","kind":"metric","name":"v2v error"}]}
+{"group":"G16609","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:560","kind":"metric","name":"validation mean average precision"}]}
+{"group":"G16610","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:561","kind":"metric","name":"mean average precision"}]}
+{"group":"G16611","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:562","kind":"metric","name":"Image-Level Recall"}]}
+{"group":"G16612","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:563","kind":"metric","name":"SPL"}]}
+{"group":"G16613","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:564","kind":"metric","name":"SOFT_SPL"}]}
+{"group":"G16614","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:565","kind":"metric","name":"DISTANCE_TO_GOAL"}]}
+{"group":"G16615","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:566","kind":"metric","name":"SUCCESS"}]}
+{"group":"G16616","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:567","kind":"metric","name":"dist_to_end_reduction"}]}
+{"group":"G16617","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:568","kind":"metric","name":"Rank-50"}]}
+{"group":"G16618","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:569","kind":"metric","name":"QPS"}]}
+{"group":"G16619","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:57","kind":"metric","name":"Intensive Care After Thrombolysis Score"}]}
+{"group":"G16620","members":[{"context":{"ancestors":["Performance measure","Intensive Care After Thrombolysis Score"]},"id":"ito_metrics:57.0","kind":"metric","name":"ICAT Score"}]}
+{"group":"G16621","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:570","kind":"metric","name":"Earth Mover's Distance"}]}
+{"group":"G16622","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:571","kind":"metric","name":"Frechet Point cloud Distance"}]}
+{"group":"G16623","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:572","kind":"metric","name":"Search time (s)"}]}
+{"group":"G16624","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:573","kind":"metric","name":"FLOPS"}]}
+{"group":"G16625","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:574","kind":"metric","name":"PARAMS"}]}
+{"group":"G16626","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:575","kind":"metric","name":"Percentage Error"}]}
+{"group":"G16627","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:576","kind":"metric","name":"MACs"}]}
+{"group":"G16628","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:577","kind":"metric","name":"R2"}]}
+{"group":"G16629","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:578","kind":"metric","name":"Success rate @budget 100"}]}
+{"group":"G16630","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:579","kind":"metric","name":"Text-to-image R@1"}]}
+{"group":"G16631","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:58","kind":"metric","name":"Power-angular-spectrum Similarity Percentage"}]}
+{"group":"G16632","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:580","kind":"metric","name":"Text-to-image R@5"}]}
+{"group":"G16633","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:581","kind":"metric","name":"Text-to-image R@10"}]}
+{"group":"G16634","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:582","kind":"metric","name":"Sentence-pair Classification"}]}
+{"group":"G16635","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:583","kind":"metric","name":"Structured prediction"}]}
+{"group":"G16636","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:584","kind":"metric","name":"Question answering"}]}
+{"group":"G16637","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:585","kind":"metric","name":"Question answering"}]}
+{"group":"G16638","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:586","kind":"metric","name":"Sentence Retrieval"}]}
+{"group":"G16639","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:587","kind":"metric","name":"DSSIM"}]}
+{"group":"G16640","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:588","kind":"metric","name":"ACCURACY"}]}
+{"group":"G16641","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:589","kind":"metric","name":"Train Split"}]}
+{"group":"G16642","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:59","kind":"metric","name":"Average 3D distance of model points"}]}
+{"group":"G16643","members":[{"context":{"ancestors":["Performance measure","Average 3D distance of model points"]},"id":"ito_metrics:59.0","kind":"metric","name":"Mean ADD"}]}
+{"group":"G16644","members":[{"context":{"ancestors":["Performance measure","Average 3D distance of model points"]},"id":"ito_metrics:59.1","kind":"metric","name":"Mean ADD-S"}]}
+{"group":"G16645","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:590","kind":"metric","name":"Backbone"}]}
+{"group":"G16646","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:591","kind":"metric","name":"Train Set"}]}
+{"group":"G16647","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:592","kind":"metric","name":"Train set"}]}
+{"group":"G16648","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:593","kind":"metric","name":"Average AUC on 14 label"}]}
+{"group":"G16649","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:594","kind":"metric","name":"AVERAGE AUC ON 14 LABEL"}]}
+{"group":"G16650","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:595","kind":"metric","name":"NUM RADS BELOW CURVE"}]}
+{"group":"G16651","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:596","kind":"metric","name":"Memory"}]}
+{"group":"G16652","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:597","kind":"metric","name":"Total Column Score"}]}
+{"group":"G16653","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:598","kind":"metric","name":"Bias (F/M)"}]}
+{"group":"G16654","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:599","kind":"metric","name":"Bit rate"}]}
+{"group":"G16655","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:6","kind":"metric","name":"Time"}]}
+{"group":"G16656","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.0","kind":"metric","name":"training time (s)"}]}
+{"group":"G16657","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.1","kind":"metric","name":"Test Time"}]}
+{"group":"G16658","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.10","kind":"metric","name":"Time Per Frame(ms)"}]}
+{"group":"G16659","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.11","kind":"metric","name":"Runtime [ms]"}]}
+{"group":"G16660","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.12","kind":"metric","name":"Runtime (s)"}]}
+{"group":"G16661","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.13","kind":"metric","name":"Training time (min)"}]}
+{"group":"G16662","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.14","kind":"metric","name":"Training time (hours)"}]}
+{"group":"G16663","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.2","kind":"metric","name":"Absolute Time (ms)"}]}
+{"group":"G16664","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.3","kind":"metric","name":"Time (ms)"}]}
+{"group":"G16665","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.4","kind":"metric","name":"Search Time (GPU days)"}]}
+{"group":"G16666","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.5","kind":"metric","name":"runtime (ms)"}]}
+{"group":"G16667","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.6","kind":"metric","name":"Inference Time (ms)"}]}
+{"group":"G16668","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.7","kind":"metric","name":"runtime (s)"}]}
+{"group":"G16669","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.8","kind":"metric","name":"Runtime(s)"}]}
+{"group":"G16670","members":[{"context":{"ancestors":["Performance measure","Time"]},"id":"ito_metrics:6.9","kind":"metric","name":"Time Per Frame (ms)"}]}
+{"group":"G16671","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:60","kind":"metric","name":"Reprojection error"}]}
+{"group":"G16672","members":[{"context":{"ancestors":["Performance measure","Reprojection error"]},"id":"ito_metrics:60.0","kind":"metric","name":"Reprojection Error (CPM)"}]}
+{"group":"G16673","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:600","kind":"metric","name":"Point-to-surface distance (cm)"}]}
+{"group":"G16674","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:601","kind":"metric","name":"Surface normal consistency"}]}
+{"group":"G16675","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:602","kind":"metric","name":"Duplicate Event Rate (DERate)"}]}
+{"group":"G16676","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:603","kind":"metric","name":"Number of Events"}]}
+{"group":"G16677","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:604","kind":"metric","name":"NM#5-6"}]}
+{"group":"G16678","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:605","kind":"metric","name":"BG#1-2"}]}
+{"group":"G16679","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:606","kind":"metric","name":"CL#1-2"}]}
+{"group":"G16680","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:607","kind":"metric","name":"SSIM (Raw)"}]}
+{"group":"G16681","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:608","kind":"metric","name":"AA@200"}]}
+{"group":"G16682","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:609","kind":"metric","name":"OA@200"}]}
+{"group":"G16683","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:61","kind":"metric","name":"Specificity"}]}
+{"group":"G16684","members":[{"context":{"ancestors":["Performance measure","Specificity"]},"id":"ito_metrics:61.0","kind":"metric","name":"Specificity (VEB+)"}]}
+{"group":"G16685","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:610","kind":"metric","name":"Entropy Difference"}]}
+{"group":"G16686","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:611","kind":"metric","name":"Purity"}]}
+{"group":"G16687","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:612","kind":"metric","name":"MSE*100"}]}
+{"group":"G16688","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:613","kind":"metric","name":"BadPix(0.05)"}]}
+{"group":"G16689","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:614","kind":"metric","name":"CER"}]}
+{"group":"G16690","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:615","kind":"metric","name":"Average Return (NoOp)"}]}
+{"group":"G16691","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:616","kind":"metric","name":"Silhouette Score"}]}
+{"group":"G16692","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:617","kind":"metric","name":"Error (mm)"}]}
+{"group":"G16693","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:618","kind":"metric","name":"nDCG@40"}]}
+{"group":"G16694","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:619","kind":"metric","name":"MRR@20"}]}
+{"group":"G16695","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:62","kind":"metric","name":"Inception Score"}]}
+{"group":"G16696","members":[{"context":{"ancestors":["Performance measure","Inception Score"]},"id":"ito_metrics:62.0","kind":"metric","name":"Conditional inception score"}]}
+{"group":"G16697","members":[{"context":{"ancestors":["Performance measure","Inception Score","Conditional inception score"]},"id":"ito_metrics:62.0.0","kind":"metric","name":"CIS"}]}
+{"group":"G16698","members":[{"context":{"ancestors":["Performance measure","Inception Score","Conditional inception score"]},"id":"ito_metrics:62.0.1","kind":"metric","name":"Cls"}]}
+{"group":"G16699","members":[{"context":{"ancestors":["Performance measure","Inception Score"]},"id":"ito_metrics:62.1","kind":"metric","name":"IS"}]}

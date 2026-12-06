@@ -1,0 +1,187 @@
+{"group":"G15341","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.0","kind":"metric","name":"Hit Ratio-at-K"}]}
+{"group":"G15342","members":[{"context":{"ancestors":["Performance measure","Hits-at-k","Hit Ratio-at-K"]},"id":"ito_metrics:1.0.0","kind":"metric","name":"HR-at-10"}]}
+{"group":"G15343","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.1","kind":"metric","name":"Hits-at-10"}]}
+{"group":"G15344","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.10","kind":"metric","name":"Clip Hit-at-1"}]}
+{"group":"G15345","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.11","kind":"metric","name":"Hits-at-20"}]}
+{"group":"G15346","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.12","kind":"metric","name":"Hit-at-10"}]}
+{"group":"G15347","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.13","kind":"metric","name":"HITS@3"}]}
+{"group":"G15348","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.14","kind":"metric","name":"Hit@20"}]}
+{"group":"G15349","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.15","kind":"metric","name":"HR@20"}]}
+{"group":"G15350","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.16","kind":"metric","name":"Test Hits@100"}]}
+{"group":"G15351","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.17","kind":"metric","name":"Validation Hits@100"}]}
+{"group":"G15352","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.18","kind":"metric","name":"Test Hits@20"}]}
+{"group":"G15353","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.19","kind":"metric","name":"Validation Hits@20"}]}
+{"group":"G15354","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.2","kind":"metric","name":"Hits-at-1"}]}
+{"group":"G15355","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.20","kind":"metric","name":"Test Hits@50"}]}
+{"group":"G15356","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.21","kind":"metric","name":"Validation Hits@50"}]}
+{"group":"G15357","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.3","kind":"metric","name":"Hits-at-3"}]}
+{"group":"G15358","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.4","kind":"metric","name":"Hits-at-5"}]}
+{"group":"G15359","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.5","kind":"metric","name":"Hit-at-1"}]}
+{"group":"G15360","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.6","kind":"metric","name":"Hit-at-5"}]}
+{"group":"G15361","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.7","kind":"metric","name":"Video hit-at-1"}]}
+{"group":"G15362","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.8","kind":"metric","name":"Video hit-at-5"}]}
+{"group":"G15363","members":[{"context":{"ancestors":["Performance measure","Hits-at-k"]},"id":"ito_metrics:1.9","kind":"metric","name":"Video hit-at-1"}]}
+{"group":"G15364","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:10","kind":"metric","name":"Recall"}]}
+{"group":"G15365","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.0","kind":"metric","name":"Sensitivity"}]}
+{"group":"G15366","members":[{"context":{"ancestors":["Performance measure","Recall","Sensitivity"]},"id":"ito_metrics:10.0.0","kind":"metric","name":"Sensitivity (VEB)"}]}
+{"group":"G15367","members":[{"context":{"ancestors":["Performance measure","Recall","Sensitivity"]},"id":"ito_metrics:10.0.1","kind":"metric","name":"Sensitivity (VEB+)"}]}
+{"group":"G15368","members":[{"context":{"ancestors":["Performance measure","Recall","Sensitivity"]},"id":"ito_metrics:10.0.2","kind":"metric","name":"Sensitivity"}]}
+{"group":"G15369","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.1","kind":"metric","name":"Recall"}]}
+{"group":"G15370","members":[{"context":{"ancestors":["Performance measure","Recall","Recall"]},"id":"ito_metrics:10.1.0","kind":"metric","name":"ARL"}]}
+{"group":"G15371","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.2","kind":"metric","name":"Average Recall"}]}
+{"group":"G15372","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.0","kind":"metric","name":"AR@100"}]}
+{"group":"G15373","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.1","kind":"metric","name":"AR@1000"}]}
+{"group":"G15374","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.10","kind":"metric","name":"ARs"}]}
+{"group":"G15375","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.2","kind":"metric","name":"AR@200"}]}
+{"group":"G15376","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.3","kind":"metric","name":"AR@50"}]}
+{"group":"G15377","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.4","kind":"metric","name":"AR@500"}]}
+{"group":"G15378","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.5","kind":"metric","name":"AR"}]}
+{"group":"G15379","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.6","kind":"metric","name":"AR50"}]}
+{"group":"G15380","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.7","kind":"metric","name":"AR75"}]}
+{"group":"G15381","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.8","kind":"metric","name":"ARM"}]}
+{"group":"G15382","members":[{"context":{"ancestors":["Performance measure","Recall","Average Recall"]},"id":"ito_metrics:10.2.9","kind":"metric","name":"ARm"}]}
+{"group":"G15383","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.4","kind":"metric","name":"Recall (VSD)"}]}
+{"group":"G15384","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.5","kind":"metric","name":"Mean Recall"}]}
+{"group":"G15385","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.6","kind":"metric","name":"mRec"}]}
+{"group":"G15386","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.7","kind":"metric","name":"Macro Recall"}]}
+{"group":"G15387","members":[{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.8","kind":"metric","name":"Micro Recall"}]}
+{"group":"G15388","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:100","kind":"metric","name":"Normalized mutual information"}]}
+{"group":"G15389","members":[{"context":{"ancestors":["Performance measure","Normalized mutual information"]},"id":"ito_metrics:100.0","kind":"metric","name":"NMI"}]}
+{"group":"G15390","members":[{"context":{"ancestors":["Performance measure","Normalized mutual information"]},"id":"ito_metrics:100.1","kind":"metric","name":"NMI (physiology_6_hours)"}]}
+{"group":"G15391","members":[{"context":{"ancestors":["Performance measure","Normalized mutual information"]},"id":"ito_metrics:100.2","kind":"metric","name":"NMI (physiology_12_hours)"}]}
+{"group":"G15392","members":[{"context":{"ancestors":["Performance measure","Normalized mutual information"]},"id":"ito_metrics:100.3","kind":"metric","name":"NMI (physiology_24_hours)"}]}
+{"group":"G15393","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:101","kind":"metric","name":"Mean per joint position error after Procrustes Alignment"}]}
+{"group":"G15394","members":[{"context":{"ancestors":["Performance measure","Mean per joint position error after Procrustes Alignment"]},"id":"ito_metrics:101.0","kind":"metric","name":"PA-MPJPE"}]}
+{"group":"G15395","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:102","kind":"metric","name":"Mean magnitude of the gradients of the determinant of the Jacobian"}]}
+{"group":"G15396","members":[{"context":{"ancestors":["Performance measure","Mean magnitude of the gradients of the determinant of the Jacobian"]},"id":"ito_metrics:102.0","kind":"metric","name":"Grad Det-Jac"}]}
+{"group":"G15397","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:103","kind":"metric","name":"Negative log-likelihood"}]}
+{"group":"G15398","members":[{"context":{"ancestors":["Performance measure","Negative log-likelihood"]},"id":"ito_metrics:103.0","kind":"metric","name":"NLL Test"}]}
+{"group":"G15399","members":[{"context":{"ancestors":["Performance measure","Negative log-likelihood"]},"id":"ito_metrics:103.1","kind":"metric","name":"NegLL"}]}
+{"group":"G15400","members":[{"context":{"ancestors":["Performance measure","Negative log-likelihood"]},"id":"ito_metrics:103.2","kind":"metric","name":"NLL"}]}
+{"group":"G15401","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:104","kind":"metric","name":"Negative Jacobian determinant"}]}
+{"group":"G15402","members":[{"context":{"ancestors":["Performance measure","Negative Jacobian determinant"]},"id":"ito_metrics:104.0","kind":"metric","name":"Neg Jacob Det"}]}
+{"group":"G15403","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:105","kind":"metric","name":"Mean surface distance"}]}
+{"group":"G15404","members":[{"context":{"ancestors":["Performance measure","Mean surface distance"]},"id":"ito_metrics:105.0","kind":"metric","name":"MSD"}]}
+{"group":"G15405","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:106","kind":"metric","name":"R-squared"}]}
+{"group":"G15406","members":[{"context":{"ancestors":["Performance measure","R-squared"]},"id":"ito_metrics:106.0","kind":"metric","name":"R^2"}]}
+{"group":"G15407","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:107","kind":"metric","name":"Normalized mean error"}]}
+{"group":"G15408","members":[{"context":{"ancestors":["Performance measure","Normalized mean error"]},"id":"ito_metrics:107.0","kind":"metric","name":"NME"}]}
+{"group":"G15409","members":[{"context":{"ancestors":["Performance measure","Normalized mean error"]},"id":"ito_metrics:107.1","kind":"metric","name":"Mean NME"}]}
+{"group":"G15410","members":[{"context":{"ancestors":["Performance measure","Normalized mean error"]},"id":"ito_metrics:107.2","kind":"metric","name":"Mean NME"}]}
+{"group":"G15411","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:108","kind":"metric","name":"R-Precision-at-K"}]}
+{"group":"G15412","members":[{"context":{"ancestors":["Performance measure","R-Precision-at-K"]},"id":"ito_metrics:108.0","kind":"metric","name":"RP-at-5"}]}
+{"group":"G15413","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:109","kind":"metric","name":"Negative evidence lower bound"}]}
+{"group":"G15414","members":[{"context":{"ancestors":["Performance measure","Negative evidence lower bound"]},"id":"ito_metrics:109.0","kind":"metric","name":"Negative ELBO"}]}
+{"group":"G15415","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:11","kind":"metric","name":"Mean absolute error"}]}
+{"group":"G15416","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.0","kind":"metric","name":"MAE"}]}
+{"group":"G15417","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.1","kind":"metric","name":"MAE (10% missing)"}]}
+{"group":"G15418","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.10","kind":"metric","name":"MAE [bpm, session-wise]"}]}
+{"group":"G15419","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.11","kind":"metric","name":"MAE for SBP [mmHg]"}]}
+{"group":"G15420","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.12","kind":"metric","name":"MAE for DBP [mmHg]"}]}
+{"group":"G15421","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.13","kind":"metric","name":"MAE (60 min)"}]}
+{"group":"G15422","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.14","kind":"metric","name":"MAE @ 12 step"}]}
+{"group":"G15423","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.15","kind":"metric","name":"iMAE"}]}
+{"group":"G15424","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.16","kind":"metric","name":"MAE (trained with other data)"}]}
+{"group":"G15425","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.17","kind":"metric","name":"MAE (trained with BIWI data)"}]}
+{"group":"G15426","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.18","kind":"metric","name":"MAE (VAS)"}]}
+{"group":"G15427","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.19","kind":"metric","name":"MAE (70 min)"}]}
+{"group":"G15428","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.2","kind":"metric","name":"MAE (10% of data as GT)"}]}
+{"group":"G15429","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.3","kind":"metric","name":"MAE (PM2.5)"}]}
+{"group":"G15430","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.4","kind":"metric","name":"MAE (Valence)"}]}
+{"group":"G15431","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.5","kind":"metric","name":"MAE (Arousal)"}]}
+{"group":"G15432","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.6","kind":"metric","name":"MAE (Expectancy)"}]}
+{"group":"G15433","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.7","kind":"metric","name":"MAE (Power)"}]}
+{"group":"G15434","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.8","kind":"metric","name":"MAR, walking, 400ms"}]}
+{"group":"G15435","members":[{"context":{"ancestors":["Performance measure","Mean absolute error"]},"id":"ito_metrics:11.9","kind":"metric","name":"MAR, walking, 1,000ms"}]}
+{"group":"G15436","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:110","kind":"metric","name":"Part-of-speech"}]}
+{"group":"G15437","members":[{"context":{"ancestors":["Performance measure","Part-of-speech"]},"id":"ito_metrics:110.0","kind":"metric","name":"POS"}]}
+{"group":"G15438","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:111","kind":"metric","name":"FPR-at-K"}]}
+{"group":"G15439","members":[{"context":{"ancestors":["Performance measure","FPR-at-K"]},"id":"ito_metrics:111.0","kind":"metric","name":"FPR95"}]}
+{"group":"G15440","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:112","kind":"metric","name":"Human-targeted translation error rate"}]}
+{"group":"G15441","members":[{"context":{"ancestors":["Performance measure","Human-targeted translation error rate"]},"id":"ito_metrics:112.0","kind":"metric","name":"HTER"}]}
+{"group":"G15442","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:113","kind":"metric","name":"Procrustes alignment"}]}
+{"group":"G15443","members":[{"context":{"ancestors":["Performance measure","Procrustes alignment"]},"id":"ito_metrics:113.0","kind":"metric","name":"PA"}]}
+{"group":"G15444","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:114","kind":"metric","name":"Volume similarity"}]}
+{"group":"G15445","members":[{"context":{"ancestors":["Performance measure","Volume similarity"]},"id":"ito_metrics:114.0","kind":"metric","name":"VS"}]}
+{"group":"G15446","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:115","kind":"metric","name":"Apnea-hypopnoea index"}]}
+{"group":"G15447","members":[{"context":{"ancestors":["Performance measure","Apnea-hypopnoea index"]},"id":"ito_metrics:115.0","kind":"metric","name":"Mean AHI Error"}]}
+{"group":"G15448","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:116","kind":"metric","name":"Exact match"}]}
+{"group":"G15449","members":[{"context":{"ancestors":["Performance measure","Exact match"]},"id":"ito_metrics:116.0","kind":"metric","name":"EM"}]}
+{"group":"G15450","members":[{"context":{"ancestors":["Performance measure","Exact match"]},"id":"ito_metrics:116.1","kind":"metric","name":"EM (Quasar-T)"}]}
+{"group":"G15451","members":[{"context":{"ancestors":["Performance measure","Exact match"]},"id":"ito_metrics:116.2","kind":"metric","name":"Exact Match"}]}
+{"group":"G15452","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:117","kind":"metric","name":"Frechet Inception Distance"}]}
+{"group":"G15453","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.0","kind":"metric","name":"FID"}]}
+{"group":"G15454","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.1","kind":"metric","name":"FIOU(1.5)"}]}
+{"group":"G15455","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.10","kind":"metric","name":"FID-8"}]}
+{"group":"G15456","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.11","kind":"metric","name":"FID (All Surfaces)"}]}
+{"group":"G15457","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.12","kind":"metric","name":"FEVER"}]}
+{"group":"G15458","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.2","kind":"metric","name":"FID-10k-training-steps"}]}
+{"group":"G15459","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.3","kind":"metric","name":"FID-5k-training-steps"}]}
+{"group":"G15460","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.4","kind":"metric","name":"FID-10k-test"}]}
+{"group":"G15461","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.5","kind":"metric","name":"FID-50k"}]}
+{"group":"G15462","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.6","kind":"metric","name":"FID-0"}]}
+{"group":"G15463","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.7","kind":"metric","name":"FID-1"}]}
+{"group":"G15464","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.8","kind":"metric","name":"FID-2"}]}
+{"group":"G15465","members":[{"context":{"ancestors":["Performance measure","Frechet Inception Distance"]},"id":"ito_metrics:117.9","kind":"metric","name":"FID-4"}]}
+{"group":"G15466","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:118","kind":"metric","name":"Expected average overlap"}]}
+{"group":"G15467","members":[{"context":{"ancestors":["Performance measure","Expected average overlap"]},"id":"ito_metrics:118.0","kind":"metric","name":"Expected Average Overlap (EAO)"}]}
+{"group":"G15468","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:119","kind":"metric","name":"Resource requirements"}]}
+{"group":"G15469","members":[{"context":{"ancestors":["Performance measure","Resource requirements"]},"id":"ito_metrics:119.0","kind":"metric","name":"Number of model parameters"}]}
+{"group":"G15470","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.0","kind":"metric","name":"Number of parameters"}]}
+{"group":"G15471","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters","Number of parameters"]},"id":"ito_metrics:119.0.0.0","kind":"metric","name":"No. parameters"}]}
+{"group":"G15472","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters","Number of parameters"]},"id":"ito_metrics:119.0.0.1","kind":"metric","name":"Params (M)"}]}
+{"group":"G15473","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters","Number of parameters"]},"id":"ito_metrics:119.0.0.2","kind":"metric","name":"Parameters"}]}
+{"group":"G15474","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters","Number of parameters"]},"id":"ito_metrics:119.0.0.3","kind":"metric","name":"Params"}]}
+{"group":"G15475","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters","Number of parameters"]},"id":"ito_metrics:119.0.0.4","kind":"metric","name":"Number of params"}]}
+{"group":"G15476","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters","Number of parameters"]},"id":"ito_metrics:119.0.0.5","kind":"metric","name":"Parameters (M)"}]}
+{"group":"G15477","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.1","kind":"metric","name":"No. parameters"}]}
+{"group":"G15478","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.2","kind":"metric","name":"Params (M)"}]}
+{"group":"G15479","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.3","kind":"metric","name":"Parameters"}]}
+{"group":"G15480","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.4","kind":"metric","name":"Params"}]}
+{"group":"G15481","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.5","kind":"metric","name":"Number of params"}]}
+{"group":"G15482","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.6","kind":"metric","name":"Parameters (M)"}]}
+{"group":"G15483","members":[{"context":{"ancestors":["Performance measure","Resource requirements","Number of model parameters"]},"id":"ito_metrics:119.0.7","kind":"metric","name":"Number of Params"}]}
+{"group":"G15484","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:12","kind":"metric","name":"Precision"}]}
+{"group":"G15485","members":[{"context":{"ancestors":["Performance measure","Precision"]},"id":"ito_metrics:12.0","kind":"metric","name":"Mean average precision"}]}
+{"group":"G15486","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.0","kind":"metric","name":"MAP"}]}
+{"group":"G15487","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.1","kind":"metric","name":"mAP-at-0.50"}]}
+{"group":"G15488","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.10","kind":"metric","name":"mAP-at-0.3"}]}
+{"group":"G15489","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.11","kind":"metric","name":"mAP-at-0.4"}]}
+{"group":"G15490","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.12","kind":"metric","name":"mAP (Val)"}]}
+{"group":"G15491","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.13","kind":"metric","name":"Frame-mAP"}]}
+{"group":"G15492","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.14","kind":"metric","name":"Video-mAP 0.2"}]}
+{"group":"G15493","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.15","kind":"metric","name":"Video-mAP 0.5"}]}
+{"group":"G15494","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.16","kind":"metric","name":"Video-mAP 0.75"}]}
+{"group":"G15495","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.17","kind":"metric","name":"mAP IOU-at-0.5"}]}
+{"group":"G15496","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.18","kind":"metric","name":"mAP IOU-at-0.7"}]}
+{"group":"G15497","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.19","kind":"metric","name":"mAP IOU-at-0.75"}]}
+{"group":"G15498","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.2","kind":"metric","name":"mAP at-0.5:0.95"}]}
+{"group":"G15499","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.20","kind":"metric","name":"mAP IOU-at-0.9"}]}
+{"group":"G15500","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.21","kind":"metric","name":"mAP IOU-at-0.95"}]}
+{"group":"G15501","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.22","kind":"metric","name":"mAP IOU-at-0.1"}]}
+{"group":"G15502","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.23","kind":"metric","name":"mAP IOU-at-0.2"}]}
+{"group":"G15503","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.24","kind":"metric","name":"mAP IOU-at-0.3"}]}
+{"group":"G15504","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.25","kind":"metric","name":"mAP IOU-at-0.4"}]}
+{"group":"G15505","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.26","kind":"metric","name":"mAP IOU-at-0.6"}]}
+{"group":"G15506","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.27","kind":"metric","name":"Action"}]}
+{"group":"G15507","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.28","kind":"metric","name":"Tags(Object, Scene, etc)","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G15508","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.29","kind":"metric","name":"Mean mAP"}]}
+{"group":"G15509","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.3","kind":"metric","name":"mAP"}]}
+{"group":"G15510","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.30","kind":"metric","name":"mAP 10, 10cm"}]}
+{"group":"G15511","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.31","kind":"metric","name":"mAP 10, 5cm"}]}
+{"group":"G15512","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.32","kind":"metric","name":"mAP 3DIou-at-25"}]}
+{"group":"G15513","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.33","kind":"metric","name":"mAP 3DIou-at-50"}]}
+{"group":"G15514","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.34","kind":"metric","name":"mAP 5, 5cm"}]}
+{"group":"G15515","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.35","kind":"metric","name":"mAP (at-0.1, Visible)"}]}
+{"group":"G15516","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.36","kind":"metric","name":"Video-mAP 0.1"}]}
+{"group":"G15517","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.37","kind":"metric","name":"mAP-at-10"}]}
+{"group":"G15518","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.38","kind":"metric","name":"mAP-at-0.25"}]}
+{"group":"G15519","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.39","kind":"metric","name":"mAP@50"}]}
+{"group":"G15520","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.4","kind":"metric","name":"mAP-at-0.5"}]}
+{"group":"G15521","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.40","kind":"metric","name":"mAP (All-search & Single-shot)"}]}
+{"group":"G15522","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.41","kind":"metric","name":"mAP(V2T)"}]}
+{"group":"G15523","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.42","kind":"metric","name":"mAP@0.1:0.7"}]}
+{"group":"G15524","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.43","kind":"metric","name":"mAP@0.1:0.5"}]}
+{"group":"G15525","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.44","kind":"metric","name":"mAP@AVG(0.1:0.9)"}]}
+{"group":"G15526","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.45","kind":"metric","name":"avg-mAP (0.1-0.9)"}]}
+{"group":"G15527","members":[{"context":{"ancestors":["Performance measure","Precision","Mean average precision"]},"id":"ito_metrics:12.0.46","kind":"metric","name":"avg-mAP (0.1-0.5)"}]}

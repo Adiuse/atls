@@ -1,0 +1,172 @@
+{"group":"G15169","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:0","kind":"metric","name":"F-measure"}]}
+{"group":"G15170","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.0","kind":"metric","name":"F1 score"}]}
+{"group":"G15171","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.0","kind":"metric","name":"Sørensen–Dice coefficient"}]}
+{"group":"G15172","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Sørensen–Dice coefficient"]},"id":"ito_metrics:0.0.0.0","kind":"metric","name":"Dice Score"}]}
+{"group":"G15173","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Sørensen–Dice coefficient"]},"id":"ito_metrics:0.0.0.1","kind":"metric","name":"Dice"}]}
+{"group":"G15174","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Sørensen–Dice coefficient"]},"id":"ito_metrics:0.0.0.2","kind":"metric","name":"Dice (Average)"}]}
+{"group":"G15175","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Sørensen–Dice coefficient"]},"id":"ito_metrics:0.0.0.3","kind":"metric","name":"Dice (SE)"}]}
+{"group":"G15176","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Sørensen–Dice coefficient"]},"id":"ito_metrics:0.0.0.4","kind":"metric","name":"Dice Scoe"}]}
+{"group":"G15177","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.1","kind":"metric","name":"Macro F1 score"}]}
+{"group":"G15178","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Macro F1 score"]},"id":"ito_metrics:0.0.1.0","kind":"metric","name":"Macro F1"}]}
+{"group":"G15179","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Macro F1 score"]},"id":"ito_metrics:0.0.1.1","kind":"metric","name":"Macro-F1"}]}
+{"group":"G15180","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Macro F1 score"]},"id":"ito_metrics:0.0.1.2","kind":"metric","name":"Macro-F1-at-2%"}]}
+{"group":"G15181","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Macro F1 score"]},"id":"ito_metrics:0.0.1.3","kind":"metric","name":"Macro-F1 (20% training data)"}]}
+{"group":"G15182","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Macro F1 score"]},"id":"ito_metrics:0.0.1.4","kind":"metric","name":"Macro-F1 (60% training data)"}]}
+{"group":"G15183","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Macro F1 score"]},"id":"ito_metrics:0.0.1.5","kind":"metric","name":"Macro-F1 (80% training data)"}]}
+{"group":"G15184","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.10","kind":"metric","name":"Entity F1"}]}
+{"group":"G15185","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.100","kind":"metric","name":"Weighted F1"}]}
+{"group":"G15186","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.101","kind":"metric","name":"Restaurant 2014 (F1)"}]}
+{"group":"G15187","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.102","kind":"metric","name":"Laptop 2014 (F1)"}]}
+{"group":"G15188","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.103","kind":"metric","name":"Restaurant 2015 (F1)"}]}
+{"group":"G15189","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.104","kind":"metric","name":"Restaurant 2016 (F1)"}]}
+{"group":"G15190","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.105","kind":"metric","name":"Micro-F1 strong"}]}
+{"group":"G15191","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.106","kind":"metric","name":"Macro-F1 strong"}]}
+{"group":"G15192","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.107","kind":"metric","name":"F1-Measure"}]}
+{"group":"G15193","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.108","kind":"metric","name":"Micro F1 (Exact Span)"}]}
+{"group":"G15194","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.109","kind":"metric","name":"Micro F1 (Tokens)"}]}
+{"group":"G15195","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.11","kind":"metric","name":"Relation F1"}]}
+{"group":"G15196","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.110","kind":"metric","name":"F1(stratified10-fold)"}]}
+{"group":"G15197","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.111","kind":"metric","name":"Slot F1 Score"}]}
+{"group":"G15198","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.112","kind":"metric","name":"event-based F1 score"}]}
+{"group":"G15199","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.113","kind":"metric","name":"F1 - macro"}]}
+{"group":"G15200","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.114","kind":"metric","name":"CoNLL F1"}]}
+{"group":"G15201","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.115","kind":"metric","name":"Overall F1"}]}
+{"group":"G15202","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.116","kind":"metric","name":"Masculine F1 (M)"}]}
+{"group":"G15203","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.117","kind":"metric","name":"Feminine F1 (F)"}]}
+{"group":"G15204","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.118","kind":"metric","name":"Content F1"}]}
+{"group":"G15205","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.119","kind":"metric","name":"F1(10-fold)"}]}
+{"group":"G15206","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.12","kind":"metric","name":"Relation F1"}]}
+{"group":"G15207","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.120","kind":"metric","name":"Region level (200 km)"}]}
+{"group":"G15208","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.121","kind":"metric","name":"PCM-F1 (dev)"}]}
+{"group":"G15209","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.122","kind":"metric","name":"PCM-F1 (test)"}]}
+{"group":"G15210","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.123","kind":"metric","name":"Soft-F1"}]}
+{"group":"G15211","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.124","kind":"metric","name":"macro F1"}]}
+{"group":"G15212","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.125","kind":"metric","name":"Restaurant8k (F-1)"}]}
+{"group":"G15213","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.126","kind":"metric","name":"DSTC8 (F-1)"}]}
+{"group":"G15214","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.127","kind":"metric","name":"F1(Pos)"}]}
+{"group":"G15215","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.128","kind":"metric","name":"F1(Neg)"}]}
+{"group":"G15216","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.129","kind":"metric","name":"Pos. F1"}]}
+{"group":"G15217","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.13","kind":"metric","name":"F1-score (Canonical)"}]}
+{"group":"G15218","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.130","kind":"metric","name":"Neg. F1"}]}
+{"group":"G15219","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.131","kind":"metric","name":"Correction F1"}]}
+{"group":"G15220","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.132","kind":"metric","name":"Detection F1"}]}
+{"group":"G15221","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.133","kind":"metric","name":"F1@10"}]}
+{"group":"G15222","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.134","kind":"metric","name":"Test F1 score"}]}
+{"group":"G15223","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.135","kind":"metric","name":"Validation F1 score"}]}
+{"group":"G15224","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.14","kind":"metric","name":"F1-score (Augmented)"}]}
+{"group":"G15225","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.15","kind":"metric","name":"H-Mean"}]}
+{"group":"G15226","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.16","kind":"metric","name":"Joint F1"}]}
+{"group":"G15227","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.17","kind":"metric","name":"F1a"}]}
+{"group":"G15228","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.18","kind":"metric","name":"F1 (Long)"}]}
+{"group":"G15229","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.19","kind":"metric","name":"F1 (Short)"}]}
+{"group":"G15230","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.2","kind":"metric","name":"Micro F1 score"}]}
+{"group":"G15231","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Micro F1 score"]},"id":"ito_metrics:0.0.2.0","kind":"metric","name":"Micro F1"}]}
+{"group":"G15232","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Micro F1 score"]},"id":"ito_metrics:0.0.2.1","kind":"metric","name":"Micro-F1"}]}
+{"group":"G15233","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Micro F1 score"]},"id":"ito_metrics:0.0.2.2","kind":"metric","name":"Micro-F1-at-50%"}]}
+{"group":"G15234","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Micro F1 score"]},"id":"ito_metrics:0.0.2.3","kind":"metric","name":"Micro-F1-at-10%"}]}
+{"group":"G15235","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Micro F1 score"]},"id":"ito_metrics:0.0.2.4","kind":"metric","name":"Micro-F1-at-2%"}]}
+{"group":"G15236","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Micro F1 score"]},"id":"ito_metrics:0.0.2.5","kind":"metric","name":"Micro-F1 (20% training data)"}]}
+{"group":"G15237","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score","Micro F1 score"]},"id":"ito_metrics:0.0.2.6","kind":"metric","name":"Micro-F1 (80% training data)"}]}
+{"group":"G15238","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.20","kind":"metric","name":"F1 (Quasar-T)"}]}
+{"group":"G15239","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.21","kind":"metric","name":"N-gram F1"}]}
+{"group":"G15240","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.22","kind":"metric","name":"F1 (Hidden Test Set)"}]}
+{"group":"G15241","links":[[0,1,"identical_source_payload","35e0bb97fbc8f4007544f3c2f5113ed5e78ee39bd94689e82f2d37e271b64b7c"],[0,2,"identical_source_payload","35e0bb97fbc8f4007544f3c2f5113ed5e78ee39bd94689e82f2d37e271b64b7c"]],"members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.23","kind":"metric","name":"ReVerb45k","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}},{"context":{"ancestors":["Performance measure","Recall"]},"id":"ito_metrics:10.3","kind":"metric","name":"ReVerb45k","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}},{"context":{"ancestors":["Performance measure","Precision"]},"id":"ito_metrics:12.5","kind":"metric","name":"ReVerb45k","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G15242","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.24","kind":"metric","name":"Senseval 2","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G15243","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.25","kind":"metric","name":"Senseval 3","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G15244","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.26","kind":"metric","name":"SemEval 2007","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G15245","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.27","kind":"metric","name":"SemEval 2013","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G15246","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.28","kind":"metric","name":"SemEval 2015","raw":{"comment":"Name of a benchmark. The main metric used for evaluating the benchmark was used to select the superclass."}}]}
+{"group":"G15247","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.29","kind":"metric","name":"F1-score (at-IoU = 0.3)"}]}
+{"group":"G15248","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.3","kind":"metric","name":"F1 (H50)"}]}
+{"group":"G15249","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.30","kind":"metric","name":"ODS"}]}
+{"group":"G15250","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.31","kind":"metric","name":"Maximum F-measure"}]}
+{"group":"G15251","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.32","kind":"metric","name":"F-Score"}]}
+{"group":"G15252","links":[[0,1,"identical_source_payload","094927df2cc59ccb3c96cfe4fee4f3d0a8dcbe9479a907988c88ccc46ff464a8"],[0,2,"identical_source_payload","094927df2cc59ccb3c96cfe4fee4f3d0a8dcbe9479a907988c88ccc46ff464a8"]],"members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.33","kind":"metric","name":"Aspect","raw":{"comment":"Metrics manually assigned based on source paper."}},{"context":{"ancestors":["Performance measure","ROC AUC","ROC AUC"]},"id":"ito_metrics:4.0.9","kind":"metric","name":"Aspect","raw":{"comment":"Metrics manually assigned based on source paper."}},{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.103","kind":"metric","name":"Aspect","raw":{"comment":"Metrics manually assigned based on source paper."}}]}
+{"group":"G15253","links":[[0,1,"identical_source_payload","28769b58f5c15d63d9220d0140d65dfa40d21993d397e0016efb964f25efb396"],[0,2,"identical_source_payload","28769b58f5c15d63d9220d0140d65dfa40d21993d397e0016efb964f25efb396"]],"members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.34","kind":"metric","name":"Sentiment","raw":{"comment":"Metric manually assigned based on source paper"}},{"context":{"ancestors":["Performance measure","ROC AUC","ROC AUC"]},"id":"ito_metrics:4.0.10","kind":"metric","name":"Sentiment","raw":{"comment":"Metric manually assigned based on source paper"}},{"context":{"ancestors":["Performance measure","Accuracy"]},"id":"ito_metrics:47.104","kind":"metric","name":"Sentiment","raw":{"comment":"Metric manually assigned based on source paper"}}]}
+{"group":"G15254","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.35","kind":"metric","name":"Laptop (F1)"}]}
+{"group":"G15255","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.36","kind":"metric","name":"Mean F1 (Laptop + Restaurant)"}]}
+{"group":"G15256","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.37","kind":"metric","name":"Restaurant (F1)"}]}
+{"group":"G15257","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.38","kind":"metric","name":"Holder Binary F1"}]}
+{"group":"G15258","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.39","kind":"metric","name":"Target Binary F1"}]}
+{"group":"G15259","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.4","kind":"metric","name":"F1-Score"}]}
+{"group":"G15260","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.40","kind":"metric","name":"F1 (surface form)"}]}
+{"group":"G15261","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.41","kind":"metric","name":"Exact Span F1"}]}
+{"group":"G15262","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.42","kind":"metric","name":"F1 (Sequence)"}]}
+{"group":"G15263","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.43","kind":"metric","name":"F1 (Set)"}]}
+{"group":"G15264","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.44","kind":"metric","name":"F1 (1dAVb)"}]}
+{"group":"G15265","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.45","kind":"metric","name":"F1 (RBBB)"}]}
+{"group":"G15266","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.46","kind":"metric","name":"F1 (LBBB)"}]}
+{"group":"G15267","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.47","kind":"metric","name":"F1 (SB)"}]}
+{"group":"G15268","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.48","kind":"metric","name":"F1 (AF)"}]}
+{"group":"G15269","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.49","kind":"metric","name":"F1 (ST)"}]}
+{"group":"G15270","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.5","kind":"metric","name":"F1-score"}]}
+{"group":"G15271","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.50","kind":"metric","name":"F1 Newswire"}]}
+{"group":"G15272","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.51","kind":"metric","name":"F1 Full"}]}
+{"group":"G15273","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.52","kind":"metric","name":"Mean F1 (WSJ)"}]}
+{"group":"G15274","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.53","kind":"metric","name":"Max F1 (WSJ)"}]}
+{"group":"G15275","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.54","kind":"metric","name":"Mean F1 (WSJ10)"}]}
+{"group":"G15276","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.55","kind":"metric","name":"Max F1 (WSJ10)"}]}
+{"group":"G15277","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.56","kind":"metric","name":"Macro-averaged F1"}]}
+{"group":"G15278","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.57","kind":"metric","name":"F1 Score"}]}
+{"group":"G15279","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.58","kind":"metric","name":"Shen F-1"}]}
+{"group":"G15280","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.59","kind":"metric","name":"RE Macro F1"}]}
+{"group":"G15281","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.6","kind":"metric","name":"F1"}]}
+{"group":"G15282","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.60","kind":"metric","name":"NER Macro F1"}]}
+{"group":"G15283","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.61","kind":"metric","name":"RE+ Micro F1"}]}
+{"group":"G15284","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.62","kind":"metric","name":"RE Micro F1"}]}
+{"group":"G15285","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.63","kind":"metric","name":"NER Micro F1"}]}
+{"group":"G15286","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.64","kind":"metric","name":"Ign F1"}]}
+{"group":"G15287","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.65","kind":"metric","name":"RE+ Macro F1"}]}
+{"group":"G15288","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.66","kind":"metric","name":"F1 (v2)"}]}
+{"group":"G15289","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.67","kind":"metric","name":"F1c (v2)"}]}
+{"group":"G15290","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.68","kind":"metric","name":"F1 (v1)"}]}
+{"group":"G15291","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.69","kind":"metric","name":"F1c (v1)"}]}
+{"group":"G15292","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.7","kind":"metric","name":"Avg F1"}]}
+{"group":"G15293","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.70","kind":"metric","name":"F1 (Chinese)"}]}
+{"group":"G15294","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.71","kind":"metric","name":"Average F1"}]}
+{"group":"G15295","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.72","kind":"metric","name":"Overall: F1"}]}
+{"group":"G15296","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.73","kind":"metric","name":"D(BiDAF): F1"}]}
+{"group":"G15297","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.74","kind":"metric","name":"D(BERT): F1"}]}
+{"group":"G15298","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.75","kind":"metric","name":"D(RoBERTa): F1"}]}
+{"group":"G15299","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.76","kind":"metric","name":"Token F1"}]}
+{"group":"G15300","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.77","kind":"metric","name":"Macro F1 (10-fold)"}]}
+{"group":"G15301","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.78","kind":"metric","name":"SUP-F1"}]}
+{"group":"G15302","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.79","kind":"metric","name":"F1 (QE-PE)"}]}
+{"group":"G15303","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.8","kind":"metric","name":"F1 score"}]}
+{"group":"G15304","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.80","kind":"metric","name":"F1 (QE-PH)"}]}
+{"group":"G15305","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.81","kind":"metric","name":"F1(QH-PE)"}]}
+{"group":"G15306","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.82","kind":"metric","name":"F1(QH-PH)"}]}
+{"group":"G15307","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.83","kind":"metric","name":"f1_score"}]}
+{"group":"G15308","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.84","kind":"metric","name":"F1-score (@IoU = 0.2)"}]}
+{"group":"G15309","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.85","kind":"metric","name":"F1 score (5-fold)"}]}
+{"group":"G15310","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.86","kind":"metric","name":"F1 (micro)"}]}
+{"group":"G15311","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.87","kind":"metric","name":"Weighted Average F1-score"}]}
+{"group":"G15312","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.88","kind":"metric","name":"Pairwise F1"}]}
+{"group":"G15313","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.89","kind":"metric","name":"Weighted Macro-F1"}]}
+{"group":"G15314","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.9","kind":"metric","name":"Entity+Relation F1"}]}
+{"group":"G15315","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.90","kind":"metric","name":"Weighted-F1"}]}
+{"group":"G15316","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.91","kind":"metric","name":"F1@50%"}]}
+{"group":"G15317","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.92","kind":"metric","name":"F1@25%"}]}
+{"group":"G15318","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.93","kind":"metric","name":"F1@10%"}]}
+{"group":"G15319","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.94","kind":"metric","name":"English-Wiki (open) F1"}]}
+{"group":"G15320","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.95","kind":"metric","name":"English-20K (open) F1"}]}
+{"group":"G15321","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.96","kind":"metric","name":"Full UCCA F1"}]}
+{"group":"G15322","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.97","kind":"metric","name":"Full MRP F1"}]}
+{"group":"G15323","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.98","kind":"metric","name":"LPP UCCA F1"}]}
+{"group":"G15324","members":[{"context":{"ancestors":["Performance measure","F-measure","F1 score"]},"id":"ito_metrics:0.0.99","kind":"metric","name":"LPP MRP F1"}]}
+{"group":"G15325","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.1","kind":"metric","name":"F-Measure (Seen)"}]}
+{"group":"G15326","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.10","kind":"metric","name":"F-measure"}]}
+{"group":"G15327","members":[{"context":{"ancestors":["Performance measure","F-measure","F-measure"]},"id":"ito_metrics:0.10.0","kind":"metric","name":"max F-Measure"}]}
+{"group":"G15328","members":[{"context":{"ancestors":["Performance measure","F-measure","F-measure"]},"id":"ito_metrics:0.10.1","kind":"metric","name":"Mean F-measure"}]}
+{"group":"G15329","members":[{"context":{"ancestors":["Performance measure","F-measure","F-measure"]},"id":"ito_metrics:0.10.2","kind":"metric","name":"Weighted F-Measure"}]}
+{"group":"G15330","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.2","kind":"metric","name":"F-Measure (Unseen)"}]}
+{"group":"G15331","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.3","kind":"metric","name":"F-measure (Mean)"}]}
+{"group":"G15332","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.4","kind":"metric","name":"F-measure (Recall)"}]}
+{"group":"G15333","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.5","kind":"metric","name":"F-measure (Decay)"}]}
+{"group":"G15334","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.6","kind":"metric","name":"F-measure (%)"}]}
+{"group":"G15335","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.7","kind":"metric","name":"Train F-measure"}]}
+{"group":"G15336","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.8","kind":"metric","name":"F0.5"}]}
+{"group":"G15337","members":[{"context":{"ancestors":["Performance measure","F-measure"]},"id":"ito_metrics:0.9","kind":"metric","name":"F-Measure"}]}
+{"group":"G15338","members":[{"context":{"ancestors":["Performance measure","F-measure","F-Measure"]},"id":"ito_metrics:0.9.0","kind":"metric","name":"Mean F-measure"}]}
+{"group":"G15339","members":[{"context":{"ancestors":["Performance measure","F-measure","F-Measure"]},"id":"ito_metrics:0.9.1","kind":"metric","name":"F-Score@1%"}]}
+{"group":"G15340","members":[{"context":{"ancestors":["Performance measure"]},"id":"ito_metrics:1","kind":"metric","name":"Hits-at-k"}]}
