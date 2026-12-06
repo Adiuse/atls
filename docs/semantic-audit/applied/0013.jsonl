@@ -1,6 +1,7 @@
 {"ids":["aio:aio:ELUFunction","aio:aio:ExponentialFunction","aio:aio:GELUFunction"],"rule":"rules/review-a96e15d42d783121.jsonl:1"}
 {"ids":["aio:aio:ELULayer","aio:aio:EmbeddingLayer","aio:aio:FlattenLayer","aio:aio:FractionalMaxPool2DLayer","aio:aio:FractionalMaxPool3DLayer","aio:aio:GRUCellLayer","aio:aio:GRULayer","aio:aio:GaussianDropoutLayer","aio:aio:GaussianNoiseLayer","aio:aio:GlobalAveragePooling1DLayer","aio:aio:GlobalAveragePooling2DLayer","aio:aio:GlobalAveragePooling3DLayer","aio:aio:GlobalMaxPooling1DLayer","aio:aio:GlobalMaxPooling2DLayer","aio:aio:GlobalMaxPooling3DLayer"],"rule":"rules/initial.jsonl:5"}
 {"ids":["aio:aio:EcologicalFallacyBias","aio:aio:EvaluationBias","aio:aio:ExclusionBias"],"rule":"rules/review-a96e15d42d783121.jsonl:4"}
+{"ids":["aio:aio:EmergentBias","aio:aio:FeedbackLoopBias"],"rule":"rules/review-4e8c5cd4c88974e5.jsonl:6"}
 {"ids":["aio:aio:FactoredLanguageModel","aio:aio:GenerativeLanguageInterface"],"rule":"rules/review-a96e15d42d783121.jsonl:3"}
 {"ids":["aio:aio:FederatedLearning","aio:aio:GeneralizedFewshotLearning"],"rule":"rules/review-8d066e2070654e37.jsonl:3"}
 {"ids":["aio:aio:FixedEffectsModel","aio:aio:GeneralizedLinearModel"],"rule":"rules/review-a96e15d42d783121.jsonl:8"}

@@ -5,12 +5,15 @@
 {"ids":["algorithm_wiki_problems:variation:175"],"rule":"rules/initial.jsonl:75"}
 {"ids":["algorithm_wiki_problems:variation:177"],"rule":"rules/initial.jsonl:84"}
 {"ids":["algorithm_wiki_problems:variation:178"],"rule":"rules/initial.jsonl:94"}
+{"ids":["algorithm_wiki_problems:variation:179","algorithm_wiki_problems:variation:180","algorithm_wiki_problems:variation:188"],"rule":"rules/review-4e8c5cd4c88974e5.jsonl:3"}
 {"ids":["algorithm_wiki_problems:variation:18"],"rule":"rules/initial.jsonl:54"}
+{"ids":["algorithm_wiki_problems:variation:182"],"rule":"rules/review-4e8c5cd4c88974e5.jsonl:2"}
 {"ids":["algorithm_wiki_problems:variation:184","algorithm_wiki_problems:variation:189","algorithm_wiki_problems:variation:196"],"rule":"rules/initial.jsonl:65"}
 {"ids":["algorithm_wiki_problems:variation:185","algorithm_wiki_problems:variation:186"],"rule":"rules/initial.jsonl:51"}
 {"ids":["algorithm_wiki_problems:variation:191"],"rule":"rules/initial.jsonl:64"}
 {"ids":["algorithm_wiki_problems:variation:192"],"rule":"rules/initial.jsonl:95"}
 {"ids":["algorithm_wiki_problems:variation:195","algorithm_wiki_problems:variation:197"],"rule":"rules/initial.jsonl:60"}
+{"ids":["algorithm_wiki_problems:variation:198"],"rule":"rules/review-4e8c5cd4c88974e5.jsonl:5"}
 {"ids":["algorithm_wiki_problems:variation:2"],"rule":"rules/initial.jsonl:80"}
 {"ids":["algorithm_wiki_problems:variation:200"],"rule":"rules/review-3eec35922d44a8a7.jsonl:2"}
 {"ids":["algorithm_wiki_problems:variation:201"],"rule":"rules/review-8d066e2070654e37.jsonl:2"}
