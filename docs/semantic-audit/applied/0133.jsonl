@@ -1,9 +1,8 @@
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/embedded_system","cso:https://cso.kmi.open.ac.uk/topics/embedded_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:10"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/embedded_system","cso:https://cso.kmi.open.ac.uk/topics/embedded_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/embedded_technology","cso:https://cso.kmi.open.ac.uk/topics/embedded_web_servers"],"rule":"rules/review-589bd6fb366a438a.jsonl:21"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/emd","cso:https://cso.kmi.open.ac.uk/topics/intrinsic_mode_function","cso:https://cso.kmi.open.ac.uk/topics/intrinsic_mode_functions","cso:https://cso.kmi.open.ac.uk/topics/empirical_mode_decomposition","cso:https://cso.kmi.open.ac.uk/topics/empirical_mode_decomposition_%28emd%29"],"rule":"rules/review-589bd6fb366a438a.jsonl:6"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/emotion_recognition"],"rule":"rules/review-69f3787d724131c5.jsonl:12"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/emotional_speech"],"rule":"rules/review-69f3787d724131c5.jsonl:13"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/encrypted_data","cso:https://cso.kmi.open.ac.uk/topics/encryption%2Fdecryption","cso:https://cso.kmi.open.ac.uk/topics/encryption_technique"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/emotion_recognition"],"rule":"rules/review-69f3787d724131c5.jsonl:7"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/emotional_speech"],"rule":"rules/review-69f3787d724131c5.jsonl:8"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/encryption","cso:https://cso.kmi.open.ac.uk/topics/encryption_algorithm","cso:https://cso.kmi.open.ac.uk/topics/encryption_algorithms","cso:https://cso.kmi.open.ac.uk/topics/encryption_and_decryption","cso:https://cso.kmi.open.ac.uk/topics/encryption_key","cso:https://cso.kmi.open.ac.uk/topics/encryption_methods","cso:https://cso.kmi.open.ac.uk/topics/encryption_schemes"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/end-to-end_delay","cso:https://cso.kmi.open.ac.uk/topics/end_to_end_delay"],"rule":"rules/review-69f3787d724131c5.jsonl:5"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/end-to-end_delay","cso:https://cso.kmi.open.ac.uk/topics/end_to_end_delay"],"rule":"rules/review-69f3787d724131c5.jsonl:4"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/energy-aware","cso:https://cso.kmi.open.ac.uk/topics/energy_aware"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}

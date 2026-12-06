@@ -1,8 +1,7 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/content_protection"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/contention-based"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/contention_window"],"rule":"rules/review-69f3787d724131c5.jsonl:5"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/context-_awareness","cso:https://cso.kmi.open.ac.uk/topics/context-aware","cso:https://cso.kmi.open.ac.uk/topics/context-awareness","cso:https://cso.kmi.open.ac.uk/topics/context_aware","cso:https://cso.kmi.open.ac.uk/topics/context_awareness"],"rule":"rules/review-69f3787d724131c5.jsonl:11"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/context-aware_recommender_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:16"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/continuous-time_systems","cso:https://cso.kmi.open.ac.uk/topics/continuous_time_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:15"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/continuous_queries","cso:https://cso.kmi.open.ac.uk/topics/continuous_query"],"rule":"rules/review-69f3787d724131c5.jsonl:14"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/continuous_speech_recognition"],"rule":"rules/review-69f3787d724131c5.jsonl:13"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/contention_window"],"rule":"rules/review-69f3787d724131c5.jsonl:4"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/context-aware_recommender_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:11"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/continuous-time_systems","cso:https://cso.kmi.open.ac.uk/topics/continuous_time_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:10"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/continuous_queries","cso:https://cso.kmi.open.ac.uk/topics/continuous_query"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/continuous_speech_recognition"],"rule":"rules/review-69f3787d724131c5.jsonl:8"}

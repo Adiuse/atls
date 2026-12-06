@@ -1,5 +1,4 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/memory_access","cso:https://cso.kmi.open.ac.uk/topics/memory_hierarchy","cso:https://cso.kmi.open.ac.uk/topics/memory_management"],"rule":"rules/review-589bd6fb366a438a.jsonl:21"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/memory_architecture"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/mesh_routers"],"rule":"rules/review-69f3787d724131c5.jsonl:5"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/mesh_routers"],"rule":"rules/review-69f3787d724131c5.jsonl:4"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/mesh_segmentation"],"rule":"rules/review-589bd6fb366a438a.jsonl:2"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/message_authentication","cso:https://cso.kmi.open.ac.uk/topics/message_authentication_code","cso:https://cso.kmi.open.ac.uk/topics/message_authentication_codes"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}

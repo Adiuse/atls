@@ -1,4 +1,2 @@
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/proof_system","cso:https://cso.kmi.open.ac.uk/topics/provable_security","cso:https://cso.kmi.open.ac.uk/topics/provably_secure","cso:https://cso.kmi.open.ac.uk/topics/public-key_cryptography","cso:https://cso.kmi.open.ac.uk/topics/public_key_cryptography"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/proportional_control_systems","cso:https://cso.kmi.open.ac.uk/topics/two_term_control_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:10"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/proposed_architectures"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/proportional_control_systems","cso:https://cso.kmi.open.ac.uk/topics/two_term_control_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/pseudorandom_sequences"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}

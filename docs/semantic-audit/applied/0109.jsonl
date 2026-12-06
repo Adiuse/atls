@@ -1,6 +1,6 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/cooperative_communication","cso:https://cso.kmi.open.ac.uk/topics/cooperative_communications"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/cooperative_computing"],"rule":"rules/review-589bd6fb366a438a.jsonl:23"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/cooperative_game","cso:https://cso.kmi.open.ac.uk/topics/cooperative_game_theory","cso:https://cso.kmi.open.ac.uk/topics/cooperative_games"],"rule":"rules/review-69f3787d724131c5.jsonl:18"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/coordinated_beamforming"],"rule":"rules/review-69f3787d724131c5.jsonl:4"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/cooperative_game","cso:https://cso.kmi.open.ac.uk/topics/cooperative_game_theory","cso:https://cso.kmi.open.ac.uk/topics/cooperative_games"],"rule":"rules/review-69f3787d724131c5.jsonl:12"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/coordinated_beamforming"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/copyright_protection","cso:https://cso.kmi.open.ac.uk/topics/copyright_protections"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/core_processors"],"rule":"rules/review-589bd6fb366a438a.jsonl:21"}

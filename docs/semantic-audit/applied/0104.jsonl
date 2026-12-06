@@ -1,6 +1,3 @@
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_game","cso:https://cso.kmi.open.ac.uk/topics/computer_games"],"rule":"rules/review-69f3787d724131c5.jsonl:18"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_hardware_description_languages"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_modelling"],"rule":"rules/review-69f3787d724131c5.jsonl:10"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_game","cso:https://cso.kmi.open.ac.uk/topics/computer_games"],"rule":"rules/review-69f3787d724131c5.jsonl:12"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_modelling"],"rule":"rules/review-69f3787d724131c5.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_resources"],"rule":"rules/review-589bd6fb366a438a.jsonl:23"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_system_firewalls","cso:https://cso.kmi.open.ac.uk/topics/computer_worms"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
-{"ids":["cso:https://cso.kmi.open.ac.uk/topics/computer_workstations"],"rule":"rules/review-69f3787d724131c5.jsonl:8"}
