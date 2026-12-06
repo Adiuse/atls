@@ -2,3 +2,4 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/machine_design"],"rule":"rules/review-589bd6fb366a438a.jsonl:22"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/malicious_code","cso:https://cso.kmi.open.ac.uk/topics/malicious_codes","cso:https://cso.kmi.open.ac.uk/topics/malicious_software"],"rule":"rules/review-cd30557aef9868ee.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/malicious_nodes"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/malware_analysis"],"rule":"rules/review-6486f4fa46b420db.jsonl:8"}

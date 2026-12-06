@@ -1,4 +1,5 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/discriminative_training"],"rule":"rules/review-69f3787d724131c5.jsonl:8"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/distributed_application","cso:https://cso.kmi.open.ac.uk/topics/distributed_applications","cso:https://cso.kmi.open.ac.uk/topics/distributed_architecture","cso:https://cso.kmi.open.ac.uk/topics/distributed_architectures","cso:https://cso.kmi.open.ac.uk/topics/distributed_computing_systems","cso:https://cso.kmi.open.ac.uk/topics/distributed_environment","cso:https://cso.kmi.open.ac.uk/topics/distributed_environments"],"rule":"rules/review-6486f4fa46b420db.jsonl:9"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/distributed_beamforming"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/distributed_computer_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/distributed_computing_environment"],"rule":"rules/review-589bd6fb366a438a.jsonl:23"}

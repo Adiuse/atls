@@ -1,4 +1,6 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/prediction_modes"],"rule":"rules/review-69f3787d724131c5.jsonl:13"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/premature_convergence"],"rule":"rules/review-589bd6fb366a438a.jsonl:7"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/prisoner_dilemma","cso:https://cso.kmi.open.ac.uk/topics/prisoners_dilemma"],"rule":"rules/review-69f3787d724131c5.jsonl:12"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/privacy"],"rule":"rules/review-6486f4fa46b420db.jsonl:24"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/privacy-preserving_data_mining","cso:https://cso.kmi.open.ac.uk/topics/privacy_preserving_data_mining"],"rule":"rules/review-6486f4fa46b420db.jsonl:5"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/privacy-preserving_protocols"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}

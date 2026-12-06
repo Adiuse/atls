@@ -2,3 +2,4 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/speech_enhancement_algorithm"],"rule":"rules/review-cee63f9313792df2.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/spiking_neural_networks"],"rule":"rules/review-589bd6fb366a438a.jsonl:5"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/spin"],"rule":"rules/review-589bd6fb366a438a.jsonl:4"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/spread-spectrum","cso:https://cso.kmi.open.ac.uk/topics/spread_spectrum"],"rule":"rules/review-6486f4fa46b420db.jsonl:20"}

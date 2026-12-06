@@ -1,6 +1,8 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/fuzzy_vault","cso:https://cso.kmi.open.ac.uk/topics/galois_field","cso:https://cso.kmi.open.ac.uk/topics/galois_fields"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/gabor_filter","cso:https://cso.kmi.open.ac.uk/topics/gabor_filters","cso:https://cso.kmi.open.ac.uk/topics/gabor_wavelet","cso:https://cso.kmi.open.ac.uk/topics/gabor_wavelets"],"rule":"rules/review-69f3787d724131c5.jsonl:7"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/gabor_filtering"],"rule":"rules/review-589bd6fb366a438a.jsonl:2"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/galerkin"],"rule":"rules/review-6486f4fa46b420db.jsonl:7"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/galileo_signals"],"rule":"rules/review-f6dd707b3759a340.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/game-theoretic","cso:https://cso.kmi.open.ac.uk/topics/game_models"],"rule":"rules/review-69f3787d724131c5.jsonl:12"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/gan_hemt","cso:https://cso.kmi.open.ac.uk/topics/gan_hemts","cso:https://cso.kmi.open.ac.uk/topics/gate-leakage_current"],"rule":"rules/review-6486f4fa46b420db.jsonl:16"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/gated_recurrent_unit"],"rule":"rules/review-589bd6fb366a438a.jsonl:5"}

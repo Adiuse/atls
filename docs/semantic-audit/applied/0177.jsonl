@@ -1,3 +1,5 @@
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/k-anonymity"],"rule":"rules/review-6486f4fa46b420db.jsonl:5"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/k-nn_query","cso:https://cso.kmi.open.ac.uk/topics/nearest_neighbor_queries"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/kalman_filter","cso:https://cso.kmi.open.ac.uk/topics/kalman_filters"],"rule":"rules/review-589bd6fb366a438a.jsonl:6"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/karyotyping"],"rule":"rules/review-6486f4fa46b420db.jsonl:11"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/kernel_function","cso:https://cso.kmi.open.ac.uk/topics/kernel_functions"],"rule":"rules/review-69f3787d724131c5.jsonl:16"}
