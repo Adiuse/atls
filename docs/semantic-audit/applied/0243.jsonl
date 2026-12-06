@@ -4,4 +4,5 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/range_queries","cso:https://cso.kmi.open.ac.uk/topics/range_query"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/ranging"],"rule":"rules/review-69f3787d724131c5.jsonl:15"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/ranging_errors"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/ransomware","cso:https://cso.kmi.open.ac.uk/topics/ransomware_attacks"],"rule":"rules/review-cd30557aef9868ee.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/rate_control_algorithms","cso:https://cso.kmi.open.ac.uk/topics/rate_distortion_model"],"rule":"rules/review-69f3787d724131c5.jsonl:13"}
