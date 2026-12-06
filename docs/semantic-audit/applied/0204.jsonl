@@ -1,6 +1,7 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/multi-tier"],"rule":"rules/review-69f3787d724131c5.jsonl:17"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/multi-user_detection","cso:https://cso.kmi.open.ac.uk/topics/multiuser_detection","cso:https://cso.kmi.open.ac.uk/topics/multiuser_detection_%28mud%29","cso:https://cso.kmi.open.ac.uk/topics/multi-user_interference","cso:https://cso.kmi.open.ac.uk/topics/multiuser_interference"],"rule":"rules/review-f6dd707b3759a340.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/multi-user_detectors"],"rule":"rules/review-6ccb5081b7ca96c3.jsonl:2"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/multi-user_diversity","cso:https://cso.kmi.open.ac.uk/topics/multiuser_diversity"],"rule":"rules/review-c8f0c490f254d23a.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/multi-user_mimo","cso:https://cso.kmi.open.ac.uk/topics/multiuser_mimo"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/multi-view_stereo"],"rule":"rules/review-589bd6fb366a438a.jsonl:2"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/multi_hop_communication"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}

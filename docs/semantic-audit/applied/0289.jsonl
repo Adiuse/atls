@@ -1,5 +1,6 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/transmission_range","cso:https://cso.kmi.open.ac.uk/topics/transmission_ranges"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/transmit_beamforming"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/transmit_diversity"],"rule":"rules/review-c8f0c490f254d23a.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/transmitting_antenna"],"rule":"rules/review-26dfc76304bb7bb3.jsonl:4"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/triangle_inequality"],"rule":"rules/review-69f3787d724131c5.jsonl:14"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/trojans"],"rule":"rules/review-6486f4fa46b420db.jsonl:8"}
