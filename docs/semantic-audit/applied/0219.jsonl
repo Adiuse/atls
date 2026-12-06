@@ -1,1 +1,4 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/optical_signal_processing"],"rule":"rules/review-589bd6fb366a438a.jsonl:6"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/optical_transfer_function"],"rule":"rules/review-69f3787d724131c5.jsonl:17"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/optimal_beamforming","cso:https://cso.kmi.open.ac.uk/topics/optimal_power_control"],"rule":"rules/review-69f3787d724131c5.jsonl:4"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/optimal_solutions","cso:https://cso.kmi.open.ac.uk/topics/optimal_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:10"}

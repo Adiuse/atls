@@ -1,3 +1,8 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/random_walkers"],"rule":"rules/review-589bd6fb366a438a.jsonl:2"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/randomized_algorithm","cso:https://cso.kmi.open.ac.uk/topics/randomized_algorithms"],"rule":"rules/review-69f3787d724131c5.jsonl:20"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/range_finding"],"rule":"rules/review-589bd6fb366a438a.jsonl:6"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/range_queries","cso:https://cso.kmi.open.ac.uk/topics/range_query"],"rule":"rules/review-69f3787d724131c5.jsonl:14"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/ranging"],"rule":"rules/review-69f3787d724131c5.jsonl:21"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/ranging_errors"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/rate-distortion","cso:https://cso.kmi.open.ac.uk/topics/rate_distortion","cso:https://cso.kmi.open.ac.uk/topics/rate_distortions"],"rule":"rules/review-69f3787d724131c5.jsonl:17"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/rate_control_algorithms","cso:https://cso.kmi.open.ac.uk/topics/rate_distortion_model"],"rule":"rules/review-69f3787d724131c5.jsonl:19"}

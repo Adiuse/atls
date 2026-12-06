@@ -1,2 +1,6 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/anthropomorphic_robots"],"rule":"rules/review-589bd6fb366a438a.jsonl:22"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/appearance_model","cso:https://cso.kmi.open.ac.uk/topics/appearance_models"],"rule":"rules/review-69f3787d724131c5.jsonl:12"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/application_mapping"],"rule":"rules/review-589bd6fb366a438a.jsonl:21"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/application_specific_integrated_circuits"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/applied_%28co%29"],"rule":"rules/review-69f3787d724131c5.jsonl:8"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/approximation_factor","cso:https://cso.kmi.open.ac.uk/topics/approximation_ratio","cso:https://cso.kmi.open.ac.uk/topics/approximation_ratios","cso:https://cso.kmi.open.ac.uk/topics/approximation_scheme","cso:https://cso.kmi.open.ac.uk/topics/approximation_schemes"],"rule":"rules/review-69f3787d724131c5.jsonl:20"}

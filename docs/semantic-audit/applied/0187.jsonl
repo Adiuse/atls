@@ -1,2 +1,5 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/lr-wpans","cso:https://cso.kmi.open.ac.uk/topics/mac_layer"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/lti_systems","cso:https://cso.kmi.open.ac.uk/topics/lyapunov-krasovskii_functional","cso:https://cso.kmi.open.ac.uk/topics/lyapunov-krasovskii_functionals"],"rule":"rules/review-69f3787d724131c5.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/ltl_model-checking"],"rule":"rules/review-589bd6fb366a438a.jsonl:4"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/lyapunov_stability","cso:https://cso.kmi.open.ac.uk/topics/lyapunov_stability_theory"],"rule":"rules/review-69f3787d724131c5.jsonl:15"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/m-commerce","cso:https://cso.kmi.open.ac.uk/topics/mobile_commerce"],"rule":"rules/review-69f3787d724131c5.jsonl:11"}

@@ -1,2 +1,5 @@
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/clock_frequency"],"rule":"rules/review-69f3787d724131c5.jsonl:9"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/clock_synchronization","cso:https://cso.kmi.open.ac.uk/topics/cluster-based_routing"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/cloud_computing"],"rule":"rules/review-69f3787d724131c5.jsonl:10"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/cloud_infrastructures","cso:https://cso.kmi.open.ac.uk/topics/cloud_providers","cso:https://cso.kmi.open.ac.uk/topics/cloud_systems"],"rule":"rules/review-589bd6fb366a438a.jsonl:23"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/cloud_service","cso:https://cso.kmi.open.ac.uk/topics/cloud_services"],"rule":"rules/review-69f3787d724131c5.jsonl:11"}

@@ -1,3 +1,8 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/data_grid","cso:https://cso.kmi.open.ac.uk/topics/data_grids"],"rule":"rules/review-589bd6fb366a438a.jsonl:23"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/data_packet"],"rule":"rules/review-589bd6fb366a438a.jsonl:1"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/data_packet_dropout"],"rule":"rules/review-69f3787d724131c5.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/data_protection"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/data_security"],"rule":"rules/review-69f3787d724131c5.jsonl:3"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/data_sparsity"],"rule":"rules/review-69f3787d724131c5.jsonl:16"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/database","cso:https://cso.kmi.open.ac.uk/topics/database_systems"],"rule":"rules/review-69f3787d724131c5.jsonl:10"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/datalog"],"rule":"rules/review-69f3787d724131c5.jsonl:7"}

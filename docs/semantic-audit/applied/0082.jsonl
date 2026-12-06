@@ -1,2 +1,5 @@
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/bin_packing"],"rule":"rules/review-69f3787d724131c5.jsonl:20"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/binarization","cso:https://cso.kmi.open.ac.uk/topics/binarizations"],"rule":"rules/review-589bd6fb366a438a.jsonl:2"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/binary_classification","cso:https://cso.kmi.open.ac.uk/topics/binary_classifiers"],"rule":"rules/review-69f3787d724131c5.jsonl:22"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/binary_patterns"],"rule":"rules/review-69f3787d724131c5.jsonl:12"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/binary_translation"],"rule":"rules/review-589bd6fb366a438a.jsonl:21"}
