@@ -6,6 +6,8 @@
 {"ids":["algorithm_wiki_problems:variation:540"],"rule":"rules/initial.jsonl:86"}
 {"ids":["algorithm_wiki_problems:variation:548"],"rule":"rules/initial.jsonl:69"}
 {"ids":["algorithm_wiki_problems:variation:550","algorithm_wiki_problems:variation:551","algorithm_wiki_problems:variation:562"],"rule":"rules/initial.jsonl:65"}
+{"ids":["algorithm_wiki_problems:variation:557"],"rule":"rules/review-3eec35922d44a8a7.jsonl:5"}
 {"ids":["algorithm_wiki_problems:variation:559"],"rule":"rules/initial.jsonl:84"}
 {"ids":["algorithm_wiki_problems:variation:565","algorithm_wiki_problems:variation:566","algorithm_wiki_problems:variation:567","algorithm_wiki_problems:variation:568","algorithm_wiki_problems:variation:570"],"rule":"rules/review-8d066e2070654e37.jsonl:1"}
 {"ids":["algorithm_wiki_problems:variation:574"],"rule":"rules/initial.jsonl:59"}
+{"ids":["algorithm_wiki_problems:variation:575","algorithm_wiki_problems:variation:576"],"rule":"rules/review-3eec35922d44a8a7.jsonl:4"}
