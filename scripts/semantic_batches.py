@@ -1,0 +1,390 @@
+#!/usr/bin/env python3
+"""ATLS stage-one review packets; no model, network, or new extraction."""
+import argparse
+import collections
+import hashlib
+import json
+from pathlib import Path
+import re
+import tarfile
+
+ROOT = Path(__file__).resolve().parents[1]
+STATES = {"covered", "scope_extended", "new_family", "out_of_scope",
+          "insufficient_evidence", "needs_review"}
+SETTLED = {"covered", "scope_extended", "new_family", "out_of_scope"}
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def dump(obj):
+    return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def write_json(path, obj):
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def lines(path):
+    if path.exists():
+        with path.open(encoding="utf-8") as f:
+            yield from (json.loads(line) for line in f if line.strip())
+
+
+def load_archive(path):
+    with tarfile.open(path, "r:gz") as tar:
+        report = json.load(tar.extractfile("report.json"))
+        taxonomy = json.load(tar.extractfile("taxonomy.json"))
+        rows = [json.loads(line) for line in tar.extractfile("records.jsonl")]
+    records = {r["id"]: r for r in rows}
+    require(len(records) == len(rows) == report["records"], "Archive record count/IDs do not reconcile")
+    require(len(taxonomy) == report["taxonomy_families"], "Archive taxonomy count does not reconcile")
+    return records, {k: {"title": v["title"], "scope": v["scope"]} for k, v in taxonomy.items()}, report
+
+
+def prior_reviews(path, records):
+    result = {}
+    section = None
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section = "pwc_tasks" if "PWC" in line else "ito_tasks" if "ITO" in line else None
+        if not section or not re.match(r"^\| \d", line):
+            continue
+        cells = [x.strip() for x in line.strip("|").split("|")]
+        require(len(cells) == (5 if section == "pwc_tasks" else 4), "Unexpected prior-review row")
+        for suffix in cells[0].split(","):
+            rid = section + ":" + suffix.strip()
+            require(rid in records and rid not in result, "Unknown/repeated prior review: " + rid)
+            require(records[rid]["name"] == cells[1], "Prior review name differs: " + rid)
+            result[rid] = {"destination_as_recorded": cells[2], "reason": cells[-1],
+                           "source_quote_as_recorded": cells[3] if section == "pwc_tasks" else None}
+    return result
+
+
+def groups(records):
+    parent = {rid: rid for rid in records}
+    links = []
+
+    def root(rid):
+        while parent[rid] != rid:
+            parent[rid] = parent[parent[rid]]
+            rid = parent[rid]
+        return rid
+
+    def join(a, b, basis, evidence):
+        x, y = root(a), root(b)
+        if x != y:
+            parent[max(x, y)] = min(x, y)
+            links.append((a, b, basis, evidence))
+
+    slugs = collections.defaultdict(list)
+    identical = {}
+    for rid, row in records.items():
+        source, raw = row["source"], row["raw"]
+        if source == "cso":
+            for relation in ("preferentialEquivalent", "relatedEquivalent"):
+                for peer in raw.get("relations", {}).get(relation, []):
+                    other = "cso:" + peer["id"]
+                    if other in records:
+                        join(rid, other, relation, peer["id"])
+        if source in {"pwc_tasks", "pwc_previous_tasks"} and raw.get("slug"):
+            slugs[raw["slug"]].append(rid)
+        # A name alone (or the same ancestor) is not evidence of equivalence.
+        duplicate = row.get("name") and (source == "algorithm_wiki_algorithms" or
+                    (source in {"ito_tasks", "ito_metrics"} and (raw.get("description") or raw.get("comment"))))
+        if duplicate:
+            key = (source, row["kind"], dump(raw))
+            if key in identical:
+                join(identical[key], rid, "identical_source_payload", digest(key[2].encode()))
+            else:
+                identical[key] = rid
+    for slug, ids in slugs.items():
+        if len(ids) == 2 and {records[i]["source"] for i in ids} == {"pwc_tasks", "pwc_previous_tasks"}:
+            join(ids[0], ids[1], "same_pwc_slug", slug)
+    members = collections.defaultdict(list)
+    proof = collections.defaultdict(list)
+    for rid in records:
+        members[root(rid)].append(rid)
+    for a, b, basis, evidence in links:
+        proof[root(a)].append([a, b, basis, evidence])
+    def sort_key(key):
+        row = records[key]
+        category = row["context"].get("category") or row["raw"].get("category") or ""
+        return row["source"], dump(category), key
+    for i, key in enumerate(sorted(members, key=sort_key), 1):
+        yield f"G{i:05d}", members[key], proof[key]
+
+
+# Display only source evidence relevant to stage one; the immutable archive retains
+# every original field. No paraphrases or invented definitions are generated.
+RAW_FIELDS = set("description short_description comment def definitions labels sameAs synonym is_a relationship has_input has_output hasExactSynonym hasNarrowSynonym full_name aliases category collection_name collection_description collection_parent source_title source_url chapter section entry index_entry slug allowed_metrics modalities task_count variant_type when_to_use docs_url repository parent_id".split())
+
+
+def evidence_view(row, prior, common_urls):
+    raw = row["raw"]
+    if row["source"].startswith("algorithm_wiki_"):
+        fields = {k: v for k, v in raw.items() if k != "card_html" and v not in (None, "", [], {})}
+    else:
+        fields = {k: v for k, v in raw.items() if k in RAW_FIELDS and v not in (None, "", [], {})}
+    context = {k: v for k, v in row["context"].items()
+               if k not in {"occurrence_path", "preferentialEquivalent", "relatedEquivalent", "definitions"}
+               and v not in (None, "", [], {})}
+    # Omit repeated display/provenance values, not source records. Exact URLs
+    # shared by an entire source are stored in manifest.common_source_urls.
+    if fields.get("labels") == [row["name"]]:
+        fields.pop("labels")
+    if fields.get("full_name") == row["name"]:
+        fields.pop("full_name", None)
+    if fields.get("description") and fields.get("index_entry"):
+        fields.pop("index_entry")
+    if context.get("category") == fields.get("category"):
+        fields.pop("category", None)
+    view = {"id": row["id"], "name": row["name"], "kind": row["kind"]}
+    if row["source"] not in common_urls and row["id"] != "cso:" + row["url"]:
+        view["url"] = row["url"]
+    if fields:
+        view["raw"] = fields
+    if context:
+        view["context"] = context
+    if row.get("identity_status"):
+        view["identity_status"] = row["identity_status"]
+    if row["id"] in prior:
+        view["prior_review"] = prior[row["id"]]
+    return view
+
+
+def prepare(args, records, taxonomy, report):
+    out = args.out
+    require(not out.exists(), "Packet directory already exists; use apply, never regenerate over progress")
+    prior = prior_reviews(args.prior, records)
+    urls = collections.defaultdict(set)
+    for row in records.values():
+        urls[row["source"]].add(row["url"])
+    common_urls = {source: next(iter(values)) for source, values in urls.items() if len(values) == 1}
+    packets, packet, size = [], [], 0
+    group_count = 0
+    for gid, ids, links in groups(records):
+        obj = {"group": gid, "members": [evidence_view(records[rid], prior, common_urls) for rid in ids]}
+        if links:
+            # Links use indices into members, so all source record IDs remain intact.
+            positions = {rid: i for i, rid in enumerate(ids)}
+            obj["links"] = [[positions[a], positions[b], basis, e] for a, b, basis, e in links]
+        line = dump(obj) + "\n"
+        n = len(line.encode("utf-8"))
+        require(n <= args.max_bytes, "One source group exceeds packet budget: " + gid)
+        if packet and (len(packet) >= args.max_groups or size + n > args.max_bytes):
+            packets.append(packet)
+            packet, size = [], 0
+        packet.append(line)
+        size += n
+        group_count += 1
+    if packet:
+        packets.append(packet)
+    (out / "packets").mkdir(parents=True)
+    for name in ("decisions", "rules", "applied"):
+        (out / name).mkdir()
+    hashes = {}
+    for i, packet in enumerate(packets, 1):
+        name = f"{i:04d}.jsonl"
+        data = "".join(packet).encode("utf-8")
+        (out / "packets" / name).write_bytes(data)
+        hashes[name] = digest(data)
+    manifest = {"archive_sha256": digest(args.archive.read_bytes()), "records": len(records),
+                "source_extraction_complete": report["source_extraction_complete"],
+                "groups": group_count, "prior_reviews_preserved": len(prior),
+                "max_groups": args.max_groups, "max_utf8_bytes": args.max_bytes,
+                "common_source_urls": common_urls, "packets": hashes}
+    write_json(out / "manifest.json", manifest)
+    write_json(out / "taxonomy.json", taxonomy)
+    apply(args, records, taxonomy)
+
+
+def field(row, path):
+    value = row
+    for key in path.split("."):
+        value = value[int(key)] if isinstance(value, list) else value[key]
+    return value
+
+
+def evidence_valid(item, records):
+    try:
+        value = field(records[item["id"]], item["field"])
+        if "quote" in item:
+            return isinstance(value, str) and isinstance(item["quote"], str) and bool(item["quote"].strip()) and item["quote"] in value
+        return "value" in item and value == item["value"]
+    except (KeyError, IndexError, TypeError, ValueError):
+        return False
+
+
+def validate(decision, records, taxonomy, original, label):
+    status = decision.get("status")
+    targets = decision.get("targets")
+    require(status in STATES and isinstance(targets, list) and all(t in taxonomy for t in targets), label + ": invalid status/targets")
+    require(len(targets) == len(set(targets)), label + ": duplicate targets")
+    require(bool(targets) == (status in {"covered", "scope_extended", "new_family"}), label + ": targets incompatible with status")
+    if status == "scope_extended":
+        require(any(t in original and taxonomy[t]["scope"] != original[t]["scope"] for t in targets), label + ": no changed scope")
+    if status == "new_family":
+        require(any(t not in original for t in targets), label + ": no new family")
+    require(isinstance(decision.get("reason"), str) and bool(decision["reason"].strip()), label + ": missing reason")
+    evidence = decision.get("evidence")
+    require(isinstance(evidence, list) and bool(evidence) and all(evidence_valid(e, records) for e in evidence), label + ": invalid source evidence")
+
+
+def apply(args, records, original):
+    out = args.out
+    manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
+    require(manifest["archive_sha256"] == digest(args.archive.read_bytes()), "Wrong source archive")
+    taxonomy = json.loads((out / "taxonomy.json").read_text(encoding="utf-8"))
+    if args.readme.exists():
+        current = {}
+        for line in args.readme.read_text(encoding="utf-8").splitlines():
+            m = re.fullmatch(r"\| (KB0[1-6]-\d+) \| (.*?) \| (.*?) \| (.*?) \|", line)
+            if m:
+                current[m[1]] = {"title": m[2], "scope": m[4]}
+        require(current == taxonomy, "Shared taxonomy and README must agree")
+    (out / "applied").mkdir(exist_ok=True)
+    all_ids, all_groups, prior_ids = set(), set(), set()
+    packet_ids, decisions, rules = {}, {}, []
+    for folder in ("decisions", "rules"):
+        require(all(p.name in manifest["packets"] for p in (out / folder).glob("*.jsonl")), "Unknown packet in " + folder)
+    for name, expected in manifest["packets"].items():
+        path = out / "packets" / name
+        require(digest(path.read_bytes()) == expected, "Packet changed: " + name)
+        gmap = {}
+        for group in lines(path):
+            ids = [m["id"] for m in group["members"]]
+            require(len(ids) == len(set(ids)) and not (set(ids) & all_ids) and set(ids) <= records.keys(), "Duplicate/unknown packet member")
+            require(group["group"] not in all_groups, "Duplicate group ID")
+            all_groups.add(group["group"])
+            prior_ids.update(m["id"] for m in group["members"] if "prior_review" in m)
+            gmap[group["group"]] = ids
+            all_ids.update(ids)
+        packet_ids[name] = [rid for ids in gmap.values() for rid in ids]
+        for i, d in enumerate(lines(out / "decisions" / name), 1):
+            label = f"decisions/{name}:{i}"
+            require(d.get("group") in gmap, label + ": unknown group")
+            group_ids = gmap[d["group"]]
+            ids = d.get("ids", group_ids)
+            require(isinstance(ids, list) and bool(ids) and len(ids) == len(set(ids)) and set(ids) <= set(group_ids), label + ": invalid member IDs")
+            require(not (set(ids) & decisions.keys()), label + ": duplicate decision")
+            validate(d, records, taxonomy, original, label)
+            require(all(e["id"] in ids for e in d["evidence"]), label + ": evidence outside selected members")
+            require(len(ids) == 1 or d.get("all_members_reviewed") is True, label + ": explicitly confirm shared coverage for every member")
+            decisions.update({rid: d for rid in ids})
+        for i, rule in enumerate(lines(out / "rules" / name), 1):
+            label = f"rules/{name}:{i}"
+            where = rule.get("where", {})
+            require(isinstance(where, dict) and isinstance(where.get("source"), str) and len(where) >= 2, label + ": require source and structural condition")
+            require(all(k in {"source", "kind"} or k.startswith(("raw.", "context.")) for k in where), label + ": invalid predicate")
+            require(not any(k.split(".")[-1] in {"name", "description", "labels", "keywords", "slug"}
+                            or k == "raw.id" for k in where), label + ": no label-only/text rules")
+            validate(rule, records, taxonomy, original, label)
+            require(rule["status"] in SETTLED, label + ": rules must be conclusive")
+            require(all(matches(records[e["id"]], where) for e in rule["evidence"]), label + ": evidence does not satisfy predicate")
+            require(rule.get("reviewer_confirmed") is True, label + ": rule is not reviewer-confirmed")
+            rules.append((label, rule))
+    require(all_ids == records.keys() and len(all_ids) == manifest["records"], "Packets do not partition the archive")
+    require(len(all_groups) == manifest["groups"] and len(prior_ids) == manifest["prior_reviews_preserved"], "Group/prior-review count mismatch")
+    # Never overwrite manual decisions; conflicting rules remain unreviewed.
+    derived, conflicts = {}, set()
+    for rid, row in records.items():
+        if rid in decisions or rid in prior_ids:
+            continue
+        found = [(label, r) for label, r in rules if matches(row, r["where"])]
+        if not found:
+            continue
+        if len({(r["status"], tuple(sorted(r["targets"]))) for _, r in found}) != 1:
+            conflicts.add(rid)
+            continue
+        label, rule = found[0]
+        derived[rid] = (label, rule)
+    counts = collections.Counter(d["status"] for d in decisions.values())
+    counts.update(rule["status"] for _, rule in derived.values())
+    next_packet = None
+    for name, ids in packet_ids.items():
+        by_rule = collections.defaultdict(list)
+        for rid in ids:
+            if rid in derived:
+                by_rule[derived[rid][0]].append(rid)
+            elif rid not in decisions and next_packet is None:
+                next_packet = name
+        path = out / "applied" / name
+        if by_rule:
+            path.write_text("".join(dump({"rule": label, "ids": ids}) + "\n" for label, ids in by_rule.items()), encoding="utf-8")
+        elif path.exists():
+            path.unlink()
+    recorded = len(decisions) + len(derived)
+    settled = sum(counts[s] for s in SETTLED)
+    progress = {"records": len(records), "manual_decisions": len(decisions), "rule_applied_records": len(derived),
+                "prior_reviews_preserved": manifest["prior_reviews_preserved"],
+                "prior_reviews_not_transferred": len(prior_ids - decisions.keys()), "recorded": recorded,
+                "settled": settled, "unreviewed": len(records) - recorded, "not_settled": len(records) - settled,
+                "rule_conflicts": len(conflicts), "status_counts": dict(counts), "next_packet": next_packet,
+                "semantic_review_complete": recorded == len(records),
+                "scientific_coverage_confirmed": False}
+    write_json(out / "progress.json", progress)
+    # Committed decisions and rule references are the compact ledger. The full
+    # per-record expansion is local and reproducible; do not commit it again.
+    ledger = args.ledger
+    if ledger is not None:
+        ledger.parent.mkdir(parents=True, exist_ok=True)
+        with ledger.open("w", encoding="utf-8") as f:
+            for rid in records:
+                if rid in decisions:
+                    d = decisions[rid]
+                    result = {k: d[k] for k in ("group", "status", "targets", "reason", "evidence")}
+                elif rid in derived:
+                    label, d = derived[rid]
+                    result = {k: d[k] for k in ("status", "targets", "reason", "evidence")}
+                    result.update({"rule": label, "matched_fields": d["where"]})
+                else:
+                    result = {"status": "unreviewed", "rule_conflict": rid in conflicts,
+                              "prior_review_preserved": rid in prior_ids}
+                f.write(dump({"id": rid, **result}) + "\n")
+    print(json.dumps({"packets": len(packet_ids), "groups": manifest["groups"], **progress}, ensure_ascii=False, indent=2))
+
+
+def matches(row, where):
+    # A wildcard addresses members of a source list, never a text substring.
+    def equals(value, keys, expected):
+        if not keys:
+            return value == expected
+        key, *rest = keys
+        if key == "*":
+            return isinstance(value, list) and any(equals(v, rest, expected) for v in value)
+        try:
+            child = value[int(key)] if isinstance(value, list) else value[key]
+        except (KeyError, IndexError, TypeError, ValueError):
+            return False
+        return equals(child, rest, expected)
+    return all(equals(row, k.split("."), v) for k, v in where.items())
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("command", choices=("prepare", "apply"))
+    p.add_argument("--archive", type=Path, default=ROOT / "docs/audit-results/audit-results.tar.gz")
+    p.add_argument("--prior", type=Path, default=ROOT / "docs/audit-2026-12-05.md")
+    p.add_argument("--readme", type=Path, default=ROOT / "README.md")
+    p.add_argument("--out", type=Path, default=ROOT / "docs/semantic-audit")
+    p.add_argument("--ledger", type=Path, default=ROOT / ".atls-audit/semantic-ledger.jsonl")
+    p.add_argument("--max-groups", type=int, default=200)
+    p.add_argument("--max-bytes", type=int, default=32000)
+    args = p.parse_args()
+    require(1 <= args.max_groups <= 200 and args.max_bytes > 0, "Invalid packet limits")
+    records, taxonomy, report = load_archive(args.archive)
+    if args.command == "prepare":
+        prepare(args, records, taxonomy, report)
+    else:
+        apply(args, records, taxonomy)
+
+
+if __name__ == "__main__":
+    main()
