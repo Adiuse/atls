@@ -3,3 +3,4 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/fuzzy_neural_network","cso:https://cso.kmi.open.ac.uk/topics/fuzzy_neural_network_%28fnn%29","cso:https://cso.kmi.open.ac.uk/topics/fuzzy_neural_networks"],"rule":"rules/review-589bd6fb366a438a.jsonl:5"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/fuzzy_observer"],"rule":"rules/review-26dfc76304bb7bb3.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/fuzzy_ontology"],"rule":"rules/review-69f3787d724131c5.jsonl:5"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/fuzzy_pid_controller"],"rule":"rules/review-6ccb5081b7ca96c3.jsonl:1"}
