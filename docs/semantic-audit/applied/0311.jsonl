@@ -1,0 +1,4 @@
+{"ids":["ito_metrics:3.0","ito_metrics:3.1","ito_metrics:3.10","ito_metrics:3.11","ito_metrics:3.12","ito_metrics:3.13","ito_metrics:3.14","ito_metrics:3.15","ito_metrics:3.16","ito_metrics:3.17","ito_metrics:3.2","ito_metrics:3.3","ito_metrics:3.4","ito_metrics:3.5","ito_metrics:3.6","ito_metrics:3.7","ito_metrics:3.8","ito_metrics:3.9"],"rule":"rules/initial.jsonl:30"}
+{"ids":["ito_metrics:31.0","ito_metrics:31.1"],"rule":"rules/initial.jsonl:45"}
+{"ids":["ito_metrics:34.0","ito_metrics:34.1","ito_metrics:34.2"],"rule":"rules/initial.jsonl:44"}
+{"ids":["ito_metrics:35.0","ito_metrics:35.1","ito_metrics:35.2"],"rule":"rules/initial.jsonl:39"}
