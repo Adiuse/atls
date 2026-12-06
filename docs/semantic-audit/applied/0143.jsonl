@@ -1,6 +1,7 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/finite_difference_technique","cso:https://cso.kmi.open.ac.uk/topics/finite_difference_time_domain_%28fdtd%29"],"rule":"rules/review-6486f4fa46b420db.jsonl:26"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/finite_field","cso:https://cso.kmi.open.ac.uk/topics/finite_fields"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/fir_filter","cso:https://cso.kmi.open.ac.uk/topics/fir_filters","cso:https://cso.kmi.open.ac.uk/topics/iir_filter","cso:https://cso.kmi.open.ac.uk/topics/iir_filters"],"rule":"rules/review-589bd6fb366a438a.jsonl:6"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/firewall","cso:https://cso.kmi.open.ac.uk/topics/firewalls"],"rule":"rules/review-26dfc76304bb7bb3.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/fisher_discriminant_analysis"],"rule":"rules/review-69f3787d724131c5.jsonl:7"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/fitness_evaluations"],"rule":"rules/review-589bd6fb366a438a.jsonl:7"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/flank_wear"],"rule":"rules/review-cee63f9313792df2.jsonl:4"}

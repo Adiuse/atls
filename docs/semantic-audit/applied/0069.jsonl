@@ -1,5 +1,6 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/adaptive_network_based_fuzzy_inference_system","cso:https://cso.kmi.open.ac.uk/topics/anfis","cso:https://cso.kmi.open.ac.uk/topics/adaptive_neuro-fuzzy_inference_system","cso:https://cso.kmi.open.ac.uk/topics/adaptive_neuro-fuzzy_inference_system_%28anfis%29"],"rule":"rules/review-589bd6fb366a438a.jsonl:5"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/adaptive_neural_control"],"rule":"rules/review-cee63f9313792df2.jsonl:2"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/adaptive_observer"],"rule":"rules/review-26dfc76304bb7bb3.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/adaptive_routing"],"rule":"rules/review-69f3787d724131c5.jsonl:4"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/advanced_encryption_standard","cso:https://cso.kmi.open.ac.uk/topics/advanced_encryption_standard_%28aes%29"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/advanced_video_coding"],"rule":"rules/review-69f3787d724131c5.jsonl:13"}

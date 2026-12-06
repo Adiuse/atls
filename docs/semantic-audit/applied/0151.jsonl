@@ -1,5 +1,7 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/gaussian_kernel","cso:https://cso.kmi.open.ac.uk/topics/gaussian_kernels","cso:https://cso.kmi.open.ac.uk/topics/gender_classification"],"rule":"rules/review-69f3787d724131c5.jsonl:16"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/gaussian_mixture_modeling"],"rule":"rules/review-589bd6fb366a438a.jsonl:2"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/gaussian_pulse"],"rule":"rules/review-69f3787d724131c5.jsonl:15"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/gear","cso:https://cso.kmi.open.ac.uk/topics/gear_manufacture","cso:https://cso.kmi.open.ac.uk/topics/gear_transmissions"],"rule":"rules/review-26dfc76304bb7bb3.jsonl:7"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/gene_expression_programming"],"rule":"rules/review-589bd6fb366a438a.jsonl:7"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/gene_frequency"],"rule":"rules/review-26dfc76304bb7bb3.jsonl:2"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/general_graph"],"rule":"rules/review-69f3787d724131c5.jsonl:14"}

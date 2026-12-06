@@ -1,3 +1,4 @@
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/radio_waves"],"rule":"rules/review-589bd6fb366a438a.jsonl:6"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/rake_receiver","cso:https://cso.kmi.open.ac.uk/topics/rake_receivers"],"rule":"rules/review-f6dd707b3759a340.jsonl:1"}
 {"ids":["cso:https://cso.kmi.open.ac.uk/topics/random_number_generation"],"rule":"rules/review-589bd6fb366a438a.jsonl:3"}
+{"ids":["cso:https://cso.kmi.open.ac.uk/topics/random_oracle"],"rule":"rules/review-26dfc76304bb7bb3.jsonl:3"}
