@@ -290,6 +290,8 @@ def install_reviewed_rules(out, records):
 
 def candidate_predicates(row):
     """Propose review cohorts, never infer a semantic destination."""
+    if not row.get("name"):
+        return []
     source, raw, ctx = row["source"], row["raw"], row["context"]
     fields = []
     if source == "cso":
@@ -560,6 +562,10 @@ def apply(args, records, original):
 
 
 def matches(row, where):
+    # An unidentified concept must be reviewed independently, even if its
+    # source family is known. Keep it out of all rule cohorts and evidence.
+    if not row.get("name"):
+        return False
     # A wildcard addresses members of a source list, never a text substring.
     def equals(value, keys, expected):
         if not keys:
