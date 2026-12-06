@@ -1,3 +1,6 @@
 {"ids":["aio:aio:MultimodalDeepLearning","aio:aio:OneshotLearning"],"rule":"rules/review-8d066e2070654e37.jsonl:3"}
+{"ids":["aio:aio:MultimodalLanguageModel"],"rule":"rules/review-a96e15d42d783121.jsonl:3"}
 {"ids":["aio:aio:MultiplyLayer","aio:aio:NoiseDenseLayer","aio:aio:NoisyInputLayer","aio:aio:NormalizationLayer","aio:aio:NumericalFeaturesPreprocessingLayer","aio:aio:OutputLayer","aio:aio:PReLULayer","aio:aio:PermuteLayer","aio:aio:PolicyLayer","aio:aio:PoolingLayer","aio:aio:PreprocessingLayer","aio:aio:ProbabilisticHiddenLayer","aio:aio:RNNLayer","aio:aio:RandomBrightnessLayer","aio:aio:RandomContrastLayer","aio:aio:RandomCropLayer","aio:aio:RandomFlipLayer","aio:aio:RandomHeightLayer","aio:aio:RandomRotationLayer","aio:aio:RandomTranslationLayer","aio:aio:RandomWidthLayer","aio:aio:RandomZoomLayer"],"rule":"rules/initial.jsonl:5"}
+{"ids":["aio:aio:PopularityBias","aio:aio:PopulationBias"],"rule":"rules/review-a96e15d42d783121.jsonl:4"}
 {"ids":["aio:aio:PresentationBias"],"rule":"rules/review-3eec35922d44a8a7.jsonl:1"}
+{"ids":["aio:aio:RandomEffectsModel"],"rule":"rules/review-a96e15d42d783121.jsonl:8"}

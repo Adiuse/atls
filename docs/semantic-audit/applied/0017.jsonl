@@ -1,3 +1,7 @@
 {"ids":["aio:aio:RashomonEffectBias","aio:aio:SelectiveAdherenceBias"],"rule":"rules/review-3eec35922d44a8a7.jsonl:1"}
+{"ids":["aio:aio:ReLUFunction","aio:aio:SELUFunction","aio:aio:SigmoidFunction","aio:aio:SoftmaxFunction","aio:aio:SoftplusFunction","aio:aio:SoftsignFunction"],"rule":"rules/review-a96e15d42d783121.jsonl:1"}
 {"ids":["aio:aio:ReLULayer","aio:aio:RecurrentLayer","aio:aio:RegularizationLayer","aio:aio:RepeatVectorLayer","aio:aio:RescalingLayer","aio:aio:ReshapeLayer","aio:aio:ReshapingLayer","aio:aio:ResizingLayer","aio:aio:SeparableConvolution1DLayer","aio:aio:SeparableConvolution2DLayer","aio:aio:SimpleRNNCellLayer","aio:aio:SimpleRNNLayer","aio:aio:SoftmaxLayer","aio:aio:SpatialDropout1DLayer","aio:aio:SpatialDropout2DLayer","aio:aio:SpatialDropout3DLayer","aio:aio:SpikingHiddenLayer"],"rule":"rules/initial.jsonl:5"}
+{"ids":["aio:aio:RecursiveLLM"],"rule":"rules/review-a96e15d42d783121.jsonl:3"}
 {"ids":["aio:aio:RecursiveLanguageModel","aio:aio:RecursiveNeuralNetwork","aio:aio:RepresentationLearning","aio:aio:ResidualNeuralNetwork"],"rule":"rules/review-8d066e2070654e37.jsonl:3"}
+{"ids":["aio:aio:RepresentationBias","aio:aio:SimponsParadoxBias"],"rule":"rules/review-a96e15d42d783121.jsonl:4"}
+{"ids":["aio:aio:RidgeRegression","aio:aio:SpatialRegression"],"rule":"rules/review-a96e15d42d783121.jsonl:8"}

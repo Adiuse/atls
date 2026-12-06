@@ -5,3 +5,4 @@
 {"ids":["ito_metrics:134.0"],"rule":"rules/initial.jsonl:46"}
 {"ids":["ito_metrics:136.0","ito_metrics:136.1","ito_metrics:136.2"],"rule":"rules/initial.jsonl:25"}
 {"ids":["ito_metrics:146.0","ito_metrics:146.1","ito_metrics:146.2","ito_metrics:146.3","ito_metrics:146.4"],"rule":"rules/initial.jsonl:16"}
+{"ids":["ito_metrics:15.0","ito_metrics:15.1","ito_metrics:15.2","ito_metrics:15.3","ito_metrics:15.4","ito_metrics:15.5","ito_metrics:15.6","ito_metrics:15.7","ito_metrics:15.8"],"rule":"rules/review-a96e15d42d783121.jsonl:9"}

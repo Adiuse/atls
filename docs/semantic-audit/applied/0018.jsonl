@@ -1,3 +1,6 @@
 {"ids":["aio:aio:StackedRNNCellsLayer","aio:aio:StringLookupLayer","aio:aio:SubtractLayer","aio:aio:SyncBatchNormLayer","aio:aio:TextPreprocessingLayer","aio:aio:TextVectorizationLayer","aio:aio:ThresholdedReLULayer","aio:aio:TimeDistributedLayer","aio:aio:UnitNormalizationLayer","aio:aio:UpSampling1DLayer","aio:aio:UpSampling2DLayer","aio:aio:UpSampling3DLayer","aio:aio:WeightedLayer","aio:aio:WrapperLayer","aio:aio:ZeroPadding1DLayer","aio:aio:ZeroPadding2DLayer","aio:aio:ZeroPadding3DLayer"],"rule":"rules/initial.jsonl:5"}
 {"ids":["aio:aio:StreetlightEffectBias","aio:aio:SunkCostFallacyBias","aio:aio:UserInteractionBias"],"rule":"rules/review-3eec35922d44a8a7.jsonl:1"}
+{"ids":["aio:aio:SwishFunction","aio:aio:TanhFunction"],"rule":"rules/review-a96e15d42d783121.jsonl:1"}
+{"ids":["aio:aio:TemporalBias","aio:aio:UncertaintyBias"],"rule":"rules/review-a96e15d42d783121.jsonl:4"}
+{"ids":["aio:aio:TransformerLanguageModel"],"rule":"rules/review-a96e15d42d783121.jsonl:3"}
 {"ids":["aio:aio:TransformerNetwork","aio:aio:ZeroshotLearning"],"rule":"rules/review-8d066e2070654e37.jsonl:3"}

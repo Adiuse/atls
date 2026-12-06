@@ -1,3 +1,7 @@
 {"ids":["aio:aio:LayerNormalizationLayer","aio:aio:LazyBatchNorm1DLayer","aio:aio:LazyBatchNorm2DLayer","aio:aio:LazyBatchNorm3DLayer","aio:aio:LazyInstanceNorm1DLayer","aio:aio:LazyInstanceNorm2DLayer","aio:aio:LazyInstanceNorm3DLayer","aio:aio:LeakyReLULayer","aio:aio:LocalResponseNormLayer","aio:aio:LocallyConnected1DLayer","aio:aio:LocallyConnected2DLayer","aio:aio:LocallyconnectedLayer","aio:aio:MaskingLayer","aio:aio:MatchedInputOutputLayer","aio:aio:MaxPooling1DLayer","aio:aio:MaxPooling2DLayer","aio:aio:MaxPooling3DLayer","aio:aio:MaxUnpool1DLayer","aio:aio:MaxUnpool2DLayer","aio:aio:MaxUnpool3DLayer","aio:aio:MaximumLayer","aio:aio:MemoryCellLayer","aio:aio:MergingLayer","aio:aio:MinimumLayer","aio:aio:MultiHeadAttentionLayer"],"rule":"rules/initial.jsonl:5"}
+{"ids":["aio:aio:LeastsquaresAnalysis","aio:aio:LinearRegression","aio:aio:LogisticRegression"],"rule":"rules/review-a96e15d42d783121.jsonl:8"}
+{"ids":["aio:aio:LinearFunction"],"rule":"rules/review-a96e15d42d783121.jsonl:1"}
 {"ids":["aio:aio:LossOfSituationalAwarenessBias","aio:aio:ModeConfusionBias"],"rule":"rules/review-3eec35922d44a8a7.jsonl:1"}
+{"ids":["aio:aio:MaskedLanguageModel","aio:aio:ModularLanguageModel"],"rule":"rules/review-a96e15d42d783121.jsonl:3"}
+{"ids":["aio:aio:MeasurementBias"],"rule":"rules/review-a96e15d42d783121.jsonl:4"}
 {"ids":["aio:aio:MetricLearning"],"rule":"rules/review-8d066e2070654e37.jsonl:3"}
