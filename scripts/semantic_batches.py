@@ -237,6 +237,209 @@ def validate(decision, records, taxonomy, original, label):
     require(isinstance(evidence, list) and bool(evidence) and all(evidence_valid(e, records) for e in evidence), label + ": invalid source evidence")
 
 
+def cohort(records, where):
+    return sorted((r for r in records.values() if matches(r, where)), key=lambda r: r["id"])
+
+
+def cohort_sha(rows):
+    return digest(dump(rows).encode("utf-8"))
+
+
+def witness(row, path, where):
+    if "*" in path:
+        prefix = path.split(".*", 1)[0]
+        for i in range(len(field(row, prefix))):
+            concrete = path.replace("*", str(i), 1)
+            if field(row, concrete) == where[path]:
+                path = concrete
+                break
+        else:
+            raise ValueError("Missing structural witness: " + path)
+    return {"id": row["id"], "field": path, "value": field(row, path)}
+
+
+def install_reviewed_rules(out, records):
+    """Materialize only the reviewed, fingerprint-locked initial rule set."""
+    path = out / "reviewed-rules.json"
+    if not path.exists():
+        return
+    seed = json.loads(path.read_text(encoding="utf-8"))
+    rules, fingerprints, ids = [], [], set()
+    for spec in seed["rules"]:
+        where = spec["where"]
+        rows = cohort(records, where)
+        require(bool(rows), "Reviewed rule has no matching records: " + dump(where))
+        sha256 = cohort_sha(rows)
+        fingerprints.append([where, spec["targets"], len(rows), sha256])
+        ids.update(r["id"] for r in rows)
+        rules.append({"where": where, "status": "covered", "targets": spec["targets"],
+                      "reason": spec["reason"], "reviewer_confirmed": True,
+                      "evidence": [witness(rows[0], spec["evidence_field"], where)],
+                      "reviewed_match_count": len(rows), "reviewed_match_sha256": sha256})
+    require(len(rules) == seed["expected_rule_count"] and len(ids) == seed["expected_unique_records"]
+            and digest(dump(fingerprints).encode("utf-8")) == seed["expected_cohort_digest"],
+            "Reviewed source cohorts differ; no initial rule installed")
+    target = out / "rules" / "initial.jsonl"
+    target.parent.mkdir(exist_ok=True)
+    content = "".join(dump(rule) + "\n" for rule in rules)
+    if target.exists():
+        require(target.read_text(encoding="utf-8") == content, "Initial rule ledger changed")
+    else:
+        target.write_text(content, encoding="utf-8")
+
+
+def candidate_predicates(row):
+    """Propose review cohorts, never infer a semantic destination."""
+    source, raw, ctx = row["source"], row["raw"], row["context"]
+    fields = []
+    if source == "cso":
+        fields += [{"context.parents.*.id": p["id"]} for p in ctx.get("parents", [])]
+    elif source in {"ito_tasks", "ito_metrics"}:
+        ancestors = ctx.get("ancestors", [])
+        fields += [{"context.ancestors.*": a} for a in ancestors[1:]]
+        fields += [{f"context.ancestors.{i}": ancestors[i] for i in range(1, end + 1)}
+                   for end in range(1, len(ancestors))]
+    elif source == "aio":
+        fields += [{"raw.subset.*": a} for a in raw.get("subset", [])]
+        fields += [{"context.parents.*.id": p["id"]} for p in ctx.get("parents", [])]
+    elif source == "algorithm_wiki_problems" and ctx.get("family_slug"):
+        fields.append({"context.family_slug": ctx["family_slug"]})
+    elif source in {"agent_patterns", "ml_patterns", "pwc_frameworks"} and ctx.get("category"):
+        fields.append({"context.category": ctx["category"]})
+        if source == "pwc_frameworks" and ctx.get("domain"):
+            fields.append({"context.category": ctx["category"], "context.domain": ctx["domain"]})
+    elif source == "ai_engineering" and raw.get("chapter"):
+        fields.append({"raw.chapter": raw["chapter"]})
+        if raw.get("section"):
+            fields.append({"raw.chapter": raw["chapter"], "raw.section": raw["section"]})
+    elif source == "pwc_tasks" and raw.get("parent_id"):
+        fields.append({"raw.parent_id": raw["parent_id"]})
+    elif source == "pwc_methods" and raw.get("collection_name"):
+        fields.append({"raw.collection_name": raw["collection_name"]})
+    return [{"source": source, **f} for f in fields]
+
+
+def next_review(args, records, manifest, decisions, derived, prior_ids, rules):
+    """One current work view, not a second archive or hundreds of new packets."""
+    out = args.out
+    pending = set(records) - decisions.keys() - derived.keys()
+    eligible = pending - prior_ids  # prior assessments remain separate from rule propagation
+    origin, prior, groups_in_order = {}, {}, []
+    for name in manifest["packets"]:
+        for group in lines(out / "packets" / name):
+            groups_in_order.append((name, group))
+            for m in group["members"]:
+                origin[m["id"]] = [name, group["group"]]
+                if "prior_review" in m:
+                    prior[m["id"]] = m["prior_review"]
+
+    def recorded_state(rid):
+        d = decisions.get(rid) or (derived[rid][1] if rid in derived else None)
+        return [d["status"], d["targets"]] if d else (["prior_review", prior[rid]] if rid in prior else None)
+
+    rejected = set()
+    for path in sorted((out / "rejected-rules").glob("*.jsonl")):
+        for rejection in lines(path):
+            where = rejection["where"]
+            require(isinstance(rejection.get("reason"), str) and rejection["reason"].strip(), "Missing rejection reason")
+            rows = cohort(records, where)
+            require(bool(rows) and cohort_sha(rows) == rejection["reviewed_match_sha256"], "Rejected cohort changed")
+            rejected.add(frozenset(r["id"] for r in rows))
+    accepted = {frozenset(ids) for _, _, ids in rules}
+    buckets = collections.defaultdict(set)
+    for row in records.values():
+        for where in candidate_predicates(row):
+            buckets[dump(where)].add(row["id"])
+    # ITO top-level task branches are heterogeneous domains, not single
+    # problem families. Review their narrower source subtrees instead.
+    ito_roots = {r["context"]["ancestors"][1] for r in records.values()
+                 if r["source"] == "ito_tasks" and len(r["context"]["ancestors"]) > 1}
+    candidates, seen, potentially_grouped = [], set(), set()
+    for key, ids in sorted(buckets.items()):
+        group_ids = frozenset(ids)
+        n = len(group_ids & eligible)
+        where = json.loads(key)
+        if where["source"] == "ito_metrics" and "Undetermined" in where.values():
+            continue  # explicit unknown measure family, not a rule candidate
+        if where["source"] == "ito_tasks" and (where.get("context.ancestors.*") in ito_roots
+                or (len(where) == 2 and "context.ancestors.1" in where)):
+            continue
+        # A rule review should save more work than a small direct decision.
+        if n < 8 or group_ids in accepted or group_ids in rejected or group_ids in seen:
+            continue
+        seen.add(group_ids)
+        potentially_grouped.update(group_ids & eligible)
+        candidates.append((n, key, group_ids))
+    # Specific, typed source families precede CSO's looser topical links.
+    rank = {"ito_metrics": 0, "algorithm_wiki_problems": 0, "aio": 0,
+            "ito_tasks": 1, "pwc_tasks": 1, "pwc_frameworks": 1,
+            "agent_patterns": 1, "ml_patterns": 1, "ai_engineering": 1}
+    candidates.sort(key=lambda c: (rank.get(json.loads(c[1])["source"], 2), -c[0], len(c[2]), c[1]))
+    view, chosen, size, oversized = [], set(), 0, 0
+    for n, key, ids in candidates:
+        new = (ids & eligible) - chosen
+        if len(new) < 8 or (ids & chosen):
+            continue
+        where = json.loads(key)
+        rows = [records[rid] for rid in sorted(ids)]
+        # The candidate is never a decision; its exact full membership is
+        # fingerprinted and checked again before an accepted rule can apply.
+        require(all(matches(r, where) for r in rows), "Invalid source cohort index")
+        details = []
+        for r in rows:
+            raw = r["raw"]
+            evidence = {"raw." + k: raw[k] for k in ("description", "def", "comment", "entry")
+                        if raw.get(k)}
+            details.append([r["id"], r["name"], r["kind"], origin[r["id"]], recorded_state(r["id"]), evidence])
+        path = next(k for k in where if k != "source")
+        item = {"where": where, "reviewed_match_count": len(rows),
+                "reviewed_match_sha256": cohort_sha(rows), "pending_count": n,
+                "witness": witness(rows[0], path, where),
+                "member_fields": ["id", "name", "kind", "origin_packet_and_group", "prior_or_recorded_state", "source_evidence"],
+                "members": details}
+        line = dump(item) + "\n"
+        length = len(line.encode("utf-8"))
+        # Never throw away definitions merely to fit a broad cohort. Prefer
+        # narrower, fully evidenced cohorts and combine several in a view.
+        if length > min(args.max_bytes, 16000):
+            oversized += 1
+            continue
+        if size + length > args.max_bytes or len(view) >= args.max_groups:
+            continue
+        require({r["id"] for r in cohort(records, where)} == ids, "Incomplete candidate cohort")
+        view.append(line)
+        chosen.update(ids & eligible)
+        size += length
+    mode = "rules" if view else "records"
+    if not view:
+        for name, group in groups_in_order:
+            members = [m for m in group["members"] if m["id"] in pending]
+            if not members:
+                continue
+            item = {"origin_packet": name, "group": group["group"], "members": members,
+                    "ids": [m["id"] for m in members]}
+            if group.get("links"):
+                all_members = group["members"]
+                item["source_links"] = [[all_members[a]["id"], all_members[b]["id"], basis, e]
+                                         for a, b, basis, e in group["links"]]
+                item["recorded_peers"] = [[m["id"], recorded_state(m["id"])] for m in all_members if m["id"] not in pending]
+            line = dump(item) + "\n"
+            length = len(line.encode("utf-8"))
+            if view and (size + length > args.max_bytes or len(view) >= args.max_groups):
+                break
+            require(length <= args.max_bytes, "Residual group exceeds view budget: " + group["group"])
+            view.append(line)
+            chosen.update(item["ids"])
+            size += length
+    data = "".join(view).encode("utf-8")
+    (out / "next-view.jsonl").write_bytes(data)
+    return {"review_mode": mode if view else "complete", "next_view": "next-view.jsonl" if view else None,
+            "view_id": digest(data)[:16] if view else None, "view_records": len(chosen),
+            "view_units": len(view), "view_utf8_bytes": len(data),
+            "candidate_cohorts": len(candidates), "candidate_records_not_yet_settled": len(potentially_grouped),
+            "oversized_candidate_cohorts": oversized, "rule_count": len(rules)}
+
+
 def apply(args, records, original):
     out = args.out
     manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
@@ -252,8 +455,7 @@ def apply(args, records, original):
     (out / "applied").mkdir(exist_ok=True)
     all_ids, all_groups, prior_ids = set(), set(), set()
     packet_ids, decisions, rules = {}, {}, []
-    for folder in ("decisions", "rules"):
-        require(all(p.name in manifest["packets"] for p in (out / folder).glob("*.jsonl")), "Unknown packet in " + folder)
+    require(all(p.name in manifest["packets"] for p in (out / "decisions").glob("*.jsonl")), "Unknown decision packet")
     for name, expected in manifest["packets"].items():
         path = out / "packets" / name
         require(digest(path.read_bytes()) == expected, "Packet changed: " + name)
@@ -278,8 +480,12 @@ def apply(args, records, original):
             require(all(e["id"] in ids for e in d["evidence"]), label + ": evidence outside selected members")
             require(len(ids) == 1 or d.get("all_members_reviewed") is True, label + ": explicitly confirm shared coverage for every member")
             decisions.update({rid: d for rid in ids})
-        for i, rule in enumerate(lines(out / "rules" / name), 1):
-            label = f"rules/{name}:{i}"
+    require(all_ids == records.keys() and len(all_ids) == manifest["records"], "Packets do not partition the archive")
+    require(len(all_groups) == manifest["groups"] and len(prior_ids) == manifest["prior_reviews_preserved"], "Group/prior-review count mismatch")
+    install_reviewed_rules(out, records)
+    for rule_path in sorted((out / "rules").glob("*.jsonl")):
+        for i, rule in enumerate(lines(rule_path), 1):
+            label = f"rules/{rule_path.name}:{i}"
             where = rule.get("where", {})
             require(isinstance(where, dict) and isinstance(where.get("source"), str) and len(where) >= 2, label + ": require source and structural condition")
             require(all(k in {"source", "kind"} or k.startswith(("raw.", "context.")) for k in where), label + ": invalid predicate")
@@ -289,15 +495,16 @@ def apply(args, records, original):
             require(rule["status"] in SETTLED, label + ": rules must be conclusive")
             require(all(matches(records[e["id"]], where) for e in rule["evidence"]), label + ": evidence does not satisfy predicate")
             require(rule.get("reviewer_confirmed") is True, label + ": rule is not reviewer-confirmed")
-            rules.append((label, rule))
-    require(all_ids == records.keys() and len(all_ids) == manifest["records"], "Packets do not partition the archive")
-    require(len(all_groups) == manifest["groups"] and len(prior_ids) == manifest["prior_reviews_preserved"], "Group/prior-review count mismatch")
+            members = cohort(records, where)
+            require(rule.get("reviewed_match_count") == len(members) and bool(members)
+                    and rule.get("reviewed_match_sha256") == cohort_sha(members), label + ": reviewed cohort mismatch")
+            rules.append((label, rule, {r["id"] for r in members}))
     # Never overwrite manual decisions; conflicting rules remain unreviewed.
     derived, conflicts = {}, set()
     for rid, row in records.items():
         if rid in decisions or rid in prior_ids:
             continue
-        found = [(label, r) for label, r in rules if matches(row, r["where"])]
+        found = [(label, r) for label, r, ids in rules if rid in ids]
         if not found:
             continue
         if len({(r["status"], tuple(sorted(r["targets"]))) for _, r in found}) != 1:
@@ -329,6 +536,7 @@ def apply(args, records, original):
                 "rule_conflicts": len(conflicts), "status_counts": dict(counts), "next_packet": next_packet,
                 "semantic_review_complete": recorded == len(records),
                 "scientific_coverage_confirmed": False}
+    progress.update(next_review(args, records, manifest, decisions, derived, prior_ids, rules))
     write_json(out / "progress.json", progress)
     # Committed decisions and rule references are the compact ledger. The full
     # per-record expansion is local and reproducible; do not commit it again.

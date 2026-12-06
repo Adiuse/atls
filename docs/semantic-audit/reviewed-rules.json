@@ -1,0 +1,1138 @@
+{
+  "review_basis": "2026-12-05 inspected 26215-record source snapshot; exact cohorts must be identical in the final archive",
+  "expected_cohort_digest": "43a0116a1ce0b68cb8c9f90dbca40d73dbd8b2d5777541c7385c0100c1105b2f",
+  "expected_rule_count": 102,
+  "expected_unique_records": 3707,
+  "rules": [
+    {
+      "where": {
+        "source": "pwc_benchmarks",
+        "raw.task_count": 1,
+        "kind": "benchmark"
+      },
+      "targets": [
+        "KB06-12"
+      ],
+      "reason": "The source records this dataset in its benchmark catalog and supplies a nonempty verified evaluation-task association. This is a benchmark evaluation object, not a claim about its quality or the task-method relationship.",
+      "evidence_field": "context.source_tasks"
+    },
+    {
+      "where": {
+        "source": "pwc_benchmarks",
+        "raw.task_count": 2,
+        "kind": "benchmark"
+      },
+      "targets": [
+        "KB06-12"
+      ],
+      "reason": "The source records this dataset in its benchmark catalog and supplies a nonempty verified evaluation-task association. This is a benchmark evaluation object, not a claim about its quality or the task-method relationship.",
+      "evidence_field": "context.source_tasks"
+    },
+    {
+      "where": {
+        "source": "pwc_benchmarks",
+        "raw.task_count": 3,
+        "kind": "benchmark"
+      },
+      "targets": [
+        "KB06-12"
+      ],
+      "reason": "The source records this dataset in its benchmark catalog and supplies a nonempty verified evaluation-task association. This is a benchmark evaluation object, not a claim about its quality or the task-method relationship.",
+      "evidence_field": "context.source_tasks"
+    },
+    {
+      "where": {
+        "source": "pwc_benchmarks",
+        "raw.task_count": 5,
+        "kind": "benchmark"
+      },
+      "targets": [
+        "KB06-12"
+      ],
+      "reason": "The source records this dataset in its benchmark catalog and supplies a nonempty verified evaluation-task association. This is a benchmark evaluation object, not a claim about its quality or the task-method relationship.",
+      "evidence_field": "context.source_tasks"
+    },
+    {
+      "where": {
+        "source": "aio",
+        "raw.subset.*": "aio:LayerSubset"
+      },
+      "targets": [
+        "KB01-11"
+      ],
+      "reason": "AIO explicitly defines this subset as neural-network layers/components, including preprocessing, pooling, activation, normalization, recurrent and convolutional layers. The subset membership, source definitions and inspected layer names support coverage by neural-network foundations.",
+      "evidence_field": "raw.subset.*"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "F-measure"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Recall"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Intersection over Union"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Mean absolute error"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Root mean square deviation"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Mean squared error"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Percentage of correct keypoints"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "ROC AUC"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Adjusted Rand Index"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Cohens Kappa"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Pearson Correlation"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "PR AUC"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Specificity"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Average classification error rate"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Logarithmic loss"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Average End-point Error"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Average Displacement Error"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Final Displacement Error"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Normalized mean error"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Relative root mean square deviation"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Absolute relative error"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Mean surface distance"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "R-squared"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO places the record below a named statistical/model-performance measure. The inspected variants retain that measure family (including task-specific reporting variants); general model evaluation covers it without claiming numerical equivalence.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "BLEU score"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "ROUGE metric"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Inception Score"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "METEOR"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "CIDEr"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Human-targeted translation error rate"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "SARI"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Word Error Rate"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Perplexity"
+      },
+      "targets": [
+        "KB06-06"
+      ],
+      "reason": "ITO places this record below a named output-quality measure used for generated text, speech or images. The inspected variants belong to that evaluation family, not a method for generating content.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Normalized Discounted Cumulative Gain"
+      },
+      "targets": [
+        "KB06-05"
+      ],
+      "reason": "ITO explicitly places this record in a ranked-candidate retrieval measure family; the inspected variants measure relevance or hit/rank positions.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Mean reciprocal rank"
+      },
+      "targets": [
+        "KB06-05"
+      ],
+      "reason": "ITO explicitly places this record in a ranked-candidate retrieval measure family; the inspected variants measure relevance or hit/rank positions.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "R-Precision-at-K"
+      },
+      "targets": [
+        "KB06-05"
+      ],
+      "reason": "ITO explicitly places this record in a ranked-candidate retrieval measure family; the inspected variants measure relevance or hit/rank positions.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Hits-at-k"
+      },
+      "targets": [
+        "KB06-05"
+      ],
+      "reason": "ITO explicitly places this record in a ranked-candidate retrieval measure family; the inspected variants measure relevance or hit/rank positions.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Time"
+      },
+      "targets": [
+        "KB06-14"
+      ],
+      "reason": "ITO explicitly places this measure under execution time, throughput or resource requirements; the inspected variants measure computational efficiency rather than output quality.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Resource requirements"
+      },
+      "targets": [
+        "KB06-14"
+      ],
+      "reason": "ITO explicitly places this measure under execution time, throughput or resource requirements; the inspected variants measure computational efficiency rather than output quality.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Frames per second"
+      },
+      "targets": [
+        "KB06-14"
+      ],
+      "reason": "ITO explicitly places this measure under execution time, throughput or resource requirements; the inspected variants measure computational efficiency rather than output quality.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Floating Point Operations Per Second"
+      },
+      "targets": [
+        "KB06-14"
+      ],
+      "reason": "ITO explicitly places this measure under execution time, throughput or resource requirements; the inspected variants measure computational efficiency rather than output quality.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Milliseconds per frame"
+      },
+      "targets": [
+        "KB06-14"
+      ],
+      "reason": "ITO explicitly places this measure under execution time, throughput or resource requirements; the inspected variants measure computational efficiency rather than output quality.",
+      "evidence_field": "context.ancestors.1"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Accuracy",
+        "context.ancestors.2": "Accuracy"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "ITO explicitly nests these accuracy reporting variants under Accuracy > Accuracy; the inspected class, task, split and top-k accuracy variants are covered by model accuracy evaluation.",
+      "evidence_field": "context.ancestors.2"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Precision",
+        "context.ancestors.2": "Mean average precision"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "The source groups these variants within the named precision/average-precision measure, and the reviewed subfamily measures predictive or detection performance. This is coverage of an evaluation measure family, not equality of all formulas.",
+      "evidence_field": "context.ancestors.2"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Precision",
+        "context.ancestors.2": "Average Precision"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "The source groups these variants within the named precision/average-precision measure, and the reviewed subfamily measures predictive or detection performance. This is coverage of an evaluation measure family, not equality of all formulas.",
+      "evidence_field": "context.ancestors.2"
+    },
+    {
+      "where": {
+        "source": "ito_metrics",
+        "context.ancestors.1": "Precision",
+        "context.ancestors.2": "Positive predictive value"
+      },
+      "targets": [
+        "KB06-04"
+      ],
+      "reason": "The source groups these variants within the named precision/average-precision measure, and the reviewed subfamily measures predictive or detection performance. This is coverage of an evaluation measure family, not equality of all formulas.",
+      "evidence_field": "context.ancestors.2"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "shortest-path-directed-graphs-"
+      },
+      "targets": [
+        "KB02-01"
+      ],
+      "reason": "The source family and inspected variants specify path, reachability or search objectives. The search/routing problem family covers these objectives; this does not select an algorithm.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "all-pairs-shortest-paths-apsp-"
+      },
+      "targets": [
+        "KB02-01"
+      ],
+      "reason": "The source family and inspected variants specify path, reachability or search objectives. The search/routing problem family covers these objectives; this does not select an algorithm.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "vertex-reachability"
+      },
+      "targets": [
+        "KB02-01"
+      ],
+      "reason": "The source family and inspected variants specify path, reachability or search objectives. The search/routing problem family covers these objectives; this does not select an algorithm.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "informed-search"
+      },
+      "targets": [
+        "KB02-01"
+      ],
+      "reason": "The source family and inspected variants specify path, reachability or search objectives. The search/routing problem family covers these objectives; this does not select an algorithm.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "self-balancing-trees-search"
+      },
+      "targets": [
+        "KB02-01"
+      ],
+      "reason": "The source family and inspected variants specify path, reachability or search objectives. The search/routing problem family covers these objectives; this does not select an algorithm.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "minimum-spanning-tree-mst-"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "maximum-flow"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "maximum-subarray-problem"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "the-knapsack-problem"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "the-set-covering-problem"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "convex-optimization-non-linear-"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "the-bin-packing-problem"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "minimal-hitting-set-problem"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "rod-cutting-problem"
+      },
+      "targets": [
+        "KB02-02"
+      ],
+      "reason": "The source family and inspected variants specify an extremal objective with feasible choices. The optimization problem family covers them; variant constraints do not create a separate foundational family.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "linear-system"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "eigenvalues-iterative-methods-"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "root-computation"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "polynomial-interpolation"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "solutions-to-nonlinear-equations"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "integral-equations"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "sdd-systems-solvers"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "grammar-compressed-linear-algebra"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "matrix-vector-multiplication"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "determinant-of-matrices-with-integer-entries"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "factorization-of-polynomials-over-finite-fields"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "multiplication"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "greatest-common-divisor"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "variance-calculations"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "hyperbolic-spline-interpolation"
+      },
+      "targets": [
+        "KB02-07"
+      ],
+      "reason": "The source family and inspected variants specify mathematical quantities, equation systems or numerical/algebraic computation. The mathematical-computation problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "sorting"
+      },
+      "targets": [
+        "KB02-19"
+      ],
+      "reason": "The source family and inspected variants specify transformation, ordering, joining or deduplication of data structures. The data-processing problem family covers the objective.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "duplicate-elimination"
+      },
+      "targets": [
+        "KB02-19"
+      ],
+      "reason": "The source family and inspected variants specify transformation, ordering, joining or deduplication of data structures. The data-processing problem family covers the objective.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "joins"
+      },
+      "targets": [
+        "KB02-19"
+      ],
+      "reason": "The source family and inspected variants specify transformation, ordering, joining or deduplication of data structures. The data-processing problem family covers the objective.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "topological-sorting"
+      },
+      "targets": [
+        "KB02-19"
+      ],
+      "reason": "The source family and inspected variants specify transformation, ordering, joining or deduplication of data structures. The data-processing problem family covers the objective.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "graph-isomorphism-problem"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "graph-edit-distance-computation"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "sequence-to-graph-alignment"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "largest-common-subgraph"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "local-alignment"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "necklace-alignment"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "entity-resolution"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "string-similarity"
+      },
+      "targets": [
+        "KB02-29"
+      ],
+      "reason": "The source family and inspected variants specify a correspondence, alignment or structural-distance objective. The matching/alignment problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "one-way-hash-functions"
+      },
+      "targets": [
+        "KB02-31"
+      ],
+      "reason": "The source family and inspected variants specify cryptographic protection or controlled sharing of information. The security/information-protection problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "block-ciphers"
+      },
+      "targets": [
+        "KB02-31"
+      ],
+      "reason": "The source family and inspected variants specify cryptographic protection or controlled sharing of information. The security/information-protection problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "key-exchange"
+      },
+      "targets": [
+        "KB02-31"
+      ],
+      "reason": "The source family and inspected variants specify cryptographic protection or controlled sharing of information. The security/information-protection problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "algorithm_wiki_problems",
+        "context.family_slug": "secret-sharing"
+      },
+      "targets": [
+        "KB02-31"
+      ],
+      "reason": "The source family and inspected variants specify cryptographic protection or controlled sharing of information. The security/information-protection problem family covers these objectives.",
+      "evidence_field": "context.family_slug"
+    },
+    {
+      "where": {
+        "source": "pwc_frameworks",
+        "context.category": "Training & Fine-tuning"
+      },
+      "targets": [
+        "KB04-11"
+      ],
+      "reason": "All four catalog entries are actual training or post-training/fine-tuning frameworks (TRL, Unsloth, prime-rl, verl).",
+      "evidence_field": "context.category"
+    },
+    {
+      "where": {
+        "source": "pwc_frameworks",
+        "context.category": "Agent Frameworks"
+      },
+      "targets": [
+        "KB04-17"
+      ],
+      "reason": "All four entries are agent runtime or agent interaction frameworks, as their source descriptions specify.",
+      "evidence_field": "context.category"
+    },
+    {
+      "where": {
+        "source": "pwc_frameworks",
+        "context.category": "Deep Learning Frameworks"
+      },
+      "targets": [
+        "KB04-10"
+      ],
+      "reason": "The category contains PyTorch, JAX and TensorFlow, frameworks for differentiable/deep-learning computation.",
+      "evidence_field": "context.category"
+    },
+    {
+      "where": {
+        "source": "pwc_frameworks",
+        "context.category": "Speech Toolkits"
+      },
+      "targets": [
+        "KB04-22"
+      ],
+      "reason": "All three entries implement speech/audio processing toolkits.",
+      "evidence_field": "context.category"
+    },
+    {
+      "where": {
+        "source": "pwc_frameworks",
+        "context.category": "Forecasting Libraries"
+      },
+      "targets": [
+        "KB04-22"
+      ],
+      "reason": "All three entries are specialized time-series forecasting libraries.",
+      "evidence_field": "context.category"
+    },
+    {
+      "where": {
+        "source": "pwc_frameworks",
+        "context.category": "Medical Imaging Toolkits"
+      },
+      "targets": [
+        "KB04-22"
+      ],
+      "reason": "The entry is MONAI, a specialized medical-imaging toolkit.",
+      "evidence_field": "context.category"
+    },
+    {
+      "where": {
+        "source": "pwc_frameworks",
+        "context.category": "Graph Learning Libraries"
+      },
+      "targets": [
+        "KB04-10"
+      ],
+      "reason": "The entry is PyTorch Geometric, a neural/geometric learning library.",
+      "evidence_field": "context.category"
+    }
+  ]
+}
