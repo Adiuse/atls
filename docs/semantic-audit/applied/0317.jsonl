@@ -3,3 +3,4 @@
 {"ids":["ito_metrics:88.0","ito_metrics:88.1"],"rule":"rules/initial.jsonl:32"}
 {"ids":["ito_metrics:9.0","ito_metrics:9.1","ito_metrics:9.10","ito_metrics:9.2","ito_metrics:9.3","ito_metrics:9.4","ito_metrics:9.5","ito_metrics:9.6","ito_metrics:9.7","ito_metrics:9.8","ito_metrics:9.9"],"rule":"rules/initial.jsonl:11"}
 {"ids":["ito_metrics:97.0","ito_metrics:97.1","ito_metrics:97.2","ito_metrics:97.3","ito_metrics:97.4"],"rule":"rules/initial.jsonl:17"}
+{"ids":["ito_tasks:0.0.0.0","ito_tasks:0.86.0.0.0","ito_tasks:1.0.0.0","ito_tasks:1.3.8.0","ito_tasks:0.0.0.1"],"rule":"rules/review-589bd6fb366a438a.jsonl:19"}

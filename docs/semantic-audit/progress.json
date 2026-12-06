@@ -1,16 +1,16 @@
 {
   "records": 26216,
   "manual_decisions": 1034,
-  "rule_applied_records": 4161,
+  "rule_applied_records": 5026,
   "prior_reviews_preserved": 103,
   "prior_reviews_not_transferred": 103,
-  "recorded": 5195,
-  "settled": 5144,
-  "unreviewed": 21021,
-  "not_settled": 21072,
+  "recorded": 6060,
+  "settled": 6009,
+  "unreviewed": 20156,
+  "not_settled": 20207,
   "rule_conflicts": 0,
   "status_counts": {
-    "covered": 5142,
+    "covered": 6007,
     "out_of_scope": 2,
     "insufficient_evidence": 51
   },
@@ -19,12 +19,12 @@
   "scientific_coverage_confirmed": false,
   "review_mode": "rules",
   "next_view": "next-view.jsonl",
-  "view_id": "589bd6fb366a438a",
-  "view_records": 1546,
-  "view_units": 46,
-  "view_utf8_bytes": 255933,
-  "candidate_cohorts": 903,
-  "candidate_records_not_yet_settled": 11803,
+  "view_id": "69f3787d724131c5",
+  "view_records": 1786,
+  "view_units": 41,
+  "view_utf8_bytes": 255979,
+  "candidate_cohorts": 838,
+  "candidate_records_not_yet_settled": 10529,
   "oversized_candidate_cohorts": 5,
-  "rule_count": 132
+  "rule_count": 156
 }
