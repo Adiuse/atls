@@ -1,18 +1,18 @@
 {
   "records": 26216,
-  "manual_decisions": 68,
+  "manual_decisions": 137,
   "rule_applied_records": 0,
   "prior_reviews_preserved": 103,
   "prior_reviews_not_transferred": 103,
-  "recorded": 68,
-  "settled": 68,
-  "unreviewed": 26148,
-  "not_settled": 26148,
+  "recorded": 137,
+  "settled": 137,
+  "unreviewed": 26079,
+  "not_settled": 26079,
   "rule_conflicts": 0,
   "status_counts": {
-    "covered": 68
+    "covered": 137
   },
-  "next_packet": "0002.jsonl",
+  "next_packet": "0003.jsonl",
   "semantic_review_complete": false,
   "scientific_coverage_confirmed": false
 }
